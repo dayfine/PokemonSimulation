@@ -4576,6 +4576,41 @@
           }
         },
         {
+          "name": "Route12_FishingHouse",
+          "file": "data/games/frlg/maps/runtime/Route12_FishingHouse.json",
+          "sha256": "41c0302997aaab01ea77d53bd58a6606ac4728ec4df88a9e35c39e8350c82c30",
+          "source": {
+            "decomp_file": "data/maps/Route12_FishingHouse/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 9,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/Route12_FishingHouse.json",
+            "sha256": "41c0302997aaab01ea77d53bd58a6606ac4728ec4df88a9e35c39e8350c82c30"
+          }
+        },
+        {
           "name": "Route12_NorthEntrance_1F",
           "file": "data/games/frlg/maps/runtime/Route12_NorthEntrance_1F.json",
           "sha256": "d7952e73d60a33eefe9f2613b43eead09e10099b8a3c3f56eed31f2a4f8adf9c",
