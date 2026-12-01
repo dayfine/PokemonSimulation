@@ -6600,7 +6600,7 @@
         {
           "name": "SeafoamIslands_1F",
           "file": "data/games/frlg/maps/runtime/SeafoamIslands_1F.json",
-          "sha256": "f14f44d41fa0f6ee2b3a806956baac2f9ecf2081ad12bb52e8ec5f07a9f89519",
+          "sha256": "6e302c6050269bb24a2e30843b49ad0d5046242845e1596b27aa39e1a5ab8a59",
           "source": {
             "decomp_file": "data/maps/SeafoamIslands_1F/map.json",
             "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
@@ -6617,7 +6617,11 @@
               "target_game_relation": "native_decomp",
               "verification": "FRLG source-derived; collection not observed"
             },
-            "elevation_omitted": "all reachable land is ground level (3); non-ground tiles are unreachable boundary or counter tiles"
+            "elevation_omitted": "all reachable land is ground level (3); non-ground tiles are unreachable boundary or counter tiles",
+            "overlay": {
+              "file": "data/games/frlg/maps/overlays/SeafoamIslands_1F.json",
+              "story_state": "complete"
+            }
           },
           "target_game": "frlg",
           "source_game": "firered",
@@ -6642,12 +6646,16 @@
           "base": {
             "file": "data/games/frlg/maps/base/SeafoamIslands_1F.json",
             "sha256": "f14f44d41fa0f6ee2b3a806956baac2f9ecf2081ad12bb52e8ec5f07a9f89519"
+          },
+          "overlay": {
+            "file": "data/games/frlg/maps/overlays/SeafoamIslands_1F.json",
+            "sha256": "ceff2f8d3d08e03f31d9fa2d6bf01a0a8098abe5a08fd9ea0d5b44b114b6586c"
           }
         },
         {
           "name": "SeafoamIslands_B1F",
           "file": "data/games/frlg/maps/runtime/SeafoamIslands_B1F.json",
-          "sha256": "f0c2ea793a6b34c70ef78023c1e0ef9202ae16766fb98bd98ba44380560c67c4",
+          "sha256": "67de56a07d00082da07b4fffc4c31a320c58fddeccb6c7b6b11ba3a194ab10c2",
           "source": {
             "decomp_file": "data/maps/SeafoamIslands_B1F/map.json",
             "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
@@ -6663,6 +6671,10 @@
               "target_game": "frlg",
               "target_game_relation": "native_decomp",
               "verification": "FRLG source-derived; collection not observed"
+            },
+            "overlay": {
+              "file": "data/games/frlg/maps/overlays/SeafoamIslands_B1F.json",
+              "story_state": "complete"
             }
           },
           "target_game": "frlg",
@@ -6688,12 +6700,16 @@
           "base": {
             "file": "data/games/frlg/maps/base/SeafoamIslands_B1F.json",
             "sha256": "f0c2ea793a6b34c70ef78023c1e0ef9202ae16766fb98bd98ba44380560c67c4"
+          },
+          "overlay": {
+            "file": "data/games/frlg/maps/overlays/SeafoamIslands_B1F.json",
+            "sha256": "50225be4149ae11f159b543c4919939c1067a03cd199dbd29d737df2d3dfa741"
           }
         },
         {
           "name": "SeafoamIslands_B2F",
           "file": "data/games/frlg/maps/runtime/SeafoamIslands_B2F.json",
-          "sha256": "65f1c57af50c6af797eef8cb7c654cf4d81c66ae43d4385ce762104548147579",
+          "sha256": "215dd1f0c9e729c46e7846d7621c9cb77cc84b4ba154698c2a05885c84a319cd",
           "source": {
             "decomp_file": "data/maps/SeafoamIslands_B2F/map.json",
             "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
@@ -6709,6 +6725,10 @@
               "target_game": "frlg",
               "target_game_relation": "native_decomp",
               "verification": "FRLG source-derived; collection not observed"
+            },
+            "overlay": {
+              "file": "data/games/frlg/maps/overlays/SeafoamIslands_B2F.json",
+              "story_state": "complete"
             }
           },
           "target_game": "frlg",
@@ -6734,16 +6754,24 @@
           "base": {
             "file": "data/games/frlg/maps/base/SeafoamIslands_B2F.json",
             "sha256": "65f1c57af50c6af797eef8cb7c654cf4d81c66ae43d4385ce762104548147579"
+          },
+          "overlay": {
+            "file": "data/games/frlg/maps/overlays/SeafoamIslands_B2F.json",
+            "sha256": "32a526351027edbea4051712874e10b5053674db1a1176180613d75bfcf4b150"
           }
         },
         {
           "name": "SeafoamIslands_B3F",
           "file": "data/games/frlg/maps/runtime/SeafoamIslands_B3F.json",
-          "sha256": "ba6f9b97a8ba10f636886b190e8786794c4169d905a17b4eb13f728daea847cc",
+          "sha256": "17669c3319d4f214f0fb90eab3cbc35f966dc5ef55cddfde5e2d0d6ef7d2ea60",
           "source": {
             "decomp_file": "data/maps/SeafoamIslands_B3F/map.json",
             "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
-            "date": "2026-10-31"
+            "date": "2026-10-31",
+            "overlay": {
+              "file": "data/games/frlg/maps/overlays/SeafoamIslands_B3F.json",
+              "story_state": "complete"
+            }
           },
           "target_game": "frlg",
           "source_game": "firered",
@@ -6768,12 +6796,16 @@
           "base": {
             "file": "data/games/frlg/maps/base/SeafoamIslands_B3F.json",
             "sha256": "ba6f9b97a8ba10f636886b190e8786794c4169d905a17b4eb13f728daea847cc"
+          },
+          "overlay": {
+            "file": "data/games/frlg/maps/overlays/SeafoamIslands_B3F.json",
+            "sha256": "6c8f1484959cf86451994a3f26fc8e48ca1f34d9ea57d32ef61d103ea304d7f9"
           }
         },
         {
           "name": "SeafoamIslands_B4F",
           "file": "data/games/frlg/maps/runtime/SeafoamIslands_B4F.json",
-          "sha256": "04898449c70db8abf4de15535fe632c1993fcb53028cd9a501dd2e8a5d6791e8",
+          "sha256": "019d1022e372d73443b558eec1a85816b745fffeeacdd9e550e5d250f48e3531",
           "source": {
             "decomp_file": "data/maps/SeafoamIslands_B4F/map.json",
             "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
@@ -6789,6 +6821,10 @@
               "target_game": "frlg",
               "target_game_relation": "native_decomp",
               "verification": "FRLG source-derived; collection not observed"
+            },
+            "overlay": {
+              "file": "data/games/frlg/maps/overlays/SeafoamIslands_B4F.json",
+              "story_state": "complete"
             }
           },
           "target_game": "frlg",
@@ -6814,6 +6850,10 @@
           "base": {
             "file": "data/games/frlg/maps/base/SeafoamIslands_B4F.json",
             "sha256": "04898449c70db8abf4de15535fe632c1993fcb53028cd9a501dd2e8a5d6791e8"
+          },
+          "overlay": {
+            "file": "data/games/frlg/maps/overlays/SeafoamIslands_B4F.json",
+            "sha256": "0fe78943401477d6efc2cdea1713580751686de7da29f31dba5efbeccc813421"
           }
         },
         {

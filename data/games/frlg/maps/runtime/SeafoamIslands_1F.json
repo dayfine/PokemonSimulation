@@ -17,7 +17,8 @@
       "target_game_relation": "native_decomp",
       "verification": "FRLG source-derived; collection not observed"
     },
-    "elevation_omitted": "all reachable land is ground level (3); non-ground tiles are unreachable boundary or counter tiles"
+    "elevation_omitted": "all reachable land is ground level (3); non-ground tiles are unreachable boundary or counter tiles",
+    "overlay": {"file": "data/games/frlg/maps/overlays/SeafoamIslands_1F.json", "story_state": "complete"}
   },
   "tiles": [
     "######################################",
@@ -55,42 +56,44 @@
     "warp_6": [30, 8]
   },
   "warps": [
-    {"coord": [10, 6], "enter": "step_on", "to_map": "SeafoamIslands_B1F", "to_point": "warp_0"},
-    {"coord": [31, 4], "enter": "step_on", "to_map": "SeafoamIslands_B1F", "to_point": "warp_1"},
-    {"coord": [28, 19], "enter": "step_on", "to_map": "SeafoamIslands_B1F", "to_point": "warp_2"},
-    {"coord": [6, 21], "enter": "walk_south", "to_map": "Route20", "to_point": "warp_0"},
-    {"coord": [32, 21], "enter": "walk_south", "to_map": "Route20", "to_point": "warp_1"},
-    {"coord": [21, 8], "enter": "step_on", "to_map": "SeafoamIslands_B1F", "to_point": "warp_9", "one_way": true},
-    {"coord": [30, 8], "enter": "step_on", "to_map": "SeafoamIslands_B1F", "to_point": "warp_10", "one_way": true}
+    {"enter": "step_on", "to_map": "SeafoamIslands_B1F", "to_point": "warp_0", "coord": [10, 6]},
+    {"enter": "step_on", "to_map": "SeafoamIslands_B1F", "to_point": "warp_1", "coord": [31, 4]},
+    {"enter": "step_on", "to_map": "SeafoamIslands_B1F", "to_point": "warp_2", "coord": [28, 19]},
+    {"enter": "walk_south", "to_map": "Route20", "to_point": "warp_0", "coord": [6, 21]},
+    {"enter": "walk_south", "to_map": "Route20", "to_point": "warp_1", "coord": [32, 21]},
+    {"enter": "step_on", "to_map": "SeafoamIslands_B1F", "to_point": "warp_9", "one_way": true, "coord": [21, 8]},
+    {"enter": "step_on", "to_map": "SeafoamIslands_B1F", "to_point": "warp_10", "one_way": true, "coord": [30, 8]}
   ],
   "flag_sets": {},
   "connections": [],
   "npcs": [
     {
       "name": "pushable_boulder",
-      "coord": [22, 12],
       "hide_flag": "FLAG_HIDE_SEAFOAM_1F_BOULDER_1",
       "pushable": true,
       "source_event": 0,
-      "source_script": "EventScript_StrengthBoulder"
+      "source_script": "EventScript_StrengthBoulder",
+      "coord": [22, 12],
+      "reveals_on_fall": "FLAG_HIDE_SEAFOAM_B1F_BOULDER_1"
     },
     {
       "name": "pushable_boulder",
-      "coord": [32, 9],
       "hide_flag": "FLAG_HIDE_SEAFOAM_1F_BOULDER_2",
       "pushable": true,
       "source_event": 1,
-      "source_script": "EventScript_StrengthBoulder"
+      "source_script": "EventScript_StrengthBoulder",
+      "coord": [32, 9],
+      "reveals_on_fall": "FLAG_HIDE_SEAFOAM_B1F_BOULDER_2"
     }
   ],
   "items": [
     {
       "name": "item_ball",
-      "coord": [11, 8],
       "source_event": 2,
       "hide_flag": "FLAG_HIDE_SEAFOAM_ISLANDS_1F_ICE_HEAL",
       "source_script": "SeafoamIslands_1F_EventScript_ItemIceHeal",
-      "item": "ice_heal"
+      "item": "ice_heal",
+      "coord": [11, 8]
     }
   ]
 }

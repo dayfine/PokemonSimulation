@@ -1,0 +1,44 @@
+{
+  "format": "pokesim-map-overlay/1",
+  "map": "SeafoamIslands_1F",
+  "operations": [
+    {
+      "op": "object",
+      "action": "update",
+      "name": "pushable_boulder",
+      "at": [
+        22,
+        12
+      ],
+      "set": {
+        "reveals_on_fall": "FLAG_HIDE_SEAFOAM_B1F_BOULDER_1"
+      },
+      "why": "generator_gap",
+      "evidence": {
+        "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_1F/map.json:27: this boulder's trainer_type is FLAG_HIDE_SEAFOAM_B1F_BOULDER_1",
+        "mechanism": "pret/pokefirered@ce6406d8 src/field_player_avatar.c:1445-1452 DoBoulderFinish calls HandleBoulderFallThroughHole (src/field_control_avatar.c:1066-1074): a Strength boulder that ends a push on an MB_FALL_WARP tile is removed and FlagClear(GetBoulderRevealFlagByLocalIdAndMap(...)) runs; that function (src/event_object_movement.c:2546-2551) returns the boulder template's trainer_type field, which for pushable boulders holds the hide flag of the boulder that appears on the floor below",
+        "generator_fix": "frlg_decomp_map_builder: write a pushable boulder's trainer_type, when it is a FLAG_, as reveals_on_fall"
+      },
+      "status": "candidate"
+    },
+    {
+      "op": "object",
+      "action": "update",
+      "name": "pushable_boulder",
+      "at": [
+        32,
+        9
+      ],
+      "set": {
+        "reveals_on_fall": "FLAG_HIDE_SEAFOAM_B1F_BOULDER_2"
+      },
+      "why": "generator_gap",
+      "evidence": {
+        "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_1F/map.json:41: this boulder's trainer_type is FLAG_HIDE_SEAFOAM_B1F_BOULDER_2",
+        "mechanism": "pret/pokefirered@ce6406d8 src/field_player_avatar.c:1445-1452 DoBoulderFinish calls HandleBoulderFallThroughHole (src/field_control_avatar.c:1066-1074): a Strength boulder that ends a push on an MB_FALL_WARP tile is removed and FlagClear(GetBoulderRevealFlagByLocalIdAndMap(...)) runs; that function (src/event_object_movement.c:2546-2551) returns the boulder template's trainer_type field, which for pushable boulders holds the hide flag of the boulder that appears on the floor below",
+        "generator_fix": "frlg_decomp_map_builder: write a pushable boulder's trainer_type, when it is a FLAG_, as reveals_on_fall"
+      },
+      "status": "candidate"
+    }
+  ]
+}
