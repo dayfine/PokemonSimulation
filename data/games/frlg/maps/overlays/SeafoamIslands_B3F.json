@@ -1,0 +1,65 @@
+{
+  "format": "pokesim-map-overlay/1",
+  "map": "SeafoamIslands_B3F",
+  "operations": [
+    {
+      "op": "object",
+      "action": "update",
+      "name": "pushable_boulder",
+      "at": [12, 16],
+      "set": {
+        "reveals_on_fall": "FLAG_HIDE_SEAFOAM_B4F_BOULDER_2"
+      },
+      "why": "generator_gap",
+      "evidence": {
+        "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B3F/map.json:55: this boulder's trainer_type is FLAG_HIDE_SEAFOAM_B4F_BOULDER_2",
+        "mechanism": "pret/pokefirered@ce6406d8 src/field_player_avatar.c:1445-1452 DoBoulderFinish calls HandleBoulderFallThroughHole (src/field_control_avatar.c:1066-1074): a Strength boulder that ends a push on an MB_FALL_WARP tile is removed and FlagClear(GetBoulderRevealFlagByLocalIdAndMap(...)) runs; that function (src/event_object_movement.c:2546-2551) returns the boulder template's trainer_type field, which for pushable boulders holds the hide flag of the boulder that appears on the floor below",
+        "generator_fix": "frlg_decomp_map_builder: write a pushable boulder's trainer_type, when it is a FLAG_, as reveals_on_fall"
+      },
+      "status": "candidate"
+    },
+    {
+      "op": "object",
+      "action": "update",
+      "name": "pushable_boulder",
+      "at": [6, 17],
+      "set": {
+        "reveals_on_fall": "FLAG_HIDE_SEAFOAM_B4F_BOULDER_1"
+      },
+      "why": "generator_gap",
+      "evidence": {
+        "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B3F/map.json:97: this boulder's trainer_type is FLAG_HIDE_SEAFOAM_B4F_BOULDER_1",
+        "mechanism": "pret/pokefirered@ce6406d8 src/field_player_avatar.c:1445-1452 DoBoulderFinish calls HandleBoulderFallThroughHole (src/field_control_avatar.c:1066-1074): a Strength boulder that ends a push on an MB_FALL_WARP tile is removed and FlagClear(GetBoulderRevealFlagByLocalIdAndMap(...)) runs; that function (src/event_object_movement.c:2546-2551) returns the boulder template's trainer_type field, which for pushable boulders holds the hide flag of the boulder that appears on the floor below",
+        "generator_fix": "frlg_decomp_map_builder: write a pushable boulder's trainer_type, when it is a FLAG_, as reveals_on_fall"
+      },
+      "status": "candidate"
+    },
+    {
+      "op": "tile",
+      "coords": [[15, 5], [16, 5], [17, 5], [18, 5], [19, 5], [20, 5], [21, 5], [22, 5], [23, 5], [24, 5], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [23, 7], [24, 7], [26, 17], [25, 18], [26, 18], [25, 19], [26, 19], [25, 20], [26, 20], [25, 21], [26, 21], [25, 22], [26, 22]],
+      "glyph": "#",
+      "why": "story_state",
+      "when": {"flag": "FLAG_STOPPED_SEAFOAM_B3F_CURRENT"},
+      "evidence": {
+        "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B3F/scripts.inc:8-26: SeafoamIslands_B3F_OnTransition sets FLAG_STOPPED_SEAFOAM_B3F_CURRENT once both FLAG_HIDE_SEAFOAM_B3F_BOULDER_1 and _2 are clear (both boulders have fallen in from the floor above), and while it is set runs setmaplayoutindex LAYOUT_SEAFOAM_ISLANDS_B3F_CURRENT_STOPPED; the flag is never cleared",
+        "layout": "pret/pokefirered@ce6406d8 data/layouts/layouts.json:3131 LAYOUT_SEAFOAM_ISLANDS_B3F_CURRENT_STOPPED, data/layouts/SeafoamIslands_B3F_CurrentStopped/map.bin, decoded with the generator's grid(): these tiles are '#' there and 'w' in the base layout",
+        "blockdata": "metatiles with the collision bit set (elevation 0): 22 current or waterfall tiles, and 11 ordinary cave or puddle tiles"
+      },
+      "status": "candidate"
+    },
+    {
+      "op": "tile",
+      "coords": [[25, 15], [26, 15], [25, 16], [26, 16], [25, 17]],
+      "glyph": "~",
+      "why": "story_state",
+      "when": {"flag": "FLAG_STOPPED_SEAFOAM_B3F_CURRENT"},
+      "evidence": {
+        "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B3F/scripts.inc:8-26: SeafoamIslands_B3F_OnTransition sets FLAG_STOPPED_SEAFOAM_B3F_CURRENT once both FLAG_HIDE_SEAFOAM_B3F_BOULDER_1 and _2 are clear (both boulders have fallen in from the floor above), and while it is set runs setmaplayoutindex LAYOUT_SEAFOAM_ISLANDS_B3F_CURRENT_STOPPED; the flag is never cleared",
+        "layout": "pret/pokefirered@ce6406d8 data/layouts/layouts.json:3131 LAYOUT_SEAFOAM_ISLANDS_B3F_CURRENT_STOPPED, data/layouts/SeafoamIslands_B3F_CurrentStopped/map.bin, decoded with the generator's grid(): these tiles are '~' there and 'w' in the base layout",
+        "blockdata": "MB_PUDDLE, no collision, elevation 3, a land-encounter tile (was MB_SOUTHWARD_CURRENT, elevation 1)",
+        "limit": "a tile operation sets the glyph only: the base elevation grid keeps 1 (water) here, while the stopped layout has 3"
+      },
+      "status": "candidate"
+    }
+  ]
+}
