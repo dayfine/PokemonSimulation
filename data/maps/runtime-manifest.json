@@ -6757,7 +6757,7 @@
           },
           "overlay": {
             "file": "data/games/frlg/maps/overlays/SeafoamIslands_B2F.json",
-            "sha256": "1e5651f19c27dc2285b584ca7af60ffc678c78ef632bab32d2fda0cbfba35030"
+            "sha256": "e47900be5dce9fab4dc22c4991027084caf058a9b4ac5a5015996b7691b22d2b"
           }
         },
         {
@@ -6799,13 +6799,13 @@
           },
           "overlay": {
             "file": "data/games/frlg/maps/overlays/SeafoamIslands_B3F.json",
-            "sha256": "ee324937e9fcf873f9e684f038f3e2df33e14d8ab5a0767938f742440106828c"
+            "sha256": "69572859b3ebf4ebea32349136ce7d63bbd8b9aa31a6c25608f51ac70a9eca19"
           }
         },
         {
           "name": "SeafoamIslands_B4F",
           "file": "data/games/frlg/maps/runtime/SeafoamIslands_B4F.json",
-          "sha256": "019d1022e372d73443b558eec1a85816b745fffeeacdd9e550e5d250f48e3531",
+          "sha256": "da64bf58abc2ab4012768d17e3fe64d130069145e021403e8a5c5affa7ea3af1",
           "source": {
             "decomp_file": "data/maps/SeafoamIslands_B4F/map.json",
             "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
@@ -6853,7 +6853,7 @@
           },
           "overlay": {
             "file": "data/games/frlg/maps/overlays/SeafoamIslands_B4F.json",
-            "sha256": "fa8e92a0c333c26c11cea283bf718db9e7d5cd1f3e6aec5e73706944959f56ea"
+            "sha256": "b1ce4730cbc1e0b5d51abc21bf5d741e98d1365fe3ca1d0253ffa2d2f4f84fea"
           }
         },
         {

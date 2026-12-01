@@ -60,6 +60,68 @@
         "limit": "a tile operation sets the glyph only: the base elevation grid keeps 1 (water) here, while the stopped layout has 3"
       },
       "status": "candidate"
+    },
+    {
+      "op": "link",
+      "kind": "warp",
+      "index": 7,
+      "to_map": "SeafoamIslands_B4F",
+      "to_point": "current_ride_stairs",
+      "why": "generator_gap",
+      "evidence": {
+        "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B3F/map.json:154: this hole drops to SeafoamIslands_B4F warp_2, a northward current tile",
+        "fall": "pret/pokefirered@ce6406d8 src/field_effect.c:1274-1289 FallWarpEffect_7: landing on surfable water in B3F or B4F (src/overworld.c:898-907) starts surfing and sets VAR_TEMP_1 to 1, which runs the floor's OnFrame EnterByFalling script",
+        "ride": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B4F/scripts.inc:87-100, 121-140: unless both B4F boulders are present, SeafoamIslands_B4F_EventScript_EnterByFalling rides the current to (12, 13) (RideCurrentFar from x 8, RideCurrentClose from x 9) and special SeafoamIslandsB4F_CurrentDumpsPlayerOnLand (src/field_player_avatar.c:1603-1610: CreateStopSurfingTask(DIR_NORTH)) jumps the player onto the stairs at (12, 12), on foot",
+        "player_steps": "pret/pokefirered@ce6406d8 src/field_control_avatar.c:601-604 GetInteractedWaterScript: facing MB_FAST_WATER with a Surf user runs EventScript_CurrentTooFast instead of Surf. Every shore at elevation 3 next to the running current is fast water (B3F (20..21, 11), (27..28, 12); B4F (11..13, 13)), and the B3F currents at (15..24, 1..10) have no shore: while the current runs a player never steps onto a current tile, so the only rides are these scripted ones after a fall",
+        "generator_fix": "frlg_decomp_map_builder: link a hole into SeafoamIslands_B3F or _B4F to where that floor's EnterByFalling ride ends while its current runs (needs the story_state op after it to undo the link)"
+      },
+      "status": "candidate"
+    },
+    {
+      "op": "link",
+      "kind": "warp",
+      "index": 8,
+      "to_map": "SeafoamIslands_B4F",
+      "to_point": "current_ride_stairs",
+      "why": "generator_gap",
+      "evidence": {
+        "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B3F/map.json:161: this hole drops to SeafoamIslands_B4F warp_3, a northward current tile",
+        "fall": "pret/pokefirered@ce6406d8 src/field_effect.c:1274-1289 FallWarpEffect_7: landing on surfable water in B3F or B4F (src/overworld.c:898-907) starts surfing and sets VAR_TEMP_1 to 1, which runs the floor's OnFrame EnterByFalling script",
+        "ride": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B4F/scripts.inc:87-100, 121-140: unless both B4F boulders are present, SeafoamIslands_B4F_EventScript_EnterByFalling rides the current to (12, 13) (RideCurrentFar from x 8, RideCurrentClose from x 9) and special SeafoamIslandsB4F_CurrentDumpsPlayerOnLand (src/field_player_avatar.c:1603-1610: CreateStopSurfingTask(DIR_NORTH)) jumps the player onto the stairs at (12, 12), on foot",
+        "player_steps": "pret/pokefirered@ce6406d8 src/field_control_avatar.c:601-604 GetInteractedWaterScript: facing MB_FAST_WATER with a Surf user runs EventScript_CurrentTooFast instead of Surf. Every shore at elevation 3 next to the running current is fast water (B3F (20..21, 11), (27..28, 12); B4F (11..13, 13)), and the B3F currents at (15..24, 1..10) have no shore: while the current runs a player never steps onto a current tile, so the only rides are these scripted ones after a fall",
+        "generator_fix": "frlg_decomp_map_builder: link a hole into SeafoamIslands_B3F or _B4F to where that floor's EnterByFalling ride ends while its current runs (needs the story_state op after it to undo the link)"
+      },
+      "status": "candidate"
+    },
+    {
+      "op": "link",
+      "kind": "warp",
+      "index": 7,
+      "to_map": "SeafoamIslands_B4F",
+      "to_point": "warp_2",
+      "why": "story_state",
+      "when": {"flag": "FLAG_STOPPED_SEAFOAM_B4F_CURRENT"},
+      "evidence": {
+        "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B3F/map.json:154: the hole drops to SeafoamIslands_B4F warp_2 (8, 17)",
+        "flag": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B4F/scripts.inc:21-36, 88-93, 116-119: OnTransition sets FLAG_STOPPED_SEAFOAM_B4F_CURRENT once both FLAG_HIDE_SEAFOAM_B4F_BOULDER_1 and _2 are clear, before the OnFrame EnterByFalling script, which then finds both boulders and releases the player where they fell (CurrentBlocked). So the fall that follows the second boulder already lands here: a consumer sets the flag once both boulders have fallen",
+        "note": "undoes the ride link above: the hole lands on its decomp warp again"
+      },
+      "status": "candidate"
+    },
+    {
+      "op": "link",
+      "kind": "warp",
+      "index": 8,
+      "to_map": "SeafoamIslands_B4F",
+      "to_point": "warp_3",
+      "why": "story_state",
+      "when": {"flag": "FLAG_STOPPED_SEAFOAM_B4F_CURRENT"},
+      "evidence": {
+        "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B3F/map.json:161: the hole drops to SeafoamIslands_B4F warp_3 (9, 17)",
+        "flag": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B4F/scripts.inc:21-36, 88-93, 116-119: OnTransition sets FLAG_STOPPED_SEAFOAM_B4F_CURRENT once both FLAG_HIDE_SEAFOAM_B4F_BOULDER_1 and _2 are clear, before the OnFrame EnterByFalling script, which then finds both boulders and releases the player where they fell (CurrentBlocked). So the fall that follows the second boulder already lands here: a consumer sets the flag once both boulders have fallen",
+        "note": "undoes the ride link above: the hole lands on its decomp warp again"
+      },
+      "status": "candidate"
     }
   ]
 }
