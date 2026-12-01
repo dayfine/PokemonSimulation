@@ -27,6 +27,28 @@
         "blockdata": "MB_NORMAL, no collision, elevation 0 (walled in on all four sides, unreachable)"
       },
       "status": "candidate"
+    },
+    {
+      "op": "point",
+      "name": "current_ride_lake",
+      "coord": [27, 18],
+      "why": "generator_gap",
+      "evidence": {
+        "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B4F/scripts.inc:72-85: where the current from B3F leaves the player, surfing, after EnterOnCurrent walks up from the warp at (27, 21)",
+        "generator_fix": "frlg_decomp_map_builder: link a hole into SeafoamIslands_B3F or _B4F to where that floor's EnterByFalling ride ends while its current runs (needs the story_state op after it to undo the link)"
+      },
+      "status": "candidate"
+    },
+    {
+      "op": "point",
+      "name": "current_ride_stairs",
+      "coord": [12, 12],
+      "why": "generator_gap",
+      "evidence": {
+        "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B4F/scripts.inc:87-140 and src/field_player_avatar.c:1603-1610: where the current leaves a player who fell from B3F, on foot on the rock stairs (MB_ROCK_STAIRS, elevation 3)",
+        "generator_fix": "frlg_decomp_map_builder: link a hole into SeafoamIslands_B3F or _B4F to where that floor's EnterByFalling ride ends while its current runs (needs the story_state op after it to undo the link)"
+      },
+      "status": "candidate"
     }
   ]
 }
