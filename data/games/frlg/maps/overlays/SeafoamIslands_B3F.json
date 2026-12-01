@@ -6,10 +6,7 @@
       "op": "object",
       "action": "update",
       "name": "pushable_boulder",
-      "at": [
-        12,
-        16
-      ],
+      "at": [12, 16],
       "set": {
         "reveals_on_fall": "FLAG_HIDE_SEAFOAM_B4F_BOULDER_2"
       },
@@ -25,10 +22,7 @@
       "op": "object",
       "action": "update",
       "name": "pushable_boulder",
-      "at": [
-        6,
-        17
-      ],
+      "at": [6, 17],
       "set": {
         "reveals_on_fall": "FLAG_HIDE_SEAFOAM_B4F_BOULDER_1"
       },
@@ -42,145 +36,10 @@
     },
     {
       "op": "tile",
-      "coords": [
-        [
-          15,
-          5
-        ],
-        [
-          16,
-          5
-        ],
-        [
-          17,
-          5
-        ],
-        [
-          18,
-          5
-        ],
-        [
-          19,
-          5
-        ],
-        [
-          20,
-          5
-        ],
-        [
-          21,
-          5
-        ],
-        [
-          22,
-          5
-        ],
-        [
-          23,
-          5
-        ],
-        [
-          24,
-          5
-        ],
-        [
-          15,
-          6
-        ],
-        [
-          16,
-          6
-        ],
-        [
-          17,
-          6
-        ],
-        [
-          18,
-          6
-        ],
-        [
-          19,
-          6
-        ],
-        [
-          20,
-          6
-        ],
-        [
-          21,
-          6
-        ],
-        [
-          22,
-          6
-        ],
-        [
-          23,
-          6
-        ],
-        [
-          24,
-          6
-        ],
-        [
-          23,
-          7
-        ],
-        [
-          24,
-          7
-        ],
-        [
-          26,
-          17
-        ],
-        [
-          25,
-          18
-        ],
-        [
-          26,
-          18
-        ],
-        [
-          25,
-          19
-        ],
-        [
-          26,
-          19
-        ],
-        [
-          25,
-          20
-        ],
-        [
-          26,
-          20
-        ],
-        [
-          25,
-          21
-        ],
-        [
-          26,
-          21
-        ],
-        [
-          25,
-          22
-        ],
-        [
-          26,
-          22
-        ]
-      ],
+      "coords": [[15, 5], [16, 5], [17, 5], [18, 5], [19, 5], [20, 5], [21, 5], [22, 5], [23, 5], [24, 5], [15, 6], [16, 6], [17, 6], [18, 6], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [23, 7], [24, 7], [26, 17], [25, 18], [26, 18], [25, 19], [26, 19], [25, 20], [26, 20], [25, 21], [26, 21], [25, 22], [26, 22]],
       "glyph": "#",
       "why": "story_state",
-      "when": {
-        "flag": "FLAG_STOPPED_SEAFOAM_B3F_CURRENT"
-      },
+      "when": {"flag": "FLAG_STOPPED_SEAFOAM_B3F_CURRENT"},
       "evidence": {
         "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B3F/scripts.inc:8-26: SeafoamIslands_B3F_OnTransition sets FLAG_STOPPED_SEAFOAM_B3F_CURRENT once both FLAG_HIDE_SEAFOAM_B3F_BOULDER_1 and _2 are clear (both boulders have fallen in from the floor above), and while it is set runs setmaplayoutindex LAYOUT_SEAFOAM_ISLANDS_B3F_CURRENT_STOPPED; the flag is never cleared",
         "layout": "pret/pokefirered@ce6406d8 data/layouts/layouts.json:3131 LAYOUT_SEAFOAM_ISLANDS_B3F_CURRENT_STOPPED, data/layouts/SeafoamIslands_B3F_CurrentStopped/map.bin, decoded with the generator's grid(): these tiles are '#' there and 'w' in the base layout",
@@ -190,33 +49,10 @@
     },
     {
       "op": "tile",
-      "coords": [
-        [
-          25,
-          15
-        ],
-        [
-          26,
-          15
-        ],
-        [
-          25,
-          16
-        ],
-        [
-          26,
-          16
-        ],
-        [
-          25,
-          17
-        ]
-      ],
+      "coords": [[25, 15], [26, 15], [25, 16], [26, 16], [25, 17]],
       "glyph": "~",
       "why": "story_state",
-      "when": {
-        "flag": "FLAG_STOPPED_SEAFOAM_B3F_CURRENT"
-      },
+      "when": {"flag": "FLAG_STOPPED_SEAFOAM_B3F_CURRENT"},
       "evidence": {
         "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B3F/scripts.inc:8-26: SeafoamIslands_B3F_OnTransition sets FLAG_STOPPED_SEAFOAM_B3F_CURRENT once both FLAG_HIDE_SEAFOAM_B3F_BOULDER_1 and _2 are clear (both boulders have fallen in from the floor above), and while it is set runs setmaplayoutindex LAYOUT_SEAFOAM_ISLANDS_B3F_CURRENT_STOPPED; the flag is never cleared",
         "layout": "pret/pokefirered@ce6406d8 data/layouts/layouts.json:3131 LAYOUT_SEAFOAM_ISLANDS_B3F_CURRENT_STOPPED, data/layouts/SeafoamIslands_B3F_CurrentStopped/map.bin, decoded with the generator's grid(): these tiles are '~' there and 'w' in the base layout",

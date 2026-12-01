@@ -4,37 +4,10 @@
   "operations": [
     {
       "op": "tile",
-      "coords": [
-        [
-          8,
-          19
-        ],
-        [
-          9,
-          19
-        ],
-        [
-          8,
-          20
-        ],
-        [
-          9,
-          20
-        ],
-        [
-          8,
-          21
-        ],
-        [
-          9,
-          21
-        ]
-      ],
+      "coords": [[8, 19], [9, 19], [8, 20], [9, 20], [8, 21], [9, 21]],
       "glyph": "#",
       "why": "story_state",
-      "when": {
-        "flag": "FLAG_STOPPED_SEAFOAM_B4F_CURRENT"
-      },
+      "when": {"flag": "FLAG_STOPPED_SEAFOAM_B4F_CURRENT"},
       "evidence": {
         "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B4F/scripts.inc:21-40: SeafoamIslands_B4F_OnTransition sets FLAG_STOPPED_SEAFOAM_B4F_CURRENT once both FLAG_HIDE_SEAFOAM_B4F_BOULDER_1 and _2 are clear (both boulders have fallen in from the floor above), and while it is set runs setmaplayoutindex LAYOUT_SEAFOAM_ISLANDS_B4F_CURRENT_STOPPED; the flag is never cleared",
         "layout": "pret/pokefirered@ce6406d8 data/layouts/layouts.json:3143 LAYOUT_SEAFOAM_ISLANDS_B4F_CURRENT_STOPPED, data/layouts/SeafoamIslands_B4F_CurrentStopped/map.bin, decoded with the generator's grid(): these tiles are '#' there and 'w' in the base layout",
@@ -44,17 +17,10 @@
     },
     {
       "op": "tile",
-      "coords": [
-        [
-          35,
-          19
-        ]
-      ],
+      "coords": [[35, 19]],
       "glyph": "~",
       "why": "story_state",
-      "when": {
-        "flag": "FLAG_STOPPED_SEAFOAM_B4F_CURRENT"
-      },
+      "when": {"flag": "FLAG_STOPPED_SEAFOAM_B4F_CURRENT"},
       "evidence": {
         "source": "pret/pokefirered@ce6406d8 data/maps/SeafoamIslands_B4F/scripts.inc:21-40: SeafoamIslands_B4F_OnTransition sets FLAG_STOPPED_SEAFOAM_B4F_CURRENT once both FLAG_HIDE_SEAFOAM_B4F_BOULDER_1 and _2 are clear (both boulders have fallen in from the floor above), and while it is set runs setmaplayoutindex LAYOUT_SEAFOAM_ISLANDS_B4F_CURRENT_STOPPED; the flag is never cleared",
         "layout": "pret/pokefirered@ce6406d8 data/layouts/layouts.json:3143 LAYOUT_SEAFOAM_ISLANDS_B4F_CURRENT_STOPPED, data/layouts/SeafoamIslands_B4F_CurrentStopped/map.bin, decoded with the generator's grid(): these tiles are '~' there and 'w' in the base layout",

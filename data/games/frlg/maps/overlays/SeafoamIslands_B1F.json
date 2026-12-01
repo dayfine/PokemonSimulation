@@ -6,10 +6,7 @@
       "op": "object",
       "action": "update",
       "name": "pushable_boulder",
-      "at": [
-        22,
-        8
-      ],
+      "at": [22, 8],
       "set": {
         "reveals_on_fall": "FLAG_HIDE_SEAFOAM_B2F_BOULDER_1"
       },
@@ -25,10 +22,7 @@
       "op": "object",
       "action": "update",
       "name": "pushable_boulder",
-      "at": [
-        30,
-        8
-      ],
+      "at": [30, 8],
       "set": {
         "reveals_on_fall": "FLAG_HIDE_SEAFOAM_B2F_BOULDER_2"
       },
