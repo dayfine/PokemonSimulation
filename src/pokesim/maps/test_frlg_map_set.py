@@ -23,7 +23,7 @@ class MapSetTest(unittest.TestCase):
         self.assertEqual(set(status), files)
         self.assertFalse((map_set.ROOT / 'data/games/frlg/maps/source-candidate').exists())
         self.assertEqual(list(status.values()).count('verified'), 57)
-        self.assertEqual(list(status.values()).count('candidate'), 173)
+        self.assertEqual(list(status.values()).count('candidate'), 195)
 
     def test_centers_and_elevators_are_scripted_not_candidates(self):
         status = map_set.statuses(self.manifest)
