@@ -2700,7 +2700,7 @@
         {
           "name": "OneIsland_KindleRoad",
           "file": "data/games/frlg/maps/runtime/OneIsland_KindleRoad.json",
-          "sha256": "ac9bcff684f038b5e6423cdc2c9bc799696a739974db1c276befe9dd635b5077",
+          "sha256": "02a7537186352b945e74f76bc49e578abc0e5027a87a1a8e32ca522734d273f7",
           "source": {
             "decomp_file": "data/maps/OneIsland_KindleRoad/map.json",
             "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
@@ -2740,7 +2740,7 @@
           "status": "candidate",
           "base": {
             "file": "data/games/frlg/maps/base/OneIsland_KindleRoad.json",
-            "sha256": "ac9bcff684f038b5e6423cdc2c9bc799696a739974db1c276befe9dd635b5077"
+            "sha256": "02a7537186352b945e74f76bc49e578abc0e5027a87a1a8e32ca522734d273f7"
           }
         },
         {
@@ -4451,7 +4451,7 @@
         {
           "name": "Route11",
           "file": "data/games/frlg/maps/runtime/Route11.json",
-          "sha256": "4cf4d50378d864d70b3a409284c071f21bcac82912aff2a512a99e8152d7de07",
+          "sha256": "240db5511f91e6eda67250f7e90b393262e412548d9ff8bc6a19844eb147c59a",
           "source": {
             "decomp_file": "data/maps/Route11/map.json",
             "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
@@ -4491,7 +4491,7 @@
           "status": "candidate",
           "base": {
             "file": "data/games/frlg/maps/base/Route11.json",
-            "sha256": "4cf4d50378d864d70b3a409284c071f21bcac82912aff2a512a99e8152d7de07"
+            "sha256": "240db5511f91e6eda67250f7e90b393262e412548d9ff8bc6a19844eb147c59a"
           }
         },
         {
@@ -4682,7 +4682,7 @@
         {
           "name": "Route14",
           "file": "data/games/frlg/maps/runtime/Route14.json",
-          "sha256": "84a83f7226dce8beea025a94ba570c1b6be58220eb71eb62b238ded2d721f0f4",
+          "sha256": "d3b687084046c5e7e41f6242fabe94ff5a5a32d3e91a6bd0f8ffa81c430f2f91",
           "source": {
             "decomp_file": "data/maps/Route14/map.json",
             "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
@@ -4710,7 +4710,7 @@
           "status": "candidate",
           "base": {
             "file": "data/games/frlg/maps/base/Route14.json",
-            "sha256": "84a83f7226dce8beea025a94ba570c1b6be58220eb71eb62b238ded2d721f0f4"
+            "sha256": "d3b687084046c5e7e41f6242fabe94ff5a5a32d3e91a6bd0f8ffa81c430f2f91"
           }
         },
         {
@@ -5321,7 +5321,7 @@
         {
           "name": "Route25",
           "file": "data/games/frlg/maps/runtime/Route25.json",
-          "sha256": "8fdb04744b63fd3d24b6098e374f0b08664e33e356a25736b933b79935005696",
+          "sha256": "43e14aeafc58ca49f2529ec907a79ca4e5f2847c3c0190d455e06e07e1b14aef",
           "upstream_path": "SerialPrograms/Source/VideoGames/PokemonFRLG/Overworld/Maps/Route25.json",
           "source": {
             "decomp_file": "data/maps/Route25/map.json",
@@ -5367,7 +5367,7 @@
           },
           "base": {
             "file": "data/games/frlg/maps/base/Route25.json",
-            "sha256": "8fdb04744b63fd3d24b6098e374f0b08664e33e356a25736b933b79935005696"
+            "sha256": "43e14aeafc58ca49f2529ec907a79ca4e5f2847c3c0190d455e06e07e1b14aef"
           }
         },
         {
@@ -7928,7 +7928,7 @@
         {
           "name": "SixIsland_PatternBush",
           "file": "data/games/frlg/maps/runtime/SixIsland_PatternBush.json",
-          "sha256": "dd93af705c9740e7ba5b6608f036c43f7bc12859fad0f402fb860ee6c1349ad1",
+          "sha256": "bb28ffd91b1f40fb1c93948adce91b4d1b980a2e3741e80aafb41ca5c8af3bfc",
           "source": {
             "decomp_file": "data/maps/SixIsland_PatternBush/map.json",
             "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
@@ -7957,7 +7957,7 @@
           "status": "candidate",
           "base": {
             "file": "data/games/frlg/maps/base/SixIsland_PatternBush.json",
-            "sha256": "dd93af705c9740e7ba5b6608f036c43f7bc12859fad0f402fb860ee6c1349ad1"
+            "sha256": "bb28ffd91b1f40fb1c93948adce91b4d1b980a2e3741e80aafb41ca5c8af3bfc"
           }
         },
         {
@@ -8148,7 +8148,7 @@
         {
           "name": "ThreeIsland_BondBridge",
           "file": "data/games/frlg/maps/runtime/ThreeIsland_BondBridge.json",
-          "sha256": "c05c52726dae4a70471a9bc4a58b21b62531c995b3eec0cb0ef3ab5d9867f157",
+          "sha256": "c048259207ef9d07c97abad5552bd1ac4953f7cf4a6fce15b0e5e2a1454631f3",
           "source": {
             "decomp_file": "data/maps/ThreeIsland_BondBridge/map.json",
             "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
@@ -8176,7 +8176,7 @@
           "status": "candidate",
           "base": {
             "file": "data/games/frlg/maps/base/ThreeIsland_BondBridge.json",
-            "sha256": "c05c52726dae4a70471a9bc4a58b21b62531c995b3eec0cb0ef3ab5d9867f157"
+            "sha256": "c048259207ef9d07c97abad5552bd1ac4953f7cf4a6fce15b0e5e2a1454631f3"
           }
         },
         {

@@ -134,7 +134,7 @@
       "name": "picnicker",
       "coord": [19, 24],
       "wander": {"min": [14, 24], "max": [24, 24]},
-      "trainer": {"sight": 1, "looks": ["north", "east", "south", "west"]},
+      "trainer": {"sight": 1, "looks": ["east", "west"]},
       "source_event": 10,
       "source_script": "SixIsland_PatternBush_EventScript_Marcy"
     },

@@ -33,6 +33,14 @@ class TrainerTest(unittest.TestCase):
         self.assertEqual(data['trainer'], {'sight': 3, 'looks': ['north', 'south']})
         self.assertEqual(data['wander'], {'x0': 2, 'y0': 1, 'x1': 2, 'y1': 3})
 
+    def test_trainer_walking_back_and_forth_looks_along_the_walk(self):
+        # Kindle Road's Black Belt Hugh walks row 64 and never faces north or south.
+        data = frlg_maps.map_object(event(movement_type='MOVEMENT_TYPE_WALK_RIGHT_AND_LEFT'), TILES)
+        self.assertEqual(data['trainer'], {'sight': 3, 'looks': ['east', 'west']})
+        self.assertEqual(data['wander'], {'x0': 1, 'y0': 2, 'x1': 3, 'y1': 2})
+        data = frlg_maps.map_object(event(movement_type='MOVEMENT_TYPE_WALK_DOWN_AND_UP'), TILES)
+        self.assertEqual(data['trainer']['looks'], ['south', 'north'])
+
     def test_trainer_looking_around_looks_every_way(self):
         data = frlg_maps.map_object(event(movement_type='MOVEMENT_TYPE_LOOK_AROUND'), TILES)
         self.assertEqual(data['trainer']['looks'], frlg_maps.ALL_LOOKS)
