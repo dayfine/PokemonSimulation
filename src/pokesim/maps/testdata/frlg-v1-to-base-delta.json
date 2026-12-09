@@ -168,7 +168,8 @@
     "Route25": {
       "object_fields_added": ["item", "quantity", "source_event", "source_script"],
       "source_fields_added": ["item_identities"],
-      "hidden_items_added": true
+      "hidden_items_added": true,
+      "looks_narrowed": {"36,4": ["north", "east", "south", "west"]}
     },
     "Route25_SeaCottage": {
       "object_fields_added": ["source_event", "source_local_id", "source_script"],

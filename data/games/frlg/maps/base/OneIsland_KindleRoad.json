@@ -440,7 +440,7 @@
       "name": "crush_girl",
       "coord": [9, 53],
       "wander": {"min": [9, 46], "max": [9, 60]},
-      "trainer": {"sight": 1, "looks": ["north", "east", "south", "west"]},
+      "trainer": {"sight": 1, "looks": ["south", "north"]},
       "source_event": 5,
       "source_script": "OneIsland_KindleRoad_EventScript_Sharon"
     },
@@ -456,7 +456,7 @@
       "name": "black_belt",
       "coord": [16, 64],
       "wander": {"min": [14, 64], "max": [18, 64]},
-      "trainer": {"sight": 1, "looks": ["north", "east", "south", "west"]},
+      "trainer": {"sight": 1, "looks": ["west", "east"]},
       "source_event": 7,
       "source_script": "OneIsland_KindleRoad_EventScript_Shea"
     },
@@ -464,7 +464,7 @@
       "name": "black_belt",
       "coord": [11, 64],
       "wander": {"min": [9, 64], "max": [13, 64]},
-      "trainer": {"sight": 1, "looks": ["north", "east", "south", "west"]},
+      "trainer": {"sight": 1, "looks": ["east", "west"]},
       "source_event": 8,
       "source_script": "OneIsland_KindleRoad_EventScript_Hugh"
     },

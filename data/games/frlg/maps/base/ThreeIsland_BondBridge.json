@@ -125,7 +125,7 @@
       "name": "tuber_f",
       "coord": [50, 11],
       "wander": {"min": [48, 11], "max": [52, 11]},
-      "trainer": {"sight": 1, "looks": ["north", "east", "south", "west"]},
+      "trainer": {"sight": 1, "looks": ["west", "east"]},
       "source_event": 3,
       "source_script": "ThreeIsland_BondBridge_EventScript_Alexis"
     },

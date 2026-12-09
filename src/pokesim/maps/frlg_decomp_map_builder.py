@@ -839,6 +839,13 @@ TURNING_LOOKS = {
     'MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT': ['south', 'east'],
     'MOVEMENT_TYPE_WANDER_UP_AND_DOWN': ['north', 'south'],
     'MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT': ['west', 'east'],
+    #   A person who walks back and forth only ever faces the way they walk:
+    #   MovementType_WalkBackAndForth turns them to their start direction or
+    #   its opposite (pokefirered src/event_object_movement.c).
+    'MOVEMENT_TYPE_WALK_UP_AND_DOWN': ['north', 'south'],
+    'MOVEMENT_TYPE_WALK_DOWN_AND_UP': ['south', 'north'],
+    'MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT': ['west', 'east'],
+    'MOVEMENT_TYPE_WALK_RIGHT_AND_LEFT': ['east', 'west'],
 }
 ALL_LOOKS = ['north', 'east', 'south', 'west']
 

@@ -121,7 +121,8 @@ def undo_cut_tree_gates(data):
 # reproduce the v1 digests.
 FRLG_BASE_DELTA = ROOT / 'src/pokesim/maps/testdata/frlg-v1-to-base-delta.json'
 DELTA_KEYS = {'points_added', 'warps_linked', 'connections_added', 'object_fields_added',
-              'source_fields_added', 'elevation_omitted', 'water_was_wall', 'hidden_items_added'}
+              'source_fields_added', 'elevation_omitted', 'water_was_wall', 'hidden_items_added',
+              'looks_narrowed'}
 
 
 def undo_base_delta(game, data, deltas):
@@ -143,6 +144,12 @@ def undo_base_delta(game, data, deltas):
     if 'elevation_omitted' in delta:
         assert 'elevation' not in data and 'elevation_omitted' in delta['source_fields_added']
         data['elevation'] = delta['elevation_omitted']
+    # A trainer who walks back and forth looks only along the walk; v1 had them
+    # look every way, as anyone who moves on their own.
+    for tile, looks in delta.get('looks_narrowed', {}).items():
+        x, y = (int(v) for v in tile.split(','))
+        [obj] = [o for o in data['objects'] if (o['x'], o['y']) == (x, y)]
+        obj['trainer']['looks'] = looks
     for y, row in delta.get('water_was_wall', {}).items():
         now = data['tiles'][int(y)]
         assert all(a == b or (a, b) == ('#', 'w') for a, b in zip(row, now)), y
