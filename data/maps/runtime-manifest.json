@@ -2017,7 +2017,7 @@
         {
           "name": "MtEmber_Exterior",
           "file": "data/games/frlg/maps/runtime/MtEmber_Exterior.json",
-          "sha256": "15bebe640f9cf2344f0edeaaffc5e9b9e88495d265e123087a42dc5cc5029b1c",
+          "sha256": "6d5d0fc15843f3414f8134b8114c1f6f84a88a6246a91206005035a40f1c85e3",
           "source": {
             "decomp_file": "data/maps/MtEmber_Exterior/map.json",
             "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
@@ -2034,7 +2034,11 @@
               "target_game_relation": "native_decomp",
               "verification": "FRLG source-derived; collection not observed"
             },
-            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles",
+            "overlay": {
+              "file": "data/games/frlg/maps/overlays/MtEmber_Exterior.json",
+              "story_state": "complete"
+            }
           },
           "target_game": "frlg",
           "source_game": "firered",
@@ -2059,6 +2063,10 @@
           "base": {
             "file": "data/games/frlg/maps/base/MtEmber_Exterior.json",
             "sha256": "15bebe640f9cf2344f0edeaaffc5e9b9e88495d265e123087a42dc5cc5029b1c"
+          },
+          "overlay": {
+            "file": "data/games/frlg/maps/overlays/MtEmber_Exterior.json",
+            "sha256": "14ed4268da9399ec08cfbfe6f050e63122f2ba6a967ae1b7746cc56be9aa2b8c"
           }
         },
         {

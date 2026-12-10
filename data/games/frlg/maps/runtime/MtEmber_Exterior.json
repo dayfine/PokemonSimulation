@@ -17,7 +17,8 @@
       "target_game_relation": "native_decomp",
       "verification": "FRLG source-derived; collection not observed"
     },
-    "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+    "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles",
+    "overlay": {"file": "data/games/frlg/maps/overlays/MtEmber_Exterior.json", "story_state": "complete"}
   },
   "tiles": [
     "#############################..##########################",
@@ -59,7 +60,7 @@
     "#######.~~#...#......#......>.......#####################",
     "#######~~~#...#......#......>.......#####################",
     "#######~~~###.####..##......>......######################",
-    "########~~~##.....G.#####..#####..#######################",
+    "########~~~##.....G.#####..#####..########.##############",
     "#######~.~.~#......G#####..#####..#######..##############",
     "#######~~.~.####....~.~..~~~~G......###....##############",
     "########.~.....#...~~~.~~.~~~.G.....#......##############",
@@ -84,12 +85,12 @@
     "warp_5": [42, 39]
   },
   "warps": [
-    {"coord": [28, 48], "enter": "walk_south", "to_map": "OneIsland_KindleRoad", "to_point": "warp_0"},
-    {"coord": [29, 48], "enter": "walk_south", "to_map": "OneIsland_KindleRoad", "to_point": "warp_1"},
-    {"coord": [14, 24], "enter": "cave_entrance", "to_map": "MtEmber_SummitPath_1F", "to_point": "warp_0"},
-    {"coord": [39, 19], "enter": "cave_entrance", "to_map": "MtEmber_SummitPath_3F", "to_point": "warp_1"},
-    {"coord": [29, 7], "enter": "walk_north", "to_map": "MtEmber_Summit", "to_point": "warp_0"},
-    {"coord": [42, 39], "enter": "walk_into", "to_map": "MtEmber_RubyPath_1F", "to_point": "warp_0"}
+    {"enter": "walk_south", "to_map": "OneIsland_KindleRoad", "to_point": "warp_0", "coord": [28, 48]},
+    {"enter": "walk_south", "to_map": "OneIsland_KindleRoad", "to_point": "warp_1", "coord": [29, 48]},
+    {"enter": "cave_entrance", "to_map": "MtEmber_SummitPath_1F", "to_point": "warp_0", "coord": [14, 24]},
+    {"enter": "cave_entrance", "to_map": "MtEmber_SummitPath_3F", "to_point": "warp_1", "coord": [39, 19]},
+    {"enter": "walk_north", "to_map": "MtEmber_Summit", "to_point": "warp_0", "coord": [29, 7]},
+    {"enter": "walk_into", "to_map": "MtEmber_RubyPath_1F", "to_point": "warp_0", "coord": [42, 39]}
   ],
   "flag_sets": {},
   "connections": [],
@@ -156,151 +157,151 @@
   "npcs": [
     {
       "name": "hiker",
-      "coord": [29, 45],
       "source_event": 0,
-      "source_script": "MtEmber_Exterior_EventScript_ExplosionTutor"
+      "source_script": "MtEmber_Exterior_EventScript_ExplosionTutor",
+      "coord": [29, 45]
     },
     {
       "name": "rocket_m",
-      "coord": [41, 40],
       "hide_flag": "FLAG_HIDE_MT_EMBER_EXTERIOR_ROCKETS",
       "source_event": 1,
       "source_script": "MtEmber_Exterior_EventScript_Grunt1",
-      "source_local_id": "LOCALID_MT_EMBER_GRUNT1"
+      "source_local_id": "LOCALID_MT_EMBER_GRUNT1",
+      "coord": [41, 40]
     },
     {
       "name": "rocket_m",
-      "coord": [42, 40],
       "hide_flag": "FLAG_HIDE_MT_EMBER_EXTERIOR_ROCKETS",
       "source_event": 2,
       "source_script": "MtEmber_Exterior_EventScript_Grunt2",
-      "source_local_id": "LOCALID_MT_EMBER_GRUNT2"
+      "source_local_id": "LOCALID_MT_EMBER_GRUNT2",
+      "coord": [42, 40]
     },
     {
       "name": "crush_girl",
-      "coord": [22, 35],
       "path": [["south", 3], ["east", 5], ["north", 3], ["west", 5]],
       "trainer": {"sight": 1, "looks": ["north", "east", "south", "west"]},
       "source_event": 3,
-      "source_script": "MtEmber_Exterior_EventScript_Jocelyn"
+      "source_script": "MtEmber_Exterior_EventScript_Jocelyn",
+      "coord": [22, 35]
     },
     {
       "name": "camper",
-      "coord": [15, 28],
       "facing": "south",
       "trainer": {"sight": 5},
       "source_event": 4,
-      "source_script": "MtEmber_Exterior_EventScript_Logan"
+      "source_script": "MtEmber_Exterior_EventScript_Logan",
+      "coord": [15, 28]
     },
     {
       "name": "picnicker",
-      "coord": [14, 42],
       "trainer": {"sight": 3, "looks": ["south", "west"]},
       "source_event": 5,
-      "source_script": "MtEmber_Exterior_EventScript_Beth"
+      "source_script": "MtEmber_Exterior_EventScript_Beth",
+      "coord": [14, 42]
     },
     {
       "name": "rock_smash_rock",
-      "coord": [29, 41],
       "hide_flag": "FLAG_TEMP_12",
       "source_event": 6,
-      "source_script": "EventScript_RockSmash"
+      "source_script": "EventScript_RockSmash",
+      "coord": [29, 41]
     },
     {
       "name": "rock_smash_rock",
-      "coord": [30, 42],
       "hide_flag": "FLAG_TEMP_13",
       "source_event": 7,
-      "source_script": "EventScript_RockSmash"
+      "source_script": "EventScript_RockSmash",
+      "coord": [30, 42]
     },
     {
       "name": "pushable_boulder",
-      "coord": [22, 45],
       "pushable": true,
       "source_event": 8,
-      "source_script": "EventScript_StrengthBoulder"
+      "source_script": "EventScript_StrengthBoulder",
+      "coord": [22, 45]
     },
     {
       "name": "pushable_boulder",
-      "coord": [17, 46],
       "pushable": true,
       "source_event": 9,
-      "source_script": "EventScript_StrengthBoulder"
+      "source_script": "EventScript_StrengthBoulder",
+      "coord": [17, 46]
     },
     {
       "name": "pushable_boulder",
-      "coord": [36, 14],
       "pushable": true,
       "source_event": 10,
-      "source_script": "EventScript_StrengthBoulder"
+      "source_script": "EventScript_StrengthBoulder",
+      "coord": [36, 14]
     },
     {
       "name": "rock_smash_rock",
-      "coord": [34, 14],
       "hide_flag": "FLAG_TEMP_14",
       "source_event": 11,
-      "source_script": "EventScript_RockSmash"
+      "source_script": "EventScript_RockSmash",
+      "coord": [34, 14]
     },
     {
       "name": "rock_smash_rock",
-      "coord": [36, 15],
       "hide_flag": "FLAG_TEMP_15",
       "source_event": 12,
-      "source_script": "EventScript_RockSmash"
+      "source_script": "EventScript_RockSmash",
+      "coord": [36, 15]
     },
     {
       "name": "pushable_boulder",
-      "coord": [35, 14],
       "pushable": true,
       "source_event": 13,
-      "source_script": "EventScript_StrengthBoulder"
+      "source_script": "EventScript_StrengthBoulder",
+      "coord": [35, 14]
     },
     {
       "name": "pushable_boulder",
-      "coord": [35, 17],
       "pushable": true,
       "source_event": 14,
-      "source_script": "EventScript_StrengthBoulder"
+      "source_script": "EventScript_StrengthBoulder",
+      "coord": [35, 17]
     },
     {
       "name": "rock_smash_rock",
-      "coord": [18, 39],
       "hide_flag": "FLAG_TEMP_16",
       "source_event": 15,
-      "source_script": "EventScript_RockSmash"
+      "source_script": "EventScript_RockSmash",
+      "coord": [18, 39]
     },
     {
       "name": "rock_smash_rock",
-      "coord": [19, 40],
       "hide_flag": "FLAG_TEMP_17",
       "source_event": 16,
-      "source_script": "EventScript_RockSmash"
+      "source_script": "EventScript_RockSmash",
+      "coord": [19, 40]
     }
   ],
   "items": [
     {
       "name": "item_ball",
-      "coord": [13, 6],
       "source_event": 17,
       "hide_flag": "FLAG_HIDE_MT_EMBER_EXTERIOR_ULTRA_BALL",
       "source_script": "MtEmber_Exterior_EventScript_ItemUltraBall",
-      "item": "ultra_ball"
+      "item": "ultra_ball",
+      "coord": [13, 6]
     },
     {
       "name": "item_ball",
-      "coord": [38, 10],
       "source_event": 18,
       "hide_flag": "FLAG_HIDE_MT_EMBER_EXTERIOR_FIRE_STONE",
       "source_script": "MtEmber_Exterior_EventScript_ItemFireStone",
-      "item": "fire_stone"
+      "item": "fire_stone",
+      "coord": [38, 10]
     },
     {
       "name": "item_ball",
-      "coord": [48, 20],
       "source_event": 19,
       "hide_flag": "FLAG_HIDE_MT_EMBER_EXTERIOR_DIRE_HIT",
       "source_script": "MtEmber_Exterior_EventScript_ItemDireHit",
-      "item": "dire_hit"
+      "item": "dire_hit",
+      "coord": [48, 20]
     }
   ]
 }
