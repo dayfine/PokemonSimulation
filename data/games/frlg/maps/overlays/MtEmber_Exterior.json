@@ -1,0 +1,19 @@
+{
+  "format": "pokesim-map-overlay/1",
+  "map": "MtEmber_Exterior",
+  "operations": [
+    {
+      "op": "tile",
+      "coords": [[42, 39]],
+      "glyph": ".",
+      "why": "story_state",
+      "when": {"flag": "VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F"},
+      "evidence": {
+        "source": "pret/pokefirered@ce6406d8 data/maps/MtEmber_Exterior/scripts.inc: MtEmber_Exterior_OnLoad runs MtEmber_Exterior_EventScript_OpenCave once VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F >= 4 (Celio has asked for the Ruby), which does `setmetatile 42, 39, METATILE_MtEmber_CaveEntrance, 0` (collision 0). The base keeps the blockdata's rock there, so the warp to MtEmber_RubyPath_1F at (42, 39) was unreachable",
+        "console": "GamePilot sevii_story 08 on the Switch, 2026-12-09: the mouth is open at (42, 39) with the player at (41, 41) after both Rocket grunts; the run then failed no_route to MtEmber_RubyPath_1F",
+        "state": "rock in the new game, cave mouth once the var reaches 4; the var never goes back below 4"
+      },
+      "status": "verified"
+    }
+  ]
+}
