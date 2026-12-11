@@ -1,5 +1,8 @@
 # FRLG battle benchmarks
 
+For Scarlet/Violet late-game boss plans (gen9 singles, doubles and multi battles), see
+[the SV boss plans](sv/README.md).
+
 See the [updated C comparison and top ten](pokeguy-c-comparison.md) and
 [incremental player strategies](player-strategies.md) for the current controller.
 
