@@ -1,0 +1,61 @@
+{
+  "format": "pokesim-sv-team/1",
+  "source": "Research proposal of 2026-12-10 (sv-team-report): six members, slot 1 is the move the script repeats",
+  "assumptions": "IVs 31; EVs 252 HP and 252 in the attacking stat; Adamant for physical, Modest for special; no PP Ups",
+  "members": {
+    "skeledirge": {
+      "species": "Skeledirge",
+      "ability": "Blaze",
+      "item": "Shell Bell",
+      "nature": "Modest",
+      "evs": {"hp": 252, "spa": 252, "spd": 4},
+      "tera": "Fire",
+      "moves": ["Torch Song", "Shadow Ball", "Earth Power", "Slack Off"]
+    },
+    "ironhands": {
+      "species": "Iron Hands",
+      "ability": "Quark Drive",
+      "item": "Punching Glove",
+      "nature": "Adamant",
+      "evs": {"hp": 252, "atk": 252, "spd": 4},
+      "tera": "Fighting",
+      "moves": ["Drain Punch", "Thunder Punch", "Close Combat", "Belly Drum"]
+    },
+    "sylveon": {
+      "species": "Sylveon",
+      "ability": "Pixilate",
+      "item": "Metronome",
+      "nature": "Modest",
+      "evs": {"hp": 252, "spa": 252, "def": 4},
+      "tera": "Fairy",
+      "moves": ["Hyper Voice", "Moonblast", "Shadow Ball", "Calm Mind"]
+    },
+    "gholdengo": {
+      "species": "Gholdengo",
+      "ability": "Good as Gold",
+      "item": "Leftovers",
+      "nature": "Modest",
+      "evs": {"hp": 252, "spa": 252, "spd": 4},
+      "tera": "Steel",
+      "moves": ["Shadow Ball", "Make It Rain", "Flash Cannon", "Recover"]
+    },
+    "azumarill": {
+      "species": "Azumarill",
+      "ability": "Huge Power",
+      "item": "Mystic Water",
+      "nature": "Adamant",
+      "evs": {"hp": 252, "atk": 252, "spd": 4},
+      "tera": "Water",
+      "moves": ["Liquidation", "Play Rough", "Ice Punch", "Belly Drum"]
+    },
+    "annihilape": {
+      "species": "Annihilape",
+      "ability": "Vital Spirit",
+      "item": "Leftovers",
+      "nature": "Adamant",
+      "evs": {"hp": 252, "atk": 252, "spd": 4},
+      "tera": "Ghost",
+      "moves": ["Rage Fist", "Drain Punch", "Close Combat", "Bulk Up"]
+    }
+  }
+}

@@ -1,0 +1,2021 @@
+{
+  "ryme": {
+    "name": "Ryme (Montenevera Gym)",
+    "format": "doubles",
+    "foes": [
+      {"species": "Banette", "level": 41, "ability": "Insomnia", "moves": ["Icy Wind", "Sucker Punch", "Shadow Sneak"]},
+      {"species": "Mimikyu", "level": 41, "ability": "Disguise", "moves": ["Light Screen", "Shadow Sneak", "Slash"]},
+      {"species": "Houndstone", "level": 41, "ability": "Sand Rush", "moves": ["Play Rough", "Crunch", "Phantom Force"]},
+      {
+        "species": "Toxtricity-Low-Key",
+        "level": 42,
+        "ability": "Punk Rock",
+        "moves": ["Discharge", "Hex", "Hyper Voice"],
+        "tera": "Ghost"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Ryme (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/gyms.shtml"
+    ],
+    "format_source": "Bulbapedia Ryme: \"Ryme is always faced in a Double Battle\"; Serebii gyms: \"This is a Double Battle\"",
+    "unmodelled": ["Audience cheers (stat boosts to the cheered side) are not modelled."]
+  },
+  "tulip": {
+    "name": "Tulip (Alfornada Gym)",
+    "format": "singles",
+    "foes": [
+      {"species": "Farigiraf", "level": 44, "ability": "Armor Tail", "moves": ["Crunch", "Zen Headbutt", "Reflect"]},
+      {
+        "species": "Gardevoir",
+        "level": 44,
+        "ability": "Synchronize",
+        "moves": ["Psychic", "Dazzling Gleam", "Energy Ball"]
+      },
+      {
+        "species": "Espathra",
+        "level": 44,
+        "ability": "Opportunist",
+        "moves": ["Psychic", "Quick Attack", "Shadow Ball"]
+      },
+      {
+        "species": "Florges",
+        "level": 45,
+        "ability": "Flower Veil",
+        "moves": ["Psychic", "Moonblast", "Petal Blizzard"],
+        "tera": "Psychic"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Tulip (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/gyms.shtml"
+    ],
+    "format_source": "Serebii gyms and Bulbapedia list a standard Gym battle (no Double Battle note, unlike Ryme)"
+  },
+  "grusha": {
+    "name": "Grusha (Glaseado Gym)",
+    "format": "singles",
+    "foes": [
+      {"species": "Frosmoth", "level": 47, "ability": "Shield Dust", "moves": ["Blizzard", "Bug Buzz", "Tailwind"]},
+      {"species": "Beartic", "level": 47, "ability": "Snow Cloak", "moves": ["Aqua Jet", "Icicle Crash", "Earthquake"]},
+      {"species": "Cetitan", "level": 47, "ability": "Thick Fat", "moves": ["Ice Spinner", "Liquidation", "Ice Shard"]},
+      {
+        "species": "Altaria",
+        "level": 48,
+        "ability": "Natural Cure",
+        "moves": ["Ice Beam", "Dragon Pulse", "Moonblast", "Hurricane"],
+        "tera": "Ice"
+      }
+    ],
+    "sources": ["https://www.serebii.net/scarletviolet/gyms.shtml"],
+    "format_source": "Serebii gyms: standard Gym battle (Bulbapedia page could not be fetched from the Wayback Machine)"
+  },
+  "rika": {
+    "name": "Rika (Elite Four)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Whiscash",
+        "level": 57,
+        "ability": "Oblivious",
+        "moves": ["Muddy Water", "Earth Power", "Blizzard", "Future Sight"]
+      },
+      {
+        "species": "Camerupt",
+        "level": 57,
+        "ability": "Magma Armor",
+        "moves": ["Earth Power", "Fire Blast", "Flash Cannon", "Yawn"]
+      },
+      {
+        "species": "Donphan",
+        "level": 57,
+        "ability": "Sturdy",
+        "moves": ["Earthquake", "Stone Edge", "Iron Head", "Poison Jab"]
+      },
+      {
+        "species": "Dugtrio",
+        "level": 57,
+        "ability": "Sand Veil",
+        "moves": ["Earthquake", "Rock Slide", "Sucker Punch", "Sandstorm"]
+      },
+      {
+        "species": "Clodsire",
+        "level": 58,
+        "ability": "Water Absorb",
+        "moves": ["Earthquake", "Liquidation", "Toxic", "Protect"],
+        "tera": "Ground"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Rika (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/elitefour.shtml"
+    ],
+    "format_source": "Bulbapedia/Serebii Elite Four: standard Champion Assessment battles (single)"
+  },
+  "poppy": {
+    "name": "Poppy (Elite Four)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Copperajah",
+        "level": 58,
+        "ability": "Sheer Force",
+        "moves": ["High Horsepower", "Play Rough", "Heavy Slam", "Stealth Rock"]
+      },
+      {
+        "species": "Magnezone",
+        "level": 58,
+        "ability": "Sturdy",
+        "moves": ["Discharge", "Flash Cannon", "Light Screen", "Tri Attack"]
+      },
+      {
+        "species": "Bronzong",
+        "level": 58,
+        "ability": "Levitate",
+        "moves": ["Iron Head", "Zen Headbutt", "Rock Blast", "Earthquake"]
+      },
+      {
+        "species": "Corviknight",
+        "level": 58,
+        "ability": "Pressure",
+        "moves": ["Brave Bird", "Iron Head", "Body Press", "Iron Defense"]
+      },
+      {
+        "species": "Tinkaton",
+        "level": 59,
+        "ability": "Mold Breaker",
+        "moves": ["Play Rough", "Gigaton Hammer", "Brick Break", "Stone Edge"],
+        "tera": "Steel"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Poppy (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/elitefour.shtml"
+    ],
+    "format_source": "Bulbapedia/Serebii Elite Four: standard Champion Assessment battles (single)"
+  },
+  "larry": {
+    "name": "Larry (Elite Four)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Tropius",
+        "level": 59,
+        "ability": "Chlorophyll",
+        "moves": ["Air Slash", "Solar Beam", "Dragon Pulse", "Sunny Day"]
+      },
+      {
+        "species": "Oricorio",
+        "level": 59,
+        "ability": "Dancer",
+        "moves": ["Revelation Dance", "Air Slash", "Teeter Dance", "Icy Wind"]
+      },
+      {
+        "species": "Altaria",
+        "level": 59,
+        "ability": "Natural Cure",
+        "moves": ["Moonblast", "Flamethrower", "Ice Beam", "Dragon Pulse"]
+      },
+      {
+        "species": "Staraptor",
+        "level": 59,
+        "ability": "Intimidate",
+        "moves": ["Facade", "Brave Bird", "Close Combat", "Thief"]
+      },
+      {
+        "species": "Flamigo",
+        "level": 60,
+        "ability": "Scrappy",
+        "moves": ["Brave Bird", "Close Combat", "Throat Chop", "Liquidation"],
+        "tera": "Flying"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Larry (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/elitefour.shtml"
+    ],
+    "format_source": "Bulbapedia/Serebii Elite Four: standard Champion Assessment battles (single)"
+  },
+  "hassel": {
+    "name": "Hassel (Elite Four)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Noivern",
+        "level": 60,
+        "ability": "Infiltrator",
+        "moves": ["Air Slash", "Dragon Pulse", "Super Fang", "Hyper Voice"]
+      },
+      {
+        "species": "Haxorus",
+        "level": 60,
+        "ability": "Mold Breaker",
+        "moves": ["Dragon Claw", "Crunch", "Iron Head", "Rock Tomb"]
+      },
+      {
+        "species": "Dragalge",
+        "level": 60,
+        "ability": "Poison Point",
+        "moves": ["Sludge Bomb", "Dragon Pulse", "Hydro Pump", "Thunderbolt"]
+      },
+      {
+        "species": "Flapple",
+        "level": 60,
+        "ability": "Ripen",
+        "moves": ["Dragon Rush", "Seed Bomb", "Aerial Ace", "Leech Seed"]
+      },
+      {
+        "species": "Baxcalibur",
+        "level": 61,
+        "ability": "Thermal Exchange",
+        "moves": ["Icicle Crash", "Brick Break", "Glaive Rush"],
+        "tera": "Dragon"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Hassel (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/elitefour.shtml"
+    ],
+    "format_source": "Bulbapedia/Serebii Elite Four: standard Champion Assessment battles (single)"
+  },
+  "geeta": {
+    "name": "Top Champion Geeta",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Espathra",
+        "level": 61,
+        "ability": "Opportunist",
+        "moves": ["Lumina Crash", "Dazzling Gleam", "Quick Attack", "Reflect"]
+      },
+      {
+        "species": "Gogoat",
+        "level": 61,
+        "ability": "Sap Sipper",
+        "moves": ["Horn Leech", "Zen Headbutt", "Play Rough", "Bulk Up"]
+      },
+      {
+        "species": "Veluza",
+        "level": 61,
+        "ability": "Mold Breaker",
+        "moves": ["Aqua Jet", "Liquidation", "Psycho Cut", "Ice Fang"]
+      },
+      {
+        "species": "Avalugg",
+        "level": 61,
+        "ability": "Own Tempo",
+        "moves": ["Avalanche", "Crunch", "Earthquake", "Body Press"]
+      },
+      {
+        "species": "Kingambit",
+        "level": 61,
+        "ability": "Supreme Overlord",
+        "moves": ["Iron Head", "Kowtow Cleave", "Zen Headbutt", "Stone Edge"]
+      },
+      {
+        "species": "Glimmora",
+        "level": 62,
+        "ability": "Toxic Debris",
+        "moves": ["Tera Blast", "Sludge Wave", "Earth Power", "Dazzling Gleam"],
+        "tera": "Rock"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Geeta (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/elitefour.shtml"
+    ],
+    "format_source": "Bulbapedia/Serebii: single battle; Glimmora last, Tera Rock"
+  },
+  "nemona_champion": {
+    "name": "Champion Nemona (final, after the Champion Assessment)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Lycanroc",
+        "level": 65,
+        "ability": "Sand Rush",
+        "moves": ["Accelerock", "Drill Run", "Stone Edge", "Stealth Rock"]
+      },
+      {
+        "species": "Goodra",
+        "level": 65,
+        "ability": "Sap Sipper",
+        "moves": ["Dragon Pulse", "Muddy Water", "Ice Beam", "Sludge Bomb"]
+      },
+      {
+        "species": "Orthworm",
+        "level": 65,
+        "ability": "Earth Eater",
+        "moves": ["Iron Tail", "Body Press", "Earthquake", "Rock Blast"]
+      },
+      {
+        "species": "Pawmot",
+        "level": 65,
+        "ability": "Volt Absorb",
+        "moves": ["Double Shock", "Close Combat", "Ice Punch", "Quick Attack"]
+      },
+      {
+        "species": "Meowscarada",
+        "level": 66,
+        "ability": "Overgrow",
+        "moves": ["Flower Trick", "Thunder Punch", "Shadow Claw", "Play Rough"],
+        "tera": "Grass"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Nemona (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/victoryroad.shtml"
+    ],
+    "format_source": "Bulbapedia Nemona: single battle; player chose Fuecoco so Nemona has Meowscarada",
+    "notes": ["No EXP is gained in this battle (Bulbapedia)."]
+  },
+  "arven_final": {
+    "name": "Arven (Poco Path, Path of Legends finale)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Greedent",
+        "level": 58,
+        "ability": "Cheek Pouch",
+        "moves": ["Bullet Seed", "Body Slam", "Psychic Fangs", "Earthquake"]
+      },
+      {
+        "species": "Cloyster",
+        "level": 59,
+        "ability": "Skill Link",
+        "moves": ["Rock Blast", "Icicle Spear", "Liquidation", "Light Screen"]
+      },
+      {
+        "species": "Scovillain",
+        "level": 60,
+        "ability": "Chlorophyll",
+        "moves": ["Fire Blast", "Energy Ball", "Zen Headbutt", "Crunch"]
+      },
+      {
+        "species": "Toedscruel",
+        "level": 61,
+        "ability": "Mycelium Might",
+        "moves": ["Power Whip", "Earth Power", "Spore", "Sludge Bomb"]
+      },
+      {
+        "species": "Garganacl",
+        "level": 62,
+        "ability": "Purifying Salt",
+        "moves": ["Stone Edge", "Earthquake", "Body Press", "Stealth Rock"]
+      },
+      {
+        "species": "Mabosstiff",
+        "level": 63,
+        "ability": "Intimidate",
+        "moves": ["Crunch", "Psychic Fangs", "Fire Fang", "Play Rough"],
+        "tera": "Dark"
+      }
+    ],
+    "sources": ["https://bulbapedia.bulbagarden.net/wiki/Arven (via web.archive.org/web/2024id_ or 2025id_)"],
+    "format_source": "Bulbapedia Arven \"Second battle\": single trainer battle"
+  },
+  "penny_final": {
+    "name": "Penny (Starfall Street finale, Naranja/Uva Academy)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Umbreon",
+        "level": 62,
+        "ability": "Synchronize",
+        "moves": ["Dark Pulse", "Quick Attack", "Baby-Doll Eyes", "Psychic"]
+      },
+      {
+        "species": "Vaporeon",
+        "level": 62,
+        "ability": "Water Absorb",
+        "moves": ["Hydro Pump", "Quick Attack", "Baby-Doll Eyes", "Aurora Beam"]
+      },
+      {
+        "species": "Jolteon",
+        "level": 62,
+        "ability": "Quick Feet",
+        "moves": ["Thunder", "Quick Attack", "Baby-Doll Eyes", "Pin Missile"]
+      },
+      {
+        "species": "Flareon",
+        "level": 62,
+        "ability": "Flash Fire",
+        "moves": ["Flare Blitz", "Quick Attack", "Baby-Doll Eyes", "Fire Spin"]
+      },
+      {
+        "species": "Leafeon",
+        "level": 62,
+        "ability": "Leaf Guard",
+        "moves": ["Leaf Blade", "Quick Attack", "Baby-Doll Eyes", "X-Scissor"]
+      },
+      {
+        "species": "Sylveon",
+        "level": 63,
+        "ability": "Cute Charm",
+        "moves": ["Moonblast", "Quick Attack", "Baby-Doll Eyes", "Shadow Ball"],
+        "tera": "Fairy"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Penny (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/starfallstreet.shtml"
+    ],
+    "format_source": "Bulbapedia Penny \"first battle\": single trainer battle"
+  },
+  "ai_sada": {
+    "name": "AI Sada (Zero Lab, Scarlet)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Slither Wing",
+        "level": 66,
+        "ability": "Protosynthesis",
+        "moves": ["Lunge", "Leech Life", "Low Sweep", "Zen Headbutt"]
+      },
+      {
+        "species": "Scream Tail",
+        "level": 66,
+        "ability": "Protosynthesis",
+        "moves": ["Play Rough", "Drain Punch", "Ice Punch", "Zen Headbutt"]
+      },
+      {
+        "species": "Brute Bonnet",
+        "level": 66,
+        "ability": "Protosynthesis",
+        "moves": ["Earth Power", "Giga Drain", "Payback", "Sucker Punch"]
+      },
+      {
+        "species": "Flutter Mane",
+        "level": 66,
+        "ability": "Protosynthesis",
+        "moves": ["Power Gem", "Mystical Fire", "Shadow Ball", "Thunderbolt"]
+      },
+      {
+        "species": "Sandy Shocks",
+        "level": 66,
+        "ability": "Protosynthesis",
+        "moves": ["Discharge", "Earth Power", "Flash Cannon", "Power Gem"]
+      },
+      {
+        "species": "Roaring Moon",
+        "level": 67,
+        "ability": "Protosynthesis",
+        "moves": ["Dragon Claw", "Night Slash", "Stone Edge", "Earthquake"],
+        "item": "Booster Energy"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Sada (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/thewayhome.shtml"
+    ],
+    "format_source": "Serebii The Way Home: \"Single Battle\"",
+    "notes": [
+      "The Paradise Protection Protocol after it (Koraidon Lv72) is fought with the save's own ride legendary, not this team; not simulated."
+    ]
+  },
+  "ai_turo": {
+    "name": "AI Turo (Zero Lab, Violet)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Iron Moth",
+        "level": 66,
+        "ability": "Quark Drive",
+        "moves": ["Sludge Wave", "Fiery Dance", "Discharge", "Air Slash"]
+      },
+      {
+        "species": "Iron Bundle",
+        "level": 66,
+        "ability": "Quark Drive",
+        "moves": ["Drill Peck", "Water Pulse", "Freeze-Dry", "Snowscape"]
+      },
+      {
+        "species": "Iron Hands",
+        "level": 66,
+        "ability": "Quark Drive",
+        "moves": ["Thunder Punch", "Drain Punch", "Iron Head", "Fake Out"]
+      },
+      {
+        "species": "Iron Jugulis",
+        "level": 66,
+        "ability": "Quark Drive",
+        "moves": ["Air Slash", "Dark Pulse", "Flamethrower", "Flash Cannon"]
+      },
+      {
+        "species": "Iron Thorns",
+        "level": 66,
+        "ability": "Quark Drive",
+        "moves": ["Thunder Punch", "Brick Break", "Stone Edge", "Earthquake"]
+      },
+      {
+        "species": "Iron Valiant",
+        "level": 67,
+        "ability": "Quark Drive",
+        "item": "Booster Energy",
+        "moves": ["Psycho Cut", "Brick Break", "Spirit Break", "Poison Jab"]
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Turo (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/thewayhome.shtml"
+    ],
+    "format_source": "Serebii The Way Home: \"Single Battle\"",
+    "notes": [
+      "The Paradise Protection Protocol after it (Miraidon Lv72) is fought with the save's own ride legendary, not this team; not simulated."
+    ]
+  },
+  "az_glimmora": {
+    "name": "Area Zero station 1: wild Glimmora with Nemona",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Glimmora",
+        "level": 62,
+        "ability": "Toxic Debris",
+        "moves": ["Sludge Wave", "Acid Armor", "Power Gem", "Rock Slide"]
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://bulbapedia.bulbagarden.net/wiki/Nemona (via web.archive.org/web/2024id_ or 2025id_)"
+    ],
+    "version": "both",
+    "partner": {
+      "trainer": "Nemona",
+      "team": [
+        {
+          "species": "Lycanroc",
+          "level": 65,
+          "ability": "Sand Rush",
+          "moves": ["Accelerock", "Drill Run", "Stone Edge", "Stealth Rock"]
+        },
+        {
+          "species": "Goodra",
+          "level": 65,
+          "ability": "Sap Sipper",
+          "moves": ["Dragon Pulse", "Muddy Water", "Ice Beam", "Sludge Bomb"]
+        },
+        {
+          "species": "Orthworm",
+          "level": 65,
+          "ability": "Earth Eater",
+          "moves": ["Iron Tail", "Body Press", "Earthquake", "Rock Blast"]
+        },
+        {
+          "species": "Pawmot",
+          "level": 65,
+          "ability": "Volt Absorb",
+          "moves": ["Double Shock", "Close Combat", "Ice Punch", "Quick Attack"]
+        },
+        {
+          "species": "Meowscarada",
+          "level": 66,
+          "ability": "Overgrow",
+          "moves": ["Flower Trick", "Thunder Punch", "Shadow Claw", "Play Rough"]
+        }
+      ]
+    },
+    "format_source": "Bulbapedia Area Zero \"Multi Battle partners\": \"Several mandatory Multi Battles with various wild Pokémon occur as part of the story\"; partner pages (Nemona, Arven, Penny) name the opponents (2 allies vs 1 wild)"
+  },
+  "az_screamtail": {
+    "name": "Area Zero station 2 (Scarlet): wild Scream Tail with Penny",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Scream Tail",
+        "level": 62,
+        "ability": "Protosynthesis",
+        "moves": ["Psychic Fangs", "Hyper Voice", "Play Rough", "Rest"]
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://bulbapedia.bulbagarden.net/wiki/Penny (via web.archive.org/web/2024id_ or 2025id_)"
+    ],
+    "version": "scarlet",
+    "partner": {
+      "trainer": "Penny",
+      "team": [
+        {
+          "species": "Umbreon",
+          "level": 62,
+          "ability": "Synchronize",
+          "moves": ["Dark Pulse", "Quick Attack", "Baby-Doll Eyes", "Psychic"]
+        },
+        {
+          "species": "Vaporeon",
+          "level": 62,
+          "ability": "Water Absorb",
+          "moves": ["Hydro Pump", "Quick Attack", "Baby-Doll Eyes", "Aurora Beam"]
+        },
+        {
+          "species": "Jolteon",
+          "level": 62,
+          "ability": "Quick Feet",
+          "moves": ["Thunder", "Quick Attack", "Baby-Doll Eyes", "Pin Missile"]
+        },
+        {
+          "species": "Flareon",
+          "level": 62,
+          "ability": "Flash Fire",
+          "moves": ["Flare Blitz", "Quick Attack", "Baby-Doll Eyes", "Fire Spin"]
+        },
+        {
+          "species": "Leafeon",
+          "level": 62,
+          "ability": "Leaf Guard",
+          "moves": ["Leaf Blade", "Quick Attack", "Baby-Doll Eyes", "X-Scissor"]
+        },
+        {
+          "species": "Sylveon",
+          "level": 63,
+          "ability": "Cute Charm",
+          "moves": ["Moonblast", "Quick Attack", "Baby-Doll Eyes", "Shadow Ball"],
+          "tera": "Fairy"
+        }
+      ]
+    },
+    "format_source": "Bulbapedia Area Zero \"Multi Battle partners\": \"Several mandatory Multi Battles with various wild Pokémon occur as part of the story\"; partner pages (Nemona, Arven, Penny) name the opponents (2 allies vs 1 wild)"
+  },
+  "az_ironbundle": {
+    "name": "Area Zero station 2 (Violet): wild Iron Bundle with Penny",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Iron Bundle",
+        "level": 62,
+        "ability": "Quark Drive",
+        "moves": ["Ice Beam", "Flip Turn", "Freeze-Dry", "Helping Hand"]
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://bulbapedia.bulbagarden.net/wiki/Penny (via web.archive.org/web/2024id_ or 2025id_)"
+    ],
+    "version": "violet",
+    "partner": {
+      "trainer": "Penny",
+      "team": [
+        {
+          "species": "Umbreon",
+          "level": 62,
+          "ability": "Synchronize",
+          "moves": ["Dark Pulse", "Quick Attack", "Baby-Doll Eyes", "Psychic"]
+        },
+        {
+          "species": "Vaporeon",
+          "level": 62,
+          "ability": "Water Absorb",
+          "moves": ["Hydro Pump", "Quick Attack", "Baby-Doll Eyes", "Aurora Beam"]
+        },
+        {
+          "species": "Jolteon",
+          "level": 62,
+          "ability": "Quick Feet",
+          "moves": ["Thunder", "Quick Attack", "Baby-Doll Eyes", "Pin Missile"]
+        },
+        {
+          "species": "Flareon",
+          "level": 62,
+          "ability": "Flash Fire",
+          "moves": ["Flare Blitz", "Quick Attack", "Baby-Doll Eyes", "Fire Spin"]
+        },
+        {
+          "species": "Leafeon",
+          "level": 62,
+          "ability": "Leaf Guard",
+          "moves": ["Leaf Blade", "Quick Attack", "Baby-Doll Eyes", "X-Scissor"]
+        },
+        {
+          "species": "Sylveon",
+          "level": 63,
+          "ability": "Cute Charm",
+          "moves": ["Moonblast", "Quick Attack", "Baby-Doll Eyes", "Shadow Ball"],
+          "tera": "Fairy"
+        }
+      ]
+    },
+    "format_source": "Bulbapedia Area Zero \"Multi Battle partners\": \"Several mandatory Multi Battles with various wild Pokémon occur as part of the story\"; partner pages (Nemona, Arven, Penny) name the opponents (2 allies vs 1 wild)"
+  },
+  "az_greattusk": {
+    "name": "Area Zero station 3 (Scarlet): wild Great Tusk with Arven",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Great Tusk",
+        "level": 62,
+        "ability": "Protosynthesis",
+        "moves": ["Giga Impact", "Earthquake", "Knock Off", "Stomping Tantrum"]
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://bulbapedia.bulbagarden.net/wiki/Arven (via web.archive.org/web/2024id_ or 2025id_)"
+    ],
+    "version": "scarlet",
+    "partner": {
+      "trainer": "Arven",
+      "team": [
+        {
+          "species": "Mabosstiff",
+          "level": 63,
+          "ability": "Intimidate",
+          "moves": ["Crunch", "Play Rough", "Psychic Fangs", "Fire Fang"]
+        },
+        {
+          "species": "Cloyster",
+          "level": 62,
+          "ability": "Skill Link",
+          "moves": ["Rock Blast", "Icicle Spear", "Liquidation", "Light Screen"]
+        },
+        {
+          "species": "Scovillain",
+          "level": 62,
+          "ability": "Chlorophyll",
+          "moves": ["Fire Blast", "Energy Ball", "Zen Headbutt", "Crunch"]
+        },
+        {
+          "species": "Toedscruel",
+          "level": 62,
+          "ability": "Mycelium Might",
+          "moves": ["Power Whip", "Earth Power", "Spore", "Sludge Bomb"]
+        },
+        {
+          "species": "Garganacl",
+          "level": 62,
+          "ability": "Purifying Salt",
+          "moves": ["Stone Edge", "Earthquake", "Body Press", "Stealth Rock"]
+        },
+        {
+          "species": "Greedent",
+          "level": 62,
+          "ability": "Cheek Pouch",
+          "moves": ["Bullet Seed", "Psychic Fangs", "Body Slam", "Earthquake"]
+        }
+      ]
+    },
+    "format_source": "Bulbapedia Area Zero \"Multi Battle partners\": \"Several mandatory Multi Battles with various wild Pokémon occur as part of the story\"; partner pages (Nemona, Arven, Penny) name the opponents (2 allies vs 1 wild)"
+  },
+  "az_irontreads": {
+    "name": "Area Zero station 3 (Violet): wild Iron Treads with Arven",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Iron Treads",
+        "level": 62,
+        "ability": "Quark Drive",
+        "moves": ["Heavy Slam", "Earthquake", "Knock Off", "Stomping Tantrum"]
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://bulbapedia.bulbagarden.net/wiki/Arven (via web.archive.org/web/2024id_ or 2025id_)"
+    ],
+    "version": "violet",
+    "partner": {
+      "trainer": "Arven",
+      "team": [
+        {
+          "species": "Mabosstiff",
+          "level": 63,
+          "ability": "Intimidate",
+          "moves": ["Crunch", "Play Rough", "Psychic Fangs", "Fire Fang"]
+        },
+        {
+          "species": "Cloyster",
+          "level": 62,
+          "ability": "Skill Link",
+          "moves": ["Rock Blast", "Icicle Spear", "Liquidation", "Light Screen"]
+        },
+        {
+          "species": "Scovillain",
+          "level": 62,
+          "ability": "Chlorophyll",
+          "moves": ["Fire Blast", "Energy Ball", "Zen Headbutt", "Crunch"]
+        },
+        {
+          "species": "Toedscruel",
+          "level": 62,
+          "ability": "Mycelium Might",
+          "moves": ["Power Whip", "Earth Power", "Spore", "Sludge Bomb"]
+        },
+        {
+          "species": "Garganacl",
+          "level": 62,
+          "ability": "Purifying Salt",
+          "moves": ["Stone Edge", "Earthquake", "Body Press", "Stealth Rock"]
+        },
+        {
+          "species": "Greedent",
+          "level": 62,
+          "ability": "Cheek Pouch",
+          "moves": ["Bullet Seed", "Psychic Fangs", "Body Slam", "Earthquake"]
+        }
+      ]
+    },
+    "format_source": "Bulbapedia Area Zero \"Multi Battle partners\": \"Several mandatory Multi Battles with various wild Pokémon occur as part of the story\"; partner pages (Nemona, Arven, Penny) name the opponents (2 allies vs 1 wild)"
+  },
+  "az_lab_greattusk": {
+    "name": "Zero Lab (Scarlet): wild Great Tusk with Nemona",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Great Tusk",
+        "level": 64,
+        "ability": "Protosynthesis",
+        "moves": ["Giga Impact", "Earthquake", "Knock Off", "Close Combat"]
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://bulbapedia.bulbagarden.net/wiki/Nemona (via web.archive.org/web/2024id_ or 2025id_)"
+    ],
+    "version": "scarlet",
+    "partner": {
+      "trainer": "Nemona",
+      "team": [
+        {
+          "species": "Lycanroc",
+          "level": 65,
+          "ability": "Sand Rush",
+          "moves": ["Accelerock", "Drill Run", "Stone Edge", "Stealth Rock"]
+        },
+        {
+          "species": "Goodra",
+          "level": 65,
+          "ability": "Sap Sipper",
+          "moves": ["Dragon Pulse", "Muddy Water", "Ice Beam", "Sludge Bomb"]
+        },
+        {
+          "species": "Orthworm",
+          "level": 65,
+          "ability": "Earth Eater",
+          "moves": ["Iron Tail", "Body Press", "Earthquake", "Rock Blast"]
+        },
+        {
+          "species": "Pawmot",
+          "level": 65,
+          "ability": "Volt Absorb",
+          "moves": ["Double Shock", "Close Combat", "Ice Punch", "Quick Attack"]
+        },
+        {
+          "species": "Meowscarada",
+          "level": 66,
+          "ability": "Overgrow",
+          "moves": ["Flower Trick", "Thunder Punch", "Shadow Claw", "Play Rough"]
+        }
+      ]
+    },
+    "format_source": "Bulbapedia Area Zero \"Multi Battle partners\": \"Several mandatory Multi Battles with various wild Pokémon occur as part of the story\"; partner pages (Nemona, Arven, Penny) name the opponents (2 allies vs 1 wild)"
+  },
+  "az_lab_irontreads": {
+    "name": "Zero Lab (Violet): wild Iron Treads with Nemona",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Iron Treads",
+        "level": 64,
+        "ability": "Quark Drive",
+        "moves": ["Heavy Slam", "Earthquake", "Knock Off", "Wild Charge"]
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://bulbapedia.bulbagarden.net/wiki/Nemona (via web.archive.org/web/2024id_ or 2025id_)"
+    ],
+    "version": "violet",
+    "partner": {
+      "trainer": "Nemona",
+      "team": [
+        {
+          "species": "Lycanroc",
+          "level": 65,
+          "ability": "Sand Rush",
+          "moves": ["Accelerock", "Drill Run", "Stone Edge", "Stealth Rock"]
+        },
+        {
+          "species": "Goodra",
+          "level": 65,
+          "ability": "Sap Sipper",
+          "moves": ["Dragon Pulse", "Muddy Water", "Ice Beam", "Sludge Bomb"]
+        },
+        {
+          "species": "Orthworm",
+          "level": 65,
+          "ability": "Earth Eater",
+          "moves": ["Iron Tail", "Body Press", "Earthquake", "Rock Blast"]
+        },
+        {
+          "species": "Pawmot",
+          "level": 65,
+          "ability": "Volt Absorb",
+          "moves": ["Double Shock", "Close Combat", "Ice Punch", "Quick Attack"]
+        },
+        {
+          "species": "Meowscarada",
+          "level": 66,
+          "ability": "Overgrow",
+          "moves": ["Flower Trick", "Thunder Punch", "Shadow Claw", "Play Rough"]
+        }
+      ]
+    },
+    "format_source": "Bulbapedia Area Zero \"Multi Battle partners\": \"Several mandatory Multi Battles with various wild Pokémon occur as part of the story\"; partner pages (Nemona, Arven, Penny) name the opponents (2 allies vs 1 wild)"
+  },
+  "az_lab_brutebonnet": {
+    "name": "Zero Lab (Scarlet): wild Brute Bonnet with Penny",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Brute Bonnet",
+        "level": 64,
+        "ability": "Protosynthesis",
+        "moves": ["Spore", "Sucker Punch", "Giga Drain", "Thrash"]
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://bulbapedia.bulbagarden.net/wiki/Penny (via web.archive.org/web/2024id_ or 2025id_)"
+    ],
+    "version": "scarlet",
+    "partner": {
+      "trainer": "Penny",
+      "team": [
+        {
+          "species": "Umbreon",
+          "level": 62,
+          "ability": "Synchronize",
+          "moves": ["Dark Pulse", "Quick Attack", "Baby-Doll Eyes", "Psychic"]
+        },
+        {
+          "species": "Vaporeon",
+          "level": 62,
+          "ability": "Water Absorb",
+          "moves": ["Hydro Pump", "Quick Attack", "Baby-Doll Eyes", "Aurora Beam"]
+        },
+        {
+          "species": "Jolteon",
+          "level": 62,
+          "ability": "Quick Feet",
+          "moves": ["Thunder", "Quick Attack", "Baby-Doll Eyes", "Pin Missile"]
+        },
+        {
+          "species": "Flareon",
+          "level": 62,
+          "ability": "Flash Fire",
+          "moves": ["Flare Blitz", "Quick Attack", "Baby-Doll Eyes", "Fire Spin"]
+        },
+        {
+          "species": "Leafeon",
+          "level": 62,
+          "ability": "Leaf Guard",
+          "moves": ["Leaf Blade", "Quick Attack", "Baby-Doll Eyes", "X-Scissor"]
+        },
+        {
+          "species": "Sylveon",
+          "level": 63,
+          "ability": "Cute Charm",
+          "moves": ["Moonblast", "Quick Attack", "Baby-Doll Eyes", "Shadow Ball"],
+          "tera": "Fairy"
+        }
+      ]
+    },
+    "format_source": "Bulbapedia Area Zero \"Multi Battle partners\": \"Several mandatory Multi Battles with various wild Pokémon occur as part of the story\"; partner pages (Nemona, Arven, Penny) name the opponents (2 allies vs 1 wild)"
+  },
+  "az_lab_ironhands": {
+    "name": "Zero Lab (Violet): wild Iron Hands with Penny",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Iron Hands",
+        "level": 64,
+        "ability": "Quark Drive",
+        "moves": ["Close Combat", "Wild Charge", "Charge", "Seismic Toss"]
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://bulbapedia.bulbagarden.net/wiki/Penny (via web.archive.org/web/2024id_ or 2025id_)"
+    ],
+    "version": "violet",
+    "partner": {
+      "trainer": "Penny",
+      "team": [
+        {
+          "species": "Umbreon",
+          "level": 62,
+          "ability": "Synchronize",
+          "moves": ["Dark Pulse", "Quick Attack", "Baby-Doll Eyes", "Psychic"]
+        },
+        {
+          "species": "Vaporeon",
+          "level": 62,
+          "ability": "Water Absorb",
+          "moves": ["Hydro Pump", "Quick Attack", "Baby-Doll Eyes", "Aurora Beam"]
+        },
+        {
+          "species": "Jolteon",
+          "level": 62,
+          "ability": "Quick Feet",
+          "moves": ["Thunder", "Quick Attack", "Baby-Doll Eyes", "Pin Missile"]
+        },
+        {
+          "species": "Flareon",
+          "level": 62,
+          "ability": "Flash Fire",
+          "moves": ["Flare Blitz", "Quick Attack", "Baby-Doll Eyes", "Fire Spin"]
+        },
+        {
+          "species": "Leafeon",
+          "level": 62,
+          "ability": "Leaf Guard",
+          "moves": ["Leaf Blade", "Quick Attack", "Baby-Doll Eyes", "X-Scissor"]
+        },
+        {
+          "species": "Sylveon",
+          "level": 63,
+          "ability": "Cute Charm",
+          "moves": ["Moonblast", "Quick Attack", "Baby-Doll Eyes", "Shadow Ball"],
+          "tera": "Fairy"
+        }
+      ]
+    },
+    "format_source": "Bulbapedia Area Zero \"Multi Battle partners\": \"Several mandatory Multi Battles with various wild Pokémon occur as part of the story\"; partner pages (Nemona, Arven, Penny) name the opponents (2 allies vs 1 wild)"
+  },
+  "az_lab_fluttermane": {
+    "name": "Zero Lab (Scarlet): wild Flutter Mane with Arven",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Flutter Mane",
+        "level": 64,
+        "ability": "Protosynthesis",
+        "moves": ["Psyshock", "Power Gem", "Mystical Fire", "Shadow Ball"]
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://bulbapedia.bulbagarden.net/wiki/Arven (via web.archive.org/web/2024id_ or 2025id_)"
+    ],
+    "version": "scarlet",
+    "partner": {
+      "trainer": "Arven",
+      "team": [
+        {
+          "species": "Mabosstiff",
+          "level": 63,
+          "ability": "Intimidate",
+          "moves": ["Crunch", "Play Rough", "Psychic Fangs", "Fire Fang"]
+        },
+        {
+          "species": "Cloyster",
+          "level": 62,
+          "ability": "Skill Link",
+          "moves": ["Rock Blast", "Icicle Spear", "Liquidation", "Light Screen"]
+        },
+        {
+          "species": "Scovillain",
+          "level": 62,
+          "ability": "Chlorophyll",
+          "moves": ["Fire Blast", "Energy Ball", "Zen Headbutt", "Crunch"]
+        },
+        {
+          "species": "Toedscruel",
+          "level": 62,
+          "ability": "Mycelium Might",
+          "moves": ["Power Whip", "Earth Power", "Spore", "Sludge Bomb"]
+        },
+        {
+          "species": "Garganacl",
+          "level": 62,
+          "ability": "Purifying Salt",
+          "moves": ["Stone Edge", "Earthquake", "Body Press", "Stealth Rock"]
+        },
+        {
+          "species": "Greedent",
+          "level": 62,
+          "ability": "Cheek Pouch",
+          "moves": ["Bullet Seed", "Psychic Fangs", "Body Slam", "Earthquake"]
+        }
+      ]
+    },
+    "format_source": "Bulbapedia Area Zero \"Multi Battle partners\": \"Several mandatory Multi Battles with various wild Pokémon occur as part of the story\"; partner pages (Nemona, Arven, Penny) name the opponents (2 allies vs 1 wild)"
+  },
+  "az_lab_ironjugulis": {
+    "name": "Zero Lab (Violet): wild Iron Jugulis with Arven",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Iron Jugulis",
+        "level": 64,
+        "ability": "Quark Drive",
+        "moves": ["Knock Off", "Air Slash", "Hyper Voice", "Crunch"]
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://bulbapedia.bulbagarden.net/wiki/Arven (via web.archive.org/web/2024id_ or 2025id_)"
+    ],
+    "version": "violet",
+    "partner": {
+      "trainer": "Arven",
+      "team": [
+        {
+          "species": "Mabosstiff",
+          "level": 63,
+          "ability": "Intimidate",
+          "moves": ["Crunch", "Play Rough", "Psychic Fangs", "Fire Fang"]
+        },
+        {
+          "species": "Cloyster",
+          "level": 62,
+          "ability": "Skill Link",
+          "moves": ["Rock Blast", "Icicle Spear", "Liquidation", "Light Screen"]
+        },
+        {
+          "species": "Scovillain",
+          "level": 62,
+          "ability": "Chlorophyll",
+          "moves": ["Fire Blast", "Energy Ball", "Zen Headbutt", "Crunch"]
+        },
+        {
+          "species": "Toedscruel",
+          "level": 62,
+          "ability": "Mycelium Might",
+          "moves": ["Power Whip", "Earth Power", "Spore", "Sludge Bomb"]
+        },
+        {
+          "species": "Garganacl",
+          "level": 62,
+          "ability": "Purifying Salt",
+          "moves": ["Stone Edge", "Earthquake", "Body Press", "Stealth Rock"]
+        },
+        {
+          "species": "Greedent",
+          "level": 62,
+          "ability": "Cheek Pouch",
+          "moves": ["Bullet Seed", "Psychic Fangs", "Body Slam", "Earthquake"]
+        }
+      ]
+    },
+    "format_source": "Bulbapedia Area Zero \"Multi Battle partners\": \"Several mandatory Multi Battles with various wild Pokémon occur as part of the story\"; partner pages (Nemona, Arven, Penny) name the opponents (2 allies vs 1 wild)"
+  },
+  "carmine_plaza": {
+    "name": "Carmine (Loyalty Plaza, Teal Mask finale)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Mightyena",
+        "level": 70,
+        "ability": "Intimidate",
+        "moves": ["Crunch", "Howl", "Sucker Punch", "Play Rough"]
+      },
+      {
+        "species": "Morpeko",
+        "level": 71,
+        "ability": "Hunger Switch",
+        "moves": ["Aura Wheel", "Lash Out", "Thunder Wave", "Seed Bomb"],
+        "item": "Focus Sash"
+      },
+      {
+        "species": "Leavanny",
+        "level": 72,
+        "ability": "Chlorophyll",
+        "moves": ["Leaf Blade", "X-Scissor", "Swords Dance", "Fell Stinger"]
+      },
+      {
+        "species": "Ninetales",
+        "level": 72,
+        "ability": "Flash Fire",
+        "moves": ["Flamethrower", "Extrasensory", "Will-O-Wisp", "Disable"]
+      },
+      {
+        "species": "Sinistcha",
+        "level": 74,
+        "ability": "Hospitality",
+        "moves": ["Matcha Gotcha", "Hex", "Stun Spore", "Scald"],
+        "item": "Occa Berry"
+      }
+    ],
+    "sources": ["https://bulbapedia.bulbagarden.net/wiki/Carmine (via web.archive.org/web/2024id_ or 2025id_)"],
+    "format_source": "Bulbapedia Carmine: single trainer battle (player must bring Ogerpon)"
+  },
+  "kieran_plaza": {
+    "name": "Kieran (4th battle, Loyalty Plaza)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Yanmega",
+        "level": 68,
+        "ability": "Tinted Lens",
+        "moves": ["Bug Buzz", "Air Slash", "Giga Drain", "Quick Attack"]
+      },
+      {
+        "species": "Gligar",
+        "level": 66,
+        "ability": "Hyper Cutter",
+        "moves": ["Earthquake", "Rock Tomb", "Dual Wingbeat", "X-Scissor"]
+      },
+      {"species": "Cramorant", "level": 65, "ability": "Gulp Missile", "moves": ["Dive", "Air Slash", "Thrash", "Surf"]},
+      {
+        "species": "Dipplin",
+        "level": 69,
+        "ability": "Supersweet Syrup",
+        "moves": ["Syrup Bomb", "Dragon Pulse", "Energy Ball", "Double Hit"]
+      },
+      {
+        "species": "Poliwrath",
+        "level": 71,
+        "ability": "Water Absorb",
+        "moves": ["Hydro Pump", "Haze", "Brick Break", "Earth Power"]
+      }
+    ],
+    "sources": ["https://bulbapedia.bulbagarden.net/wiki/Kieran (via web.archive.org/web/2024id_ or 2025id_)"],
+    "format_source": "Bulbapedia Kieran \"Fourth battle\": single trainer battle"
+  },
+  "kieran_den": {
+    "name": "Kieran (5th battle, Dreaded Den, Teal Mask final)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Shiftry",
+        "level": 71,
+        "ability": "Wind Rider",
+        "moves": ["Fake Out", "Tailwind", "Leaf Blade", "Dark Pulse"],
+        "item": "Focus Sash"
+      },
+      {
+        "species": "Yanmega",
+        "level": 72,
+        "ability": "Tinted Lens",
+        "moves": ["Bug Buzz", "Air Slash", "Ancient Power", "Psychic"],
+        "item": "Kee Berry"
+      },
+      {
+        "species": "Dipplin",
+        "level": 72,
+        "ability": "Supersweet Syrup",
+        "moves": ["Syrup Bomb", "Double Hit", "Dragon Pulse", "Energy Ball"],
+        "item": "Leftovers"
+      },
+      {
+        "species": "Probopass",
+        "level": 71,
+        "ability": "Sturdy",
+        "moves": ["Power Gem", "Body Press", "Zap Cannon", "Flash Cannon"],
+        "item": "Petaya Berry"
+      },
+      {
+        "species": "Poliwrath",
+        "level": 72,
+        "ability": "Water Absorb",
+        "moves": ["Close Combat", "Belly Drum", "Liquidation", "Ice Punch"],
+        "item": "Sitrus Berry"
+      },
+      {
+        "species": "Gliscor",
+        "level": 76,
+        "ability": "Hyper Cutter",
+        "moves": ["Earthquake", "Rock Tomb", "Dual Wingbeat", "X-Scissor"],
+        "item": "Yache Berry"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Kieran (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://thonky.com/pokemon-scarlet-violet/the-loyal-three-and-ogerpon"
+    ],
+    "format_source": "Bulbapedia Kieran \"Fifth battle\": single trainer battle"
+  },
+  "ogerpon": {
+    "name": "Ogerpon (Dreaded Den, four masks in a row)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Ogerpon-Hearthflame",
+        "level": 70,
+        "ability": "Mold Breaker",
+        "moves": ["Ivy Cudgel", "Low Kick", "Slam", "Grassy Terrain"],
+        "tera": "Fire",
+        "item": "Hearthflame Mask"
+      },
+      {
+        "species": "Ogerpon-Wellspring",
+        "level": 70,
+        "ability": "Water Absorb",
+        "moves": ["Ivy Cudgel", "Low Kick", "Slam", "Grassy Terrain"],
+        "tera": "Water",
+        "item": "Wellspring Mask"
+      },
+      {
+        "species": "Ogerpon-Cornerstone",
+        "level": 70,
+        "ability": "Sturdy",
+        "moves": ["Ivy Cudgel", "Low Kick", "Slam", "Grassy Terrain"],
+        "tera": "Rock",
+        "item": "Cornerstone Mask"
+      },
+      {
+        "species": "Ogerpon",
+        "level": 70,
+        "ability": "Defiant",
+        "moves": ["Ivy Cudgel", "Low Kick", "Slam", "Grassy Terrain"],
+        "tera": "Grass"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Ogerpon_(game) (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://thonky.com/pokemon-scarlet-violet/the-loyal-three-and-ogerpon"
+    ],
+    "format_source": "Bulbapedia Ogerpon (game): four consecutive single battles, one per mask, \"with no interruptions\"; modelled as one battle against four Ogerpon so HP and PP carry over",
+    "notes": ["Each Ogerpon Terastallizes at once (thonky).", "The level is 70 after The Way Home (20 before)."]
+  },
+  "titan_okidogi": {
+    "name": "Titanic Okidogi (Teal Mask, with Carmine)",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Okidogi",
+        "level": 85,
+        "ability": "Toxic Chain",
+        "moves": ["Crunch", "Close Combat", "Brutal Swing", "Poison Jab"],
+        "item": "Liechi Berry"
+      }
+    ],
+    "sources": ["https://bulbapedia.bulbagarden.net/wiki/Titan_Pokémon (via web.archive.org/web/2024id_ or 2025id_)"],
+    "partner": {
+      "trainer": "Carmine",
+      "team": [
+        {
+          "species": "Morpeko",
+          "level": 70,
+          "ability": "Hunger Switch",
+          "moves": ["Aura Wheel", "Lash Out", "Thunder Wave", "Seed Bomb"],
+          "item": "Focus Sash"
+        },
+        {
+          "species": "Swadloon",
+          "level": 70,
+          "ability": "Chlorophyll",
+          "moves": ["Bug Buzz", "Sticky Web", "Energy Ball", "Trailblaze"]
+        },
+        {
+          "species": "Mightyena",
+          "level": 70,
+          "ability": "Intimidate",
+          "moves": ["Crunch", "Howl", "Take Down", "Fire Fang"]
+        },
+        {
+          "species": "Sinistcha",
+          "level": 70,
+          "ability": "Hospitality",
+          "moves": ["Matcha Gotcha", "Shadow Ball", "Foul Play", "Stun Spore"],
+          "item": "Occa Berry"
+        }
+      ]
+    },
+    "hp_mult": 4,
+    "start_boosts": {"def": 2},
+    "cheer": {"stat": "atk", "stages": 1},
+    "format_source": "Bulbapedia Titan Pokémon: \"Carmine will join the player to help fight the Titanic Loyal Three\"; thonky: \"Double battle, with Carmine as your partner\" (2 allies vs 1 titan)",
+    "notes": [
+      "Lv85 after The Way Home (the report said Lv70: that is Carmine's level). Four times normal HP, +2 to one stat at the start; the first time our Pokémon ends a turn below half HP Ogerpon cheers +1 for both allies (Bulbapedia)."
+    ]
+  },
+  "titan_munkidori": {
+    "name": "Titanic Munkidori (Teal Mask, with Carmine)",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Munkidori",
+        "level": 85,
+        "ability": "Toxic Chain",
+        "moves": ["Psychic", "Sludge Wave", "Shadow Ball", "Nasty Plot"]
+      }
+    ],
+    "sources": ["https://bulbapedia.bulbagarden.net/wiki/Titan_Pokémon (via web.archive.org/web/2024id_ or 2025id_)"],
+    "partner": {
+      "trainer": "Carmine",
+      "team": [
+        {
+          "species": "Morpeko",
+          "level": 70,
+          "ability": "Hunger Switch",
+          "moves": ["Aura Wheel", "Lash Out", "Thunder Wave", "Seed Bomb"],
+          "item": "Focus Sash"
+        },
+        {
+          "species": "Swadloon",
+          "level": 70,
+          "ability": "Chlorophyll",
+          "moves": ["Bug Buzz", "Sticky Web", "Energy Ball", "Trailblaze"]
+        },
+        {
+          "species": "Mightyena",
+          "level": 70,
+          "ability": "Intimidate",
+          "moves": ["Crunch", "Howl", "Take Down", "Fire Fang"]
+        },
+        {
+          "species": "Sinistcha",
+          "level": 70,
+          "ability": "Hospitality",
+          "moves": ["Matcha Gotcha", "Shadow Ball", "Foul Play", "Stun Spore"],
+          "item": "Occa Berry"
+        }
+      ]
+    },
+    "hp_mult": 4,
+    "start_boosts": {"spd": 2},
+    "cheer": {"stat": "spa", "stages": 1},
+    "format_source": "Bulbapedia Titan Pokémon: \"Carmine will join the player to help fight the Titanic Loyal Three\"; thonky: \"Double battle, with Carmine as your partner\" (2 allies vs 1 titan)",
+    "notes": [
+      "Lv85 after The Way Home (the report said Lv70: that is Carmine's level). Four times normal HP, +2 to one stat at the start; the first time our Pokémon ends a turn below half HP Ogerpon cheers +1 for both allies (Bulbapedia)."
+    ]
+  },
+  "titan_fezandipiti": {
+    "name": "Titanic Fezandipiti (Teal Mask, with Carmine)",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Fezandipiti",
+        "level": 85,
+        "ability": "Toxic Chain",
+        "moves": ["Cross Poison", "Play Rough", "Dual Wingbeat", "Dazzling Gleam"]
+      }
+    ],
+    "sources": ["https://bulbapedia.bulbagarden.net/wiki/Titan_Pokémon (via web.archive.org/web/2024id_ or 2025id_)"],
+    "partner": {
+      "trainer": "Carmine",
+      "team": [
+        {
+          "species": "Morpeko",
+          "level": 70,
+          "ability": "Hunger Switch",
+          "moves": ["Aura Wheel", "Lash Out", "Thunder Wave", "Seed Bomb"],
+          "item": "Focus Sash"
+        },
+        {
+          "species": "Swadloon",
+          "level": 70,
+          "ability": "Chlorophyll",
+          "moves": ["Bug Buzz", "Sticky Web", "Energy Ball", "Trailblaze"]
+        },
+        {
+          "species": "Mightyena",
+          "level": 70,
+          "ability": "Intimidate",
+          "moves": ["Crunch", "Howl", "Take Down", "Fire Fang"]
+        },
+        {
+          "species": "Sinistcha",
+          "level": 70,
+          "ability": "Hospitality",
+          "moves": ["Matcha Gotcha", "Shadow Ball", "Foul Play", "Stun Spore"],
+          "item": "Occa Berry"
+        }
+      ]
+    },
+    "hp_mult": 4,
+    "start_boosts": {"spe": 2},
+    "cheer": {"stat": "spe", "stages": 1},
+    "format_source": "Bulbapedia Titan Pokémon: \"Carmine will join the player to help fight the Titanic Loyal Three\"; thonky: \"Double battle, with Carmine as your partner\" (2 allies vs 1 titan)",
+    "notes": [
+      "Lv85 after The Way Home (the report said Lv70: that is Carmine's level). Four times normal HP, +2 to one stat at the start; the first time our Pokémon ends a turn below half HP Ogerpon cheers +1 for both allies (Bulbapedia)."
+    ]
+  },
+  "crispin": {
+    "name": "Crispin (BB Elite Four, Fire)",
+    "format": "doubles",
+    "foes": [
+      {
+        "species": "Rotom-Heat",
+        "level": 77,
+        "ability": "Levitate",
+        "moves": ["Will-O-Wisp", "Overheat", "Thunderbolt", "Hex"],
+        "item": "Rocky Helmet"
+      },
+      {
+        "species": "Talonflame",
+        "level": 77,
+        "ability": "Flame Body",
+        "moves": ["Sunny Day", "Brave Bird", "Flare Blitz", "Roost"],
+        "item": "Focus Sash"
+      },
+      {
+        "species": "Exeggutor",
+        "level": 78,
+        "ability": "Harvest",
+        "moves": ["Leech Seed", "Psyshock", "Protect", "Solar Beam"],
+        "item": "Sitrus Berry"
+      },
+      {
+        "species": "Camerupt",
+        "level": 78,
+        "ability": "Solid Rock",
+        "moves": ["Earth Power", "Heat Wave", "Ancient Power", "Zen Headbutt"],
+        "item": "Expert Belt"
+      },
+      {
+        "species": "Magmortar",
+        "level": 78,
+        "ability": "Flame Body",
+        "moves": ["Psychic", "Thunderbolt", "Heat Wave", "Sunny Day"],
+        "item": "Passho Berry"
+      },
+      {
+        "species": "Blaziken",
+        "level": 79,
+        "ability": "Speed Boost",
+        "moves": ["Stone Edge", "Focus Blast", "Temper Flare", "Shadow Claw"],
+        "item": "Assault Vest",
+        "tera": "Fire"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Crispin (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/blueberryelitefour.shtml",
+      "https://www.serebii.net/scarletviolet/leagueclubbattles.shtml",
+      "https://videogames.si.com/guides/pokemon-scarlet-violet-dlc-elite-four"
+    ],
+    "format_source": "Serebii League Club battles (rematch): \"Battle Type: Double Battle\" for all four BB Elite Four; SI/Nintendo Life BB Elite Four guides: \"they are all double battles\""
+  },
+  "amarys": {
+    "name": "Amarys (BB Elite Four, Steel)",
+    "format": "doubles",
+    "foes": [
+      {
+        "species": "Skarmory",
+        "level": 78,
+        "ability": "Sturdy",
+        "item": "Rocky Helmet",
+        "moves": ["Stealth Rock", "Whirlwind", "Body Press", "Dual Wingbeat"]
+      },
+      {
+        "species": "Dugtrio-Alola",
+        "level": 78,
+        "ability": "Tangling Hair",
+        "item": "Focus Sash",
+        "moves": ["Earthquake", "Sucker Punch", "Iron Head", "Stone Edge"]
+      },
+      {
+        "species": "Scizor",
+        "level": 79,
+        "ability": "Technician",
+        "item": "Occa Berry",
+        "moves": ["Bullet Punch", "Trailblaze", "Pounce", "Aerial Ace"]
+      },
+      {
+        "species": "Reuniclus",
+        "level": 79,
+        "ability": "Magic Guard",
+        "item": "Leftovers",
+        "moves": ["Trick Room", "Protect", "Energy Ball", "Psychic"]
+      },
+      {
+        "species": "Empoleon",
+        "level": 79,
+        "ability": "Torrent",
+        "item": "Mystic Water",
+        "moves": ["Ice Beam", "Hydro Pump", "Flash Cannon", "Grass Knot"]
+      },
+      {
+        "species": "Metagross",
+        "level": 80,
+        "ability": "Clear Body",
+        "item": "Expert Belt",
+        "moves": ["Hard Press", "Ice Punch", "Zen Headbutt", "Brick Break"],
+        "tera": "Steel"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Amarys (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/blueberryelitefour.shtml",
+      "https://www.serebii.net/scarletviolet/leagueclubbattles.shtml",
+      "https://videogames.si.com/guides/pokemon-scarlet-violet-dlc-elite-four"
+    ],
+    "format_source": "Serebii League Club battles (rematch): \"Battle Type: Double Battle\" for all four BB Elite Four; SI/Nintendo Life BB Elite Four guides: \"they are all double battles\""
+  },
+  "lacey": {
+    "name": "Lacey (BB Elite Four, Fairy)",
+    "format": "doubles",
+    "foes": [
+      {
+        "species": "Whimsicott",
+        "level": 78,
+        "ability": "Prankster",
+        "moves": ["Light Screen", "Tailwind", "Energy Ball", "Moonblast"],
+        "item": "Focus Sash"
+      },
+      {
+        "species": "Granbull",
+        "level": 78,
+        "ability": "Intimidate",
+        "moves": ["Play Rough", "Fire Punch", "Ice Punch", "Stomping Tantrum"],
+        "item": "Expert Belt"
+      },
+      {
+        "species": "Primarina",
+        "level": 79,
+        "ability": "Liquid Voice",
+        "moves": ["Hyper Voice", "Moonblast", "Ice Beam", "Shadow Ball"],
+        "item": "Throat Spray"
+      },
+      {
+        "species": "Slowbro-Galar",
+        "level": 79,
+        "ability": "Quick Draw",
+        "moves": ["Shell Side Arm", "Psychic", "Flamethrower", "Ice Beam"],
+        "item": "Sitrus Berry"
+      },
+      {
+        "species": "Alcremie",
+        "level": 79,
+        "ability": "Sweet Veil",
+        "item": "Leftovers",
+        "moves": ["Decorate", "Recover", "Giga Drain", "Alluring Voice"]
+      },
+      {
+        "species": "Excadrill",
+        "level": 80,
+        "ability": "Mold Breaker",
+        "moves": ["Tera Blast", "Iron Head", "Rock Tomb", "High Horsepower"],
+        "item": "Assault Vest",
+        "tera": "Fairy"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Lacey (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/blueberryelitefour.shtml",
+      "https://www.serebii.net/scarletviolet/leagueclubbattles.shtml",
+      "https://videogames.si.com/guides/pokemon-scarlet-violet-dlc-elite-four"
+    ],
+    "format_source": "Serebii League Club battles (rematch): \"Battle Type: Double Battle\" for all four BB Elite Four; SI/Nintendo Life BB Elite Four guides: \"they are all double battles\""
+  },
+  "drayton": {
+    "name": "Drayton (BB Elite Four, Dragon)",
+    "format": "doubles",
+    "foes": [
+      {
+        "species": "Dragonite",
+        "level": 78,
+        "ability": "Multiscale",
+        "moves": ["Extreme Speed", "Thunder Punch", "Ice Spinner", "Tailwind"],
+        "item": "Yache Berry"
+      },
+      {
+        "species": "Flygon",
+        "level": 78,
+        "ability": "Levitate",
+        "moves": ["Earthquake", "Stone Edge", "Fire Punch", "Breaking Swipe"],
+        "item": "Life Orb"
+      },
+      {
+        "species": "Haxorus",
+        "level": 79,
+        "ability": "Mold Breaker",
+        "moves": ["Earthquake", "Breaking Swipe", "Iron Head", "Dragon Dance"],
+        "item": "Focus Sash"
+      },
+      {
+        "species": "Sceptile",
+        "level": 79,
+        "ability": "Unburden",
+        "moves": ["Dragon Cheer", "Leaf Storm", "X-Scissor", "Acrobatics"],
+        "item": "Weakness Policy"
+      },
+      {
+        "species": "Kingdra",
+        "level": 79,
+        "ability": "Swift Swim",
+        "moves": ["Rain Dance", "Ice Beam", "Hydro Pump", "Hurricane"],
+        "item": "Expert Belt"
+      },
+      {
+        "species": "Archaludon",
+        "level": 80,
+        "ability": "Stamina",
+        "moves": ["Electro Shot", "Draco Meteor", "Flash Cannon", "Snarl"],
+        "item": "Assault Vest",
+        "tera": "Dragon"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Drayton (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/blueberryelitefour.shtml",
+      "https://www.serebii.net/scarletviolet/leagueclubbattles.shtml",
+      "https://videogames.si.com/guides/pokemon-scarlet-violet-dlc-elite-four"
+    ],
+    "format_source": "Serebii League Club battles (rematch): \"Battle Type: Double Battle\" for all four BB Elite Four; SI/Nintendo Life BB Elite Four guides: \"they are all double battles\"",
+    "notes": [
+      "Archaludon knows Dragon Pulse in the first battle and Draco Meteor in rematches; Bulbapedia lists Draco Meteor in the table, so Draco Meteor is modelled (the harder case)."
+    ]
+  },
+  "kieran_champion": {
+    "name": "BB League Champion Kieran",
+    "format": "doubles",
+    "foes": [
+      {
+        "species": "Dragonite",
+        "level": 80,
+        "ability": "Multiscale",
+        "moves": ["Breaking Swipe", "Hurricane", "Extreme Speed", "Thunder"],
+        "item": "Expert Belt"
+      },
+      {
+        "species": "Politoed",
+        "level": 80,
+        "ability": "Drizzle",
+        "moves": ["Ice Beam", "Helping Hand", "Weather Ball", "Psychic"],
+        "item": "Wacan Berry"
+      },
+      {
+        "species": "Porygon-Z",
+        "level": 81,
+        "ability": "Adaptability",
+        "moves": ["Hyper Beam", "Shadow Ball", "Thunderbolt", "Ice Beam"],
+        "item": "Life Orb"
+      },
+      {
+        "species": "Grimmsnarl",
+        "level": 81,
+        "ability": "Prankster",
+        "moves": ["Reflect", "Light Screen", "Spirit Break", "Sucker Punch"],
+        "item": "Focus Sash"
+      },
+      {
+        "species": "Incineroar",
+        "level": 81,
+        "ability": "Intimidate",
+        "moves": ["Darkest Lariat", "Flare Blitz", "Fake Out", "Brick Break"],
+        "item": "Sitrus Berry"
+      },
+      {
+        "species": "Hydrapple",
+        "level": 82,
+        "ability": "Supersweet Syrup",
+        "moves": ["Fickle Beam", "Tera Blast", "Earth Power", "Gyro Ball"],
+        "item": "Assault Vest",
+        "tera": "Fighting"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Kieran (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/blueberryelitefour.shtml"
+    ],
+    "format_source": "Bulbapedia Kieran: \"Kieran is the only Champion whose Championship match with the player is a Double Battle\""
+  },
+  "terapagos_kieran": {
+    "name": "Kieran with Terapagos (Area Zero Underdepths)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Terapagos",
+        "level": 85,
+        "ability": "Tera Shift",
+        "moves": ["Zen Headbutt", "Earth Power", "Water Pulse"]
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Kieran (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/areazerounderdepths.shtml"
+    ],
+    "hp_mult": 2,
+    "format_source": "Bulbapedia Kieran \"Seventh battle\": Kieran uses only Terapagos (twice the usual HP); Serebii lists it as a trainer battle. Not stated as single or double; one Pokémon each, so modelled as singles",
+    "notes": ["Terapagos changes to Terastal Form (Tera Shell: every hit at full HP is not very effective) on entry."]
+  },
+  "terapagos_stellar": {
+    "name": "Terapagos Stellar Form (wild, with Carmine then Kieran)",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Terapagos",
+        "level": 85,
+        "ability": "Tera Shift",
+        "moves": ["Tera Starstorm", "Zen Headbutt", "Earth Power", "Water Pulse"],
+        "tera": "Stellar"
+      }
+    ],
+    "sources": [
+      "https://www.serebii.net/scarletviolet/areazerounderdepths.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Carmine (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://bulbapedia.bulbagarden.net/wiki/Kieran (via web.archive.org/web/2024id_ or 2025id_)"
+    ],
+    "hp_mult": 4,
+    "spa_mult": 0.9,
+    "partner": {
+      "trainer": "Carmine, then Kieran",
+      "team": [
+        {
+          "species": "Sinistcha",
+          "level": 75,
+          "ability": "Hospitality",
+          "moves": ["Matcha Gotcha", "Life Dew", "Shadow Ball", "Rage Powder"]
+        },
+        {
+          "species": "Hydrapple",
+          "level": 82,
+          "ability": "Supersweet Syrup",
+          "moves": ["Syrup Bomb", "Fickle Beam", "Dragon Cheer", "Body Press"]
+        },
+        {
+          "species": "Dragonite",
+          "level": 80,
+          "ability": "Multiscale",
+          "moves": ["Hurricane", "Thunder", "Extreme Speed", "Breaking Swipe"]
+        },
+        {
+          "species": "Porygon-Z",
+          "level": 81,
+          "ability": "Adaptability",
+          "moves": ["Hyper Beam", "Shadow Ball", "Thunderbolt", "Ice Beam"]
+        },
+        {
+          "species": "Grimmsnarl",
+          "level": 81,
+          "ability": "Prankster",
+          "moves": ["Sucker Punch", "Spirit Break", "Reflect", "Light Screen"]
+        },
+        {
+          "species": "Incineroar",
+          "level": 81,
+          "ability": "Intimidate",
+          "moves": ["Flare Blitz", "Darkest Lariat", "Fake Out", "Brick Break"]
+        }
+      ]
+    },
+    "format_source": "Serebii Underdepths: \"you have to battle it alongside Carmine and Kieran\"; Bulbapedia Carmine/Kieran \"Area Zero Multi Battle partner\" (2 allies vs 1 wild)",
+    "unmodelled": [
+      "The raid-style barrier (shield) that only Terastallized attacks break, and the barrier removing our Tera, are not modelled: the result is an upper bound.",
+      "Carmine is scripted to lose by the end of the first phase and Kieran then joins; modelled as one ally slot fed Carmine's Sinistcha then Kieran's team.",
+      "Serebii says it changes to Psychic then Water type after each barrier; not modelled (Normal-type Stellar Form throughout)."
+    ],
+    "tera_at_start": true
+  },
+  "arven_penny": {
+    "name": "Arven and Penny (Mochi Mayhem, with Kieran)",
+    "format": "multi",
+    "foes": [
+      {
+        "species": "Greedent",
+        "level": 82,
+        "ability": "Cheek Pouch",
+        "moves": ["Bullet Seed", "Body Slam", "Psychic Fangs", "High Horsepower"]
+      },
+      {
+        "species": "Cloyster",
+        "level": 82,
+        "ability": "Skill Link",
+        "moves": ["Rock Blast", "Icicle Spear", "Liquidation", "Light Screen"]
+      },
+      {
+        "species": "Mabosstiff",
+        "level": 83,
+        "ability": "Intimidate",
+        "moves": ["Crunch", "Psychic Fangs", "Fire Fang", "Play Rough"]
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Arven (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://bulbapedia.bulbagarden.net/wiki/Penny (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/mochimayhem.shtml"
+    ],
+    "foe2": [
+      {
+        "species": "Umbreon",
+        "level": 84,
+        "ability": "Synchronize",
+        "moves": ["Dark Pulse", "Quick Attack", "Baby-Doll Eyes", "Psychic"]
+      },
+      {
+        "species": "Leafeon",
+        "level": 84,
+        "ability": "Leaf Guard",
+        "moves": ["Leaf Blade", "Quick Attack", "Baby-Doll Eyes", "X-Scissor"]
+      },
+      {
+        "species": "Sylveon",
+        "level": 85,
+        "ability": "Cute Charm",
+        "moves": ["Moonblast", "Quick Attack", "Baby-Doll Eyes", "Shadow Ball"]
+      }
+    ],
+    "partner": {
+      "trainer": "Kieran",
+      "team": [
+        {
+          "species": "Poliwrath",
+          "level": 85,
+          "ability": "Water Absorb",
+          "moves": ["Close Combat", "Belly Drum", "Liquidation", "Ice Punch"],
+          "item": "Wacan Berry"
+        },
+        {
+          "species": "Dragonite",
+          "level": 85,
+          "ability": "Multiscale",
+          "moves": ["Breaking Swipe", "Hurricane", "Extreme Speed", "Thunder"],
+          "item": "Expert Belt"
+        },
+        {
+          "species": "Porygon-Z",
+          "level": 86,
+          "ability": "Adaptability",
+          "moves": ["Hyper Beam", "Shadow Ball", "Thunderbolt", "Ice Beam"],
+          "item": "Life Orb"
+        },
+        {
+          "species": "Grimmsnarl",
+          "level": 86,
+          "ability": "Prankster",
+          "moves": ["Reflect", "Light Screen", "Spirit Break", "Sucker Punch"],
+          "item": "Focus Sash"
+        },
+        {
+          "species": "Incineroar",
+          "level": 86,
+          "ability": "Intimidate",
+          "moves": ["Darkest Lariat", "Flare Blitz", "Fake Out", "Brick Break"],
+          "item": "Sitrus Berry"
+        },
+        {
+          "species": "Hydrapple",
+          "level": 87,
+          "ability": "Supersweet Syrup",
+          "moves": ["Fickle Beam", "Tera Blast", "Earth Power", "Gyro Ball"],
+          "item": "Assault Vest"
+        }
+      ]
+    },
+    "format_source": "Bulbapedia Arven \"Fourth battle\": \"Arven joins Penny in a Multi Battle against the player and Kieran during Mochi Mayhem\" (2 vs 2, each trainer one slot)"
+  },
+  "nemona_mochi": {
+    "name": "Nemona (Mochi Mayhem, Loyalty Plaza)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Lycanroc",
+        "level": 86,
+        "ability": "Sand Rush",
+        "moves": ["Accelerock", "Drill Run", "Stone Edge", "Stealth Rock"]
+      },
+      {
+        "species": "Kommo-o",
+        "level": 86,
+        "ability": "Soundproof",
+        "moves": ["Clangorous Soul", "Drain Punch", "Thunder Punch", "Earthquake"]
+      },
+      {
+        "species": "Goodra",
+        "level": 86,
+        "ability": "Sap Sipper",
+        "moves": ["Dragon Pulse", "Muddy Water", "Ice Beam", "Sludge Bomb"]
+      },
+      {
+        "species": "Milotic",
+        "level": 86,
+        "ability": "Competitive",
+        "moves": ["Draining Kiss", "Surf", "Ice Beam", "Mud Shot"]
+      },
+      {
+        "species": "Pawmot",
+        "level": 86,
+        "ability": "Volt Absorb",
+        "moves": ["Double Shock", "Close Combat", "Ice Punch", "Quick Attack"]
+      },
+      {
+        "species": "Meowscarada",
+        "level": 87,
+        "ability": "Overgrow",
+        "moves": ["Flower Trick", "Thunder Punch", "Shadow Claw", "Play Rough"],
+        "tera": "Dark"
+      }
+    ],
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Nemona (via web.archive.org/web/2024id_ or 2025id_)",
+      "https://www.serebii.net/scarletviolet/mochimayhem.shtml"
+    ],
+    "format_source": "Serebii Mochi Mayhem: \"Kieran says he will hold them off while you battle with Nemona\" (single battle)"
+  },
+  "pecharunt": {
+    "name": "Pecharunt (Mochi Mayhem, Loyalty Plaza)",
+    "format": "singles",
+    "foes": [
+      {
+        "species": "Pecharunt",
+        "level": 88,
+        "ability": "Poison Puppeteer",
+        "nature": "Timid",
+        "moves": ["Nasty Plot", "Toxic", "Malignant Chain", "Shadow Ball"],
+        "tera_when_caught": "Poison"
+      }
+    ],
+    "sources": [
+      "https://www.serebii.net/scarletviolet/mochimayhem.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pecharunt_(Pokémon) (via web.archive.org/web/2024id_ or 2025id_)"
+    ],
+    "hp_mult": 2,
+    "format_source": "Serebii Mochi Mayhem: boss battle against Pecharunt alone, \"HP Calculation: *2\"",
+    "notes": [
+      "Tera Poison and Timid nature are from the caught Pecharunt (Serebii); the boss does not Terastallize in the model."
+    ]
+  }
+}
