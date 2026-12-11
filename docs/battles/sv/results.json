@@ -1,0 +1,6847 @@
+{
+  "format": "pokesim-sv-results/1",
+  "engine": "engines/sv-showdown (pokemon-showdown 0.11.11, gen9)",
+  "n_per_cell": 200,
+  "seeds": "trial i of level L uses seed 1000 + 7919*L + i",
+  "ai": {
+    "mixed": "foe/ally AI picks the highest expected damage 70% of the time (SV_AI_BEST=0.7)",
+    "best": "always the highest expected damage (SV_AI_BEST=1)"
+  },
+  "runs": [
+    {
+      "fight": "ai_sada",
+      "level": 70,
+      "n": 200,
+      "win": 0.995,
+      "wins": 199,
+      "avgTurns": 19,
+      "avgItems": 6.58,
+      "avgFaints": 3.08,
+      "topKOs": [
+        {"ko": "Sandy Shocks: Earth Power -> Gholdengo", "per100": 81.5},
+        {"ko": "Flutter Mane: Shadow Ball -> Skeledirge", "per100": 78.5},
+        {"ko": "Roaring Moon: Earthquake -> Azumarill", "per100": 70.5},
+        {"ko": "Brute Bonnet: Sucker Punch -> Skeledirge", "per100": 20.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ai_sada",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 13.6,
+      "avgItems": 3.23,
+      "avgFaints": 2.04,
+      "topKOs": [
+        {"ko": "Sandy Shocks: Earth Power -> Skeledirge", "per100": 71.5},
+        {"ko": "Roaring Moon: Night Slash -> Gholdengo", "per100": 71.5},
+        {"ko": "Flutter Mane: Shadow Ball -> Skeledirge", "per100": 28.5},
+        {"ko": "Sandy Shocks: Earth Power -> Gholdengo", "per100": 28.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ai_sada",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 14.7,
+      "avgItems": 4.99,
+      "avgFaints": 1.89,
+      "topKOs": [
+        {"ko": "Sandy Shocks: Earth Power -> Skeledirge", "per100": 91},
+        {"ko": "Roaring Moon: Night Slash -> Gholdengo", "per100": 88.5},
+        {"ko": "Roaring Moon: Night Slash -> Skeledirge", "per100": 8},
+        {"ko": "Flutter Mane: Shadow Ball -> Skeledirge", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ai_sada",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.3,
+      "avgItems": 0.04,
+      "avgFaints": 0.02,
+      "topKOs": [
+        {"ko": "Sandy Shocks: Earth Power -> Skeledirge", "per100": 1.5},
+        {"ko": "Roaring Moon: Night Slash -> Skeledirge", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ai_sada",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 17.6,
+      "avgItems": 5.18,
+      "avgFaints": 2.68,
+      "topKOs": [
+        {"ko": "Sandy Shocks: Earth Power -> Gholdengo", "per100": 74.5},
+        {"ko": "Flutter Mane: Shadow Ball -> Skeledirge", "per100": 63.5},
+        {"ko": "Roaring Moon: Earthquake -> Azumarill", "per100": 47},
+        {"ko": "Sandy Shocks: Earth Power -> Skeledirge", "per100": 18.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "ai_sada",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 13.3,
+      "avgItems": 2.52,
+      "avgFaints": 1.93,
+      "topKOs": [
+        {"ko": "Roaring Moon: Night Slash -> Gholdengo", "per100": 78},
+        {"ko": "Sandy Shocks: Earth Power -> Skeledirge", "per100": 63},
+        {"ko": "Flutter Mane: Shadow Ball -> Skeledirge", "per100": 17},
+        {"ko": "Roaring Moon: Night Slash -> Skeledirge", "per100": 16}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "ai_sada",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 13,
+      "avgItems": 3.44,
+      "avgFaints": 1.3,
+      "topKOs": [
+        {"ko": "Sandy Shocks: Earth Power -> Skeledirge", "per100": 48},
+        {"ko": "Roaring Moon: Night Slash -> Gholdengo", "per100": 40.5},
+        {"ko": "Roaring Moon: Night Slash -> Skeledirge", "per100": 35},
+        {"ko": "Roaring Moon: Earthquake -> Gholdengo", "per100": 2.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "ai_sada",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "ai_turo",
+      "level": 70,
+      "n": 200,
+      "win": 0.945,
+      "wins": 189,
+      "avgTurns": 24,
+      "avgItems": 8.03,
+      "avgFaints": 2.77,
+      "topKOs": [
+        {"ko": "Iron Valiant: Poison Jab -> Azumarill", "per100": 55.5},
+        {"ko": "Iron Thorns: Earthquake -> Iron Hands", "per100": 43},
+        {"ko": "Iron Jugulis: Dark Pulse -> Gholdengo", "per100": 33},
+        {"ko": "Iron Bundle: Freeze-Dry -> Azumarill", "per100": 29}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ai_turo",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 17.2,
+      "avgItems": 3.89,
+      "avgFaints": 0.91,
+      "topKOs": [
+        {"ko": "Iron Valiant: Spirit Break -> Iron Hands", "per100": 47},
+        {"ko": "Iron Jugulis: Air Slash -> Iron Hands", "per100": 16.5},
+        {"ko": "Iron Valiant: Poison Jab -> Azumarill", "per100": 13.5},
+        {"ko": "Iron Thorns: Earthquake -> Iron Hands", "per100": 3.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ai_turo",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 12.1,
+      "avgItems": 1.43,
+      "avgFaints": 0.18,
+      "topKOs": [
+        {"ko": "Iron Valiant: Spirit Break -> Iron Hands", "per100": 9.5},
+        {"ko": "Iron Jugulis: Air Slash -> Iron Hands", "per100": 6},
+        {"ko": "Iron Bundle: Freeze-Dry -> Iron Hands", "per100": 1},
+        {"ko": "Iron Hands: Thunder Punch -> Azumarill", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ai_turo",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 11.2,
+      "avgItems": 0.96,
+      "avgFaints": 0.12,
+      "topKOs": [
+        {"ko": "Iron Valiant: Spirit Break -> Iron Hands", "per100": 7.5},
+        {"ko": "Iron Jugulis: Air Slash -> Iron Hands", "per100": 4},
+        {"ko": "Iron Thorns: Earthquake -> Iron Hands", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ai_turo",
+      "level": 70,
+      "n": 200,
+      "win": 0.995,
+      "wins": 199,
+      "avgTurns": 23.1,
+      "avgItems": 6.93,
+      "avgFaints": 2.12,
+      "topKOs": [
+        {"ko": "Iron Valiant: Poison Jab -> Azumarill", "per100": 37},
+        {"ko": "Iron Valiant: Spirit Break -> Iron Hands", "per100": 34},
+        {"ko": "Iron Thorns: Earthquake -> Iron Hands", "per100": 30.5},
+        {"ko": "Iron Jugulis: Dark Pulse -> Gholdengo", "per100": 18}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "ai_turo",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 15.8,
+      "avgItems": 2.89,
+      "avgFaints": 0.49,
+      "topKOs": [
+        {"ko": "Iron Valiant: Spirit Break -> Iron Hands", "per100": 26},
+        {"ko": "Iron Jugulis: Air Slash -> Iron Hands", "per100": 7},
+        {"ko": "Iron Thorns: Earthquake -> Iron Hands", "per100": 6},
+        {"ko": "Iron Valiant: Poison Jab -> Azumarill", "per100": 5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "ai_turo",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 11.5,
+      "avgItems": 0.96,
+      "avgFaints": 0.16,
+      "topKOs": [
+        {"ko": "Iron Valiant: Spirit Break -> Iron Hands", "per100": 8},
+        {"ko": "Iron Jugulis: Air Slash -> Iron Hands", "per100": 4},
+        {"ko": "Iron Thorns: Earthquake -> Iron Hands", "per100": 1},
+        {"ko": "Iron Valiant: Psycho Cut -> Iron Hands", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "ai_turo",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 10.5,
+      "avgItems": 0.39,
+      "avgFaints": 0.06,
+      "topKOs": [
+        {"ko": "Iron Valiant: Spirit Break -> Iron Hands", "per100": 3.5},
+        {"ko": "Iron Valiant: Psycho Cut -> Iron Hands", "per100": 1},
+        {"ko": "Iron Jugulis: Air Slash -> Iron Hands", "per100": 0.5},
+        {"ko": "Iron Thorns: Earthquake -> Iron Hands", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "amarys",
+      "level": 70,
+      "n": 200,
+      "win": 0.485,
+      "wins": 97,
+      "avgTurns": 9.6,
+      "avgItems": 3.17,
+      "avgFaints": 5.37,
+      "topKOs": [
+        {"ko": "Scizor: Aerial Ace -> Skeledirge", "per100": 76.5},
+        {"ko": "Metagross: Zen Headbutt -> Annihilape", "per100": 70.5},
+        {"ko": "Dugtrio: Iron Head -> Sylveon", "per100": 60.5},
+        {"ko": "Reuniclus: Energy Ball -> Azumarill", "per100": 56}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "amarys",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8.2,
+      "avgItems": 3.81,
+      "avgFaints": 2.91,
+      "topKOs": [
+        {"ko": "Reuniclus: Psychic -> Iron Hands", "per100": 92.5},
+        {"ko": "Empoleon: Flash Cannon -> Sylveon", "per100": 59},
+        {"ko": "Empoleon: Hydro Pump -> Skeledirge", "per100": 57.5},
+        {"ko": "Dugtrio: Earthquake -> Skeledirge", "per100": 28}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "amarys",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7.2,
+      "avgItems": 3.16,
+      "avgFaints": 1.93,
+      "topKOs": [
+        {"ko": "Empoleon: Hydro Pump -> Skeledirge", "per100": 79},
+        {"ko": "Metagross: Zen Headbutt -> Iron Hands", "per100": 54},
+        {"ko": "Reuniclus: Psychic -> Iron Hands", "per100": 30},
+        {"ko": "Empoleon: Flash Cannon -> Sylveon", "per100": 11}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "amarys",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.5,
+      "avgItems": 1.41,
+      "avgFaints": 0.42,
+      "topKOs": [
+        {"ko": "Empoleon: Hydro Pump -> Skeledirge", "per100": 15.5},
+        {"ko": "Reuniclus: Psychic -> Iron Hands", "per100": 15},
+        {"ko": "Metagross: Zen Headbutt -> Iron Hands", "per100": 9.5},
+        {"ko": "Empoleon: Hydro Pump -> Iron Hands", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "amarys",
+      "level": 70,
+      "n": 200,
+      "win": 0.715,
+      "wins": 143,
+      "avgTurns": 8.9,
+      "avgItems": 3.69,
+      "avgFaints": 4.58,
+      "topKOs": [
+        {"ko": "Scizor: Trailblaze -> Azumarill", "per100": 72.5},
+        {"ko": "Dugtrio: Earthquake -> Skeledirge", "per100": 67.5},
+        {"ko": "Dugtrio: Iron Head -> Sylveon", "per100": 65.5},
+        {"ko": "Reuniclus: Psychic -> Iron Hands", "per100": 50}
+      ],
+      "variant": "az_sk",
+      "ai": "mixed"
+    },
+    {
+      "fight": "amarys",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8,
+      "avgItems": 4.9,
+      "avgFaints": 1.99,
+      "topKOs": [
+        {"ko": "Reuniclus: Energy Ball -> Azumarill", "per100": 44},
+        {"ko": "Empoleon: Hydro Pump -> Skeledirge", "per100": 35},
+        {"ko": "Dugtrio: Earthquake -> Skeledirge", "per100": 27},
+        {"ko": "Metagross: Zen Headbutt -> Iron Hands", "per100": 22}
+      ],
+      "variant": "az_sk",
+      "ai": "mixed"
+    },
+    {
+      "fight": "amarys",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.5,
+      "avgItems": 3.27,
+      "avgFaints": 0.67,
+      "topKOs": [
+        {"ko": "Empoleon: Hydro Pump -> Skeledirge", "per100": 48},
+        {"ko": "Reuniclus: Energy Ball -> Azumarill", "per100": 5.5},
+        {"ko": "Metagross: Zen Headbutt -> Iron Hands", "per100": 4},
+        {"ko": "Dugtrio: Earthquake -> Skeledirge", "per100": 3}
+      ],
+      "variant": "az_sk",
+      "ai": "mixed"
+    },
+    {
+      "fight": "amarys",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.8,
+      "avgItems": 2.19,
+      "avgFaints": 0.24,
+      "topKOs": [
+        {"ko": "Empoleon: Hydro Pump -> Skeledirge", "per100": 18},
+        {"ko": "Reuniclus: Energy Ball -> Azumarill", "per100": 4},
+        {"ko": "Empoleon: Grass Knot -> Azumarill", "per100": 1},
+        {"ko": "Metagross: Zen Headbutt -> Iron Hands", "per100": 0.5}
+      ],
+      "variant": "az_sk",
+      "ai": "mixed"
+    },
+    {
+      "fight": "amarys",
+      "level": 70,
+      "n": 200,
+      "win": 0.81,
+      "wins": 162,
+      "avgTurns": 9.8,
+      "avgItems": 3.91,
+      "avgFaints": 4.29,
+      "topKOs": [
+        {"ko": "Reuniclus: Psychic -> Iron Hands", "per100": 46},
+        {"ko": "Dugtrio: Earthquake -> Skeledirge", "per100": 45},
+        {"ko": "Scizor: Aerial Ace -> Skeledirge", "per100": 39.5},
+        {"ko": "Dugtrio: Iron Head -> Sylveon", "per100": 35.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "amarys",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7.6,
+      "avgItems": 3.28,
+      "avgFaints": 1.83,
+      "topKOs": [
+        {"ko": "Reuniclus: Psychic -> Iron Hands", "per100": 53.5},
+        {"ko": "Empoleon: Hydro Pump -> Skeledirge", "per100": 41},
+        {"ko": "Dugtrio: Earthquake -> Skeledirge", "per100": 20},
+        {"ko": "Empoleon: Flash Cannon -> Sylveon", "per100": 19.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "amarys",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.1,
+      "avgItems": 1.99,
+      "avgFaints": 0.91,
+      "topKOs": [
+        {"ko": "Empoleon: Hydro Pump -> Skeledirge", "per100": 39},
+        {"ko": "Metagross: Zen Headbutt -> Iron Hands", "per100": 22.5},
+        {"ko": "Reuniclus: Psychic -> Iron Hands", "per100": 12.5},
+        {"ko": "Empoleon: Hydro Pump -> Iron Hands", "per100": 5.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "amarys",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5,
+      "avgItems": 0.94,
+      "avgFaints": 0.18,
+      "topKOs": [
+        {"ko": "Empoleon: Hydro Pump -> Skeledirge", "per100": 7.5},
+        {"ko": "Metagross: Zen Headbutt -> Iron Hands", "per100": 5.5},
+        {"ko": "Reuniclus: Psychic -> Iron Hands", "per100": 3.5},
+        {"ko": "Dugtrio: Earthquake -> Iron Hands", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "amarys",
+      "level": 70,
+      "n": 200,
+      "win": 0.645,
+      "wins": 129,
+      "avgTurns": 9.1,
+      "avgItems": 3.93,
+      "avgFaints": 4.79,
+      "topKOs": [
+        {"ko": "Dugtrio: Iron Head -> Sylveon", "per100": 72},
+        {"ko": "Scizor: Trailblaze -> Azumarill", "per100": 70.5},
+        {"ko": "Dugtrio: Earthquake -> Skeledirge", "per100": 69},
+        {"ko": "Reuniclus: Psychic -> Iron Hands", "per100": 57.5}
+      ],
+      "variant": "sk_az",
+      "ai": "mixed"
+    },
+    {
+      "fight": "amarys",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8,
+      "avgItems": 4.93,
+      "avgFaints": 1.93,
+      "topKOs": [
+        {"ko": "Reuniclus: Energy Ball -> Azumarill", "per100": 45.5},
+        {"ko": "Empoleon: Hydro Pump -> Skeledirge", "per100": 33.5},
+        {"ko": "Dugtrio: Earthquake -> Skeledirge", "per100": 26.5},
+        {"ko": "Metagross: Zen Headbutt -> Iron Hands", "per100": 18.5}
+      ],
+      "variant": "sk_az",
+      "ai": "mixed"
+    },
+    {
+      "fight": "amarys",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.6,
+      "avgItems": 3.4,
+      "avgFaints": 0.69,
+      "topKOs": [
+        {"ko": "Empoleon: Hydro Pump -> Skeledirge", "per100": 46.5},
+        {"ko": "Reuniclus: Energy Ball -> Azumarill", "per100": 7.5},
+        {"ko": "Metagross: Zen Headbutt -> Iron Hands", "per100": 3},
+        {"ko": "Dugtrio: Earthquake -> Skeledirge", "per100": 2.5}
+      ],
+      "variant": "sk_az",
+      "ai": "mixed"
+    },
+    {
+      "fight": "amarys",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.8,
+      "avgItems": 2.06,
+      "avgFaints": 0.2,
+      "topKOs": [
+        {"ko": "Empoleon: Hydro Pump -> Skeledirge", "per100": 16.5},
+        {"ko": "Reuniclus: Energy Ball -> Azumarill", "per100": 2.5},
+        {"ko": "Empoleon: Hydro Pump -> Iron Hands", "per100": 0.5},
+        {"ko": "Empoleon: Flash Cannon -> Iron Hands", "per100": 0.5}
+      ],
+      "variant": "sk_az",
+      "ai": "mixed"
+    },
+    {
+      "fight": "arven_final",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 9.1,
+      "avgItems": 1.26,
+      "avgFaints": 0.51,
+      "topKOs": [
+        {"ko": "Garganacl: Stone Edge -> Skeledirge", "per100": 26.5},
+        {"ko": "Mabosstiff: Crunch -> Skeledirge", "per100": 24}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "arven_final",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "arven_final",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "arven_final",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "arven_final",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8.6,
+      "avgItems": 0.8,
+      "avgFaints": 0.34,
+      "topKOs": [
+        {"ko": "Mabosstiff: Crunch -> Skeledirge", "per100": 23.5},
+        {"ko": "Garganacl: Stone Edge -> Skeledirge", "per100": 10.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "arven_final",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "arven_final",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "arven_final",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "arven_penny",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.9,
+      "avgItems": 1.52,
+      "avgFaints": 1.27,
+      "topKOs": [
+        {"ko": "Leafeon: Leaf Blade -> Poliwrath", "per100": 100},
+        {"ko": "Sylveon: Moonblast -> Dragonite", "per100": 78},
+        {"ko": "Mabosstiff: Crunch -> Skeledirge", "per100": 24.5},
+        {"ko": "Mabosstiff: Psychic Fangs -> Sylveon", "per100": 23.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "arven_penny",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.1,
+      "avgItems": 1.08,
+      "avgFaints": 0.53,
+      "topKOs": [
+        {"ko": "Leafeon: Leaf Blade -> Poliwrath", "per100": 100},
+        {"ko": "Sylveon: Moonblast -> Dragonite", "per100": 41.5},
+        {"ko": "Mabosstiff: Psychic Fangs -> Sylveon", "per100": 0.5},
+        {"ko": "Mabosstiff: Crunch -> Skeledirge", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "arven_penny",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.1,
+      "avgItems": 0.08,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Leafeon: Leaf Blade -> Poliwrath", "per100": 100},
+        {"ko": "Sylveon: Moonblast -> Dragonite", "per100": 2.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "arven_penny",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Leafeon: Leaf Blade -> Poliwrath", "per100": 98.5},
+        {"ko": "Sylveon: Moonblast -> Dragonite", "per100": 15},
+        {"ko": "Mabosstiff: Psychic Fangs -> Poliwrath", "per100": 1.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "arven_penny",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7.7,
+      "avgItems": 1.41,
+      "avgFaints": 1.17,
+      "topKOs": [
+        {"ko": "Leafeon: Leaf Blade -> Poliwrath", "per100": 66},
+        {"ko": "Sylveon: Moonblast -> Dragonite", "per100": 51.5},
+        {"ko": "Mabosstiff: Crunch -> Skeledirge", "per100": 21},
+        {"ko": "Leafeon: Leaf Blade -> Sylveon", "per100": 21}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "arven_penny",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.6,
+      "avgItems": 1.09,
+      "avgFaints": 0.43,
+      "topKOs": [
+        {"ko": "Leafeon: Leaf Blade -> Poliwrath", "per100": 69},
+        {"ko": "Sylveon: Moonblast -> Dragonite", "per100": 37.5},
+        {"ko": "Mabosstiff: Psychic Fangs -> Poliwrath", "per100": 13.5},
+        {"ko": "Leafeon: Leaf Blade -> Sylveon", "per100": 9.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "arven_penny",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.6,
+      "avgItems": 0.21,
+      "avgFaints": 0.01,
+      "topKOs": [
+        {"ko": "Leafeon: Leaf Blade -> Poliwrath", "per100": 66.5},
+        {"ko": "Mabosstiff: Psychic Fangs -> Poliwrath", "per100": 12.5},
+        {"ko": "Sylveon: Moonblast -> Dragonite", "per100": 10},
+        {"ko": "Umbreon: Psychic -> Poliwrath", "per100": 7.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "arven_penny",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.1,
+      "avgItems": 0.01,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Leafeon: Leaf Blade -> Poliwrath", "per100": 67.5},
+        {"ko": "Mabosstiff: Psychic Fangs -> Poliwrath", "per100": 11},
+        {"ko": "Sylveon: Moonblast -> Dragonite", "per100": 9.5},
+        {"ko": "Sylveon: Moonblast -> Poliwrath", "per100": 7.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_glimmora",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_glimmora",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.1,
+      "avgItems": 0.01,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_glimmora",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_glimmora",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_glimmora",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.3,
+      "avgItems": 0.02,
+      "avgFaints": 0.05,
+      "topKOs": [{"ko": "Glimmora: Power Gem -> Skeledirge", "per100": 5}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_glimmora",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.2,
+      "avgItems": 0.01,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_glimmora",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_glimmora",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_greattusk",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_greattusk",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_greattusk",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_greattusk",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_greattusk",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_greattusk",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_greattusk",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_greattusk",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_ironbundle",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_ironbundle",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_ironbundle",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_ironbundle",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_ironbundle",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_ironbundle",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_ironbundle",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_ironbundle",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_irontreads",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_irontreads",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_irontreads",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_irontreads",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_irontreads",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_irontreads",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_irontreads",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_irontreads",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_brutebonnet",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.3,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_brutebonnet",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_brutebonnet",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_brutebonnet",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_brutebonnet",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_brutebonnet",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_brutebonnet",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_brutebonnet",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_fluttermane",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0.01,
+      "topKOs": [{"ko": "Flutter Mane: Shadow Ball -> Skeledirge", "per100": 1}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_fluttermane",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_fluttermane",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_fluttermane",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_fluttermane",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.1,
+      "avgItems": 0,
+      "avgFaints": 0.07,
+      "topKOs": [{"ko": "Flutter Mane: Shadow Ball -> Skeledirge", "per100": 6.5}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_fluttermane",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_fluttermane",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_fluttermane",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_greattusk",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Great Tusk: Close Combat -> Lycanroc", "per100": 100}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_greattusk",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Great Tusk: Close Combat -> Lycanroc", "per100": 100}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_greattusk",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_greattusk",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_greattusk",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Great Tusk: Close Combat -> Lycanroc", "per100": 79},
+        {"ko": "Great Tusk: Earthquake -> Lycanroc", "per100": 4.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_greattusk",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Great Tusk: Close Combat -> Lycanroc", "per100": 73},
+        {"ko": "Great Tusk: Earthquake -> Lycanroc", "per100": 5.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_greattusk",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_greattusk",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_ironhands",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.9,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Iron Hands: Close Combat -> Umbreon", "per100": 92.5}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_ironhands",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.9,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Iron Hands: Close Combat -> Umbreon", "per100": 93.5}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_ironhands",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_ironhands",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_ironhands",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.9,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Iron Hands: Close Combat -> Umbreon", "per100": 62.5}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_ironhands",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.9,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Iron Hands: Close Combat -> Umbreon", "per100": 63.5}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_ironhands",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Iron Hands: Close Combat -> Umbreon", "per100": 10.5}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_ironhands",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Iron Hands: Close Combat -> Umbreon", "per100": 0.5}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_ironjugulis",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.3,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Iron Jugulis: Air Slash -> Mabosstiff", "per100": 9.5}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_ironjugulis",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.3,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Iron Jugulis: Air Slash -> Mabosstiff", "per100": 4.5}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_ironjugulis",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Iron Jugulis: Air Slash -> Mabosstiff", "per100": 3.5}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_ironjugulis",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_ironjugulis",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Iron Jugulis: Air Slash -> Mabosstiff", "per100": 6.5}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_ironjugulis",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.3,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Iron Jugulis: Air Slash -> Mabosstiff", "per100": 1.5}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_ironjugulis",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Iron Jugulis: Air Slash -> Mabosstiff", "per100": 2.5}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_ironjugulis",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_irontreads",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Iron Treads: Earthquake -> Lycanroc", "per100": 11}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_irontreads",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Iron Treads: Earthquake -> Lycanroc", "per100": 10.5}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_irontreads",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Iron Treads: Earthquake -> Lycanroc", "per100": 10}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_irontreads",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_lab_irontreads",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Iron Treads: Earthquake -> Lycanroc", "per100": 8},
+        {"ko": "Iron Treads: Heavy Slam -> Lycanroc", "per100": 4}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_irontreads",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Iron Treads: Earthquake -> Lycanroc", "per100": 8},
+        {"ko": "Iron Treads: Heavy Slam -> Lycanroc", "per100": 5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_irontreads",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Iron Treads: Earthquake -> Lycanroc", "per100": 7.5},
+        {"ko": "Iron Treads: Heavy Slam -> Lycanroc", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_lab_irontreads",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_screamtail",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Scream Tail: Play Rough -> Umbreon", "per100": 8}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_screamtail",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Scream Tail: Play Rough -> Umbreon", "per100": 3}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_screamtail",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Scream Tail: Play Rough -> Umbreon", "per100": 9.5}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_screamtail",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.5,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "az_screamtail",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2.1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Scream Tail: Play Rough -> Umbreon", "per100": 4}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_screamtail",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2.1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Scream Tail: Play Rough -> Umbreon", "per100": 1}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_screamtail",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Scream Tail: Play Rough -> Umbreon", "per100": 4}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "az_screamtail",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 1.6,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "carmine_plaza",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 22.8,
+      "avgItems": 9.61,
+      "avgFaints": 3.07,
+      "topKOs": [
+        {"ko": "Leavanny: Leaf Blade -> Sylveon", "per100": 97.5},
+        {"ko": "Sinistcha: Hex -> Iron Hands", "per100": 47.5},
+        {"ko": "Morpeko: Lash Out -> Skeledirge", "per100": 46.5},
+        {"ko": "Morpeko: Aura Wheel -> Skeledirge", "per100": 41}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "carmine_plaza",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 18.1,
+      "avgItems": 5.65,
+      "avgFaints": 0.35,
+      "topKOs": [
+        {"ko": "Sinistcha: Hex -> Skeledirge", "per100": 22.5},
+        {"ko": "Morpeko: Lash Out -> Skeledirge", "per100": 12},
+        {"ko": "Ninetales: Extrasensory -> Skeledirge", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "carmine_plaza",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 17.1,
+      "avgItems": 4.25,
+      "avgFaints": 0.17,
+      "topKOs": [{"ko": "Sinistcha: Hex -> Skeledirge", "per100": 17.5}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "carmine_plaza",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 15.3,
+      "avgItems": 2.49,
+      "avgFaints": 0.01,
+      "topKOs": [{"ko": "Sinistcha: Hex -> Skeledirge", "per100": 1.5}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "carmine_plaza",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 22.5,
+      "avgItems": 8.66,
+      "avgFaints": 2.46,
+      "topKOs": [
+        {"ko": "Leavanny: Leaf Blade -> Sylveon", "per100": 54},
+        {"ko": "Morpeko: Lash Out -> Skeledirge", "per100": 50},
+        {"ko": "Sinistcha: Hex -> Iron Hands", "per100": 36.5},
+        {"ko": "Sinistcha: Matcha Gotcha -> Iron Hands", "per100": 27.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "carmine_plaza",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 15.2,
+      "avgItems": 3.83,
+      "avgFaints": 0.29,
+      "topKOs": [
+        {"ko": "Sinistcha: Hex -> Skeledirge", "per100": 19},
+        {"ko": "Morpeko: Lash Out -> Skeledirge", "per100": 5},
+        {"ko": "Morpeko: Aura Wheel -> Skeledirge", "per100": 3.5},
+        {"ko": "Sinistcha: Hex -> Sylveon", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "carmine_plaza",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 13.5,
+      "avgItems": 2.02,
+      "avgFaints": 0.16,
+      "topKOs": [{"ko": "Sinistcha: Hex -> Skeledirge", "per100": 16}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "carmine_plaza",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 12.1,
+      "avgItems": 0.77,
+      "avgFaints": 0.04,
+      "topKOs": [{"ko": "Sinistcha: Hex -> Skeledirge", "per100": 3.5}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "crispin",
+      "level": 70,
+      "n": 200,
+      "win": 0.755,
+      "wins": 151,
+      "avgTurns": 9.7,
+      "avgItems": 3.74,
+      "avgFaints": 4.47,
+      "topKOs": [
+        {"ko": "Rotom: Thunderbolt -> Azumarill", "per100": 100},
+        {"ko": "Magmortar: Psychic -> Iron Hands", "per100": 71.5},
+        {"ko": "Blaziken: Stone Edge -> Skeledirge", "per100": 61},
+        {"ko": "Blaziken: Temper Flare -> Gholdengo", "per100": 46}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "crispin",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.2,
+      "avgItems": 0.62,
+      "avgFaints": 1.79,
+      "topKOs": [
+        {"ko": "Rotom: Thunderbolt -> Azumarill", "per100": 98},
+        {"ko": "Magmortar: Psychic -> Iron Hands", "per100": 39.5},
+        {"ko": "Blaziken: Stone Edge -> Skeledirge", "per100": 28.5},
+        {"ko": "Blaziken: Focus Blast -> Iron Hands", "per100": 3.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "crispin",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7.2,
+      "avgItems": 2.17,
+      "avgFaints": 1.19,
+      "topKOs": [
+        {"ko": "Exeggutor: Solar Beam -> Azumarill", "per100": 86},
+        {"ko": "Rotom: Thunderbolt -> Azumarill", "per100": 12.5},
+        {"ko": "Blaziken: Focus Blast -> Iron Hands", "per100": 5.5},
+        {"ko": "Magmortar: Psychic -> Iron Hands", "per100": 5.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "crispin",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.8,
+      "avgItems": 1.9,
+      "avgFaints": 0.74,
+      "topKOs": [
+        {"ko": "Exeggutor: Solar Beam -> Azumarill", "per100": 36.5},
+        {"ko": "Camerupt: Earth Power -> Iron Hands", "per100": 24},
+        {"ko": "Camerupt: Earth Power -> Skeledirge", "per100": 4.5},
+        {"ko": "Blaziken: Focus Blast -> Iron Hands", "per100": 4}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "crispin",
+      "level": 70,
+      "n": 200,
+      "win": 0.81,
+      "wins": 162,
+      "avgTurns": 9.3,
+      "avgItems": 2.17,
+      "avgFaints": 3.92,
+      "topKOs": [
+        {"ko": "Rotom: Overheat -> Gholdengo", "per100": 67.5},
+        {"ko": "Exeggutor: Solar Beam -> Azumarill", "per100": 66},
+        {"ko": "Magmortar: Psychic -> Iron Hands", "per100": 41.5},
+        {"ko": "Blaziken: Stone Edge -> Skeledirge", "per100": 37}
+      ],
+      "variant": "az_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "crispin",
+      "level": 80,
+      "n": 200,
+      "win": 0.995,
+      "wins": 199,
+      "avgTurns": 8.1,
+      "avgItems": 1.62,
+      "avgFaints": 2.94,
+      "topKOs": [
+        {"ko": "Exeggutor: Solar Beam -> Azumarill", "per100": 89.5},
+        {"ko": "Rotom: Overheat -> Gholdengo", "per100": 58},
+        {"ko": "Camerupt: Earth Power -> Iron Hands", "per100": 34.5},
+        {"ko": "Talonflame: Flare Blitz -> Gholdengo", "per100": 33}
+      ],
+      "variant": "az_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "crispin",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.3,
+      "avgItems": 1.63,
+      "avgFaints": 1.41,
+      "topKOs": [
+        {"ko": "Rotom: Overheat -> Gholdengo", "per100": 53},
+        {"ko": "Exeggutor: Solar Beam -> Azumarill", "per100": 19},
+        {"ko": "Camerupt: Earth Power -> Gholdengo", "per100": 13.5},
+        {"ko": "Blaziken: Temper Flare -> Gholdengo", "per100": 13.5}
+      ],
+      "variant": "az_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "crispin",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.6,
+      "avgItems": 2.13,
+      "avgFaints": 1.03,
+      "topKOs": [
+        {"ko": "Camerupt: Earth Power -> Gholdengo", "per100": 38.5},
+        {"ko": "Blaziken: Temper Flare -> Gholdengo", "per100": 27.5},
+        {"ko": "Magmortar: Heat Wave -> Gholdengo", "per100": 10.5},
+        {"ko": "Exeggutor: Solar Beam -> Azumarill", "per100": 9}
+      ],
+      "variant": "az_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "crispin",
+      "level": 70,
+      "n": 200,
+      "win": 0.565,
+      "wins": 113,
+      "avgTurns": 9.5,
+      "avgItems": 4.5,
+      "avgFaints": 4.79,
+      "topKOs": [
+        {"ko": "Exeggutor: Solar Beam -> Azumarill", "per100": 60.5},
+        {"ko": "Camerupt: Earth Power -> Skeledirge", "per100": 49.5},
+        {"ko": "Camerupt: Earth Power -> Iron Hands", "per100": 44.5},
+        {"ko": "Blaziken: Temper Flare -> Gholdengo", "per100": 34.5}
+      ],
+      "variant": "az_sy",
+      "ai": "mixed"
+    },
+    {
+      "fight": "crispin",
+      "level": 80,
+      "n": 200,
+      "win": 0.995,
+      "wins": 199,
+      "avgTurns": 8,
+      "avgItems": 3.88,
+      "avgFaints": 2.29,
+      "topKOs": [
+        {"ko": "Exeggutor: Solar Beam -> Azumarill", "per100": 61.5},
+        {"ko": "Blaziken: Temper Flare -> Sylveon", "per100": 37},
+        {"ko": "Camerupt: Earth Power -> Iron Hands", "per100": 30.5},
+        {"ko": "Magmortar: Thunderbolt -> Azumarill", "per100": 15}
+      ],
+      "variant": "az_sy",
+      "ai": "mixed"
+    },
+    {
+      "fight": "crispin",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.1,
+      "avgItems": 2.44,
+      "avgFaints": 1.07,
+      "topKOs": [
+        {"ko": "Blaziken: Temper Flare -> Sylveon", "per100": 43.5},
+        {"ko": "Magmortar: Thunderbolt -> Azumarill", "per100": 42},
+        {"ko": "Exeggutor: Solar Beam -> Azumarill", "per100": 8},
+        {"ko": "Camerupt: Earth Power -> Azumarill", "per100": 6.5}
+      ],
+      "variant": "az_sy",
+      "ai": "mixed"
+    },
+    {
+      "fight": "crispin",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.4,
+      "avgItems": 2.1,
+      "avgFaints": 0.33,
+      "topKOs": [
+        {"ko": "Blaziken: Temper Flare -> Sylveon", "per100": 15.5},
+        {"ko": "Magmortar: Thunderbolt -> Azumarill", "per100": 10},
+        {"ko": "Blaziken: Temper Flare -> Azumarill", "per100": 2.5},
+        {"ko": "Camerupt: Earth Power -> Azumarill", "per100": 2.5}
+      ],
+      "variant": "az_sy",
+      "ai": "mixed"
+    },
+    {
+      "fight": "crispin",
+      "level": 70,
+      "n": 200,
+      "win": 0.875,
+      "wins": 175,
+      "avgTurns": 9.2,
+      "avgItems": 2.91,
+      "avgFaints": 3.21,
+      "topKOs": [
+        {"ko": "Rotom: Thunderbolt -> Azumarill", "per100": 63},
+        {"ko": "Blaziken: Stone Edge -> Skeledirge", "per100": 47},
+        {"ko": "Magmortar: Psychic -> Iron Hands", "per100": 35},
+        {"ko": "Blaziken: Temper Flare -> Gholdengo", "per100": 25.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "crispin",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.8,
+      "avgItems": 1.13,
+      "avgFaints": 1.55,
+      "topKOs": [
+        {"ko": "Rotom: Thunderbolt -> Azumarill", "per100": 56},
+        {"ko": "Exeggutor: Solar Beam -> Azumarill", "per100": 40.5},
+        {"ko": "Blaziken: Stone Edge -> Skeledirge", "per100": 24.5},
+        {"ko": "Magmortar: Psychic -> Iron Hands", "per100": 16.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "crispin",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7.2,
+      "avgItems": 2.19,
+      "avgFaints": 0.89,
+      "topKOs": [
+        {"ko": "Exeggutor: Solar Beam -> Azumarill", "per100": 61},
+        {"ko": "Rotom: Thunderbolt -> Azumarill", "per100": 6.5},
+        {"ko": "Magmortar: Psychic -> Iron Hands", "per100": 4},
+        {"ko": "Camerupt: Earth Power -> Iron Hands", "per100": 3}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "crispin",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.8,
+      "avgItems": 1.68,
+      "avgFaints": 0.54,
+      "topKOs": [
+        {"ko": "Exeggutor: Solar Beam -> Azumarill", "per100": 30.5},
+        {"ko": "Camerupt: Earth Power -> Iron Hands", "per100": 15.5},
+        {"ko": "Camerupt: Earth Power -> Skeledirge", "per100": 2.5},
+        {"ko": "Magmortar: Psychic -> Iron Hands", "per100": 2}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 70,
+      "n": 200,
+      "win": 0.21,
+      "wins": 42,
+      "avgTurns": 7.9,
+      "avgItems": 3.13,
+      "avgFaints": 5.75,
+      "topKOs": [
+        {"ko": "Dragonite: Thunder Punch -> Azumarill", "per100": 74.5},
+        {"ko": "Haxorus: Earthquake -> Skeledirge", "per100": 72},
+        {"ko": "Haxorus: Earthquake -> Gholdengo", "per100": 64},
+        {"ko": "Haxorus: Earthquake -> Iron Hands", "per100": 63.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "drayton",
+      "level": 80,
+      "n": 200,
+      "win": 0.985,
+      "wins": 197,
+      "avgTurns": 8.1,
+      "avgItems": 3.42,
+      "avgFaints": 3.47,
+      "topKOs": [
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 100},
+        {"ko": "Sceptile: Leaf Storm -> Azumarill", "per100": 91.5},
+        {"ko": "Kingdra: Hydro Pump -> Skeledirge", "per100": 65},
+        {"ko": "Archaludon: Draco Meteor -> Iron Hands", "per100": 37.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "drayton",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7,
+      "avgItems": 3.11,
+      "avgFaints": 1.92,
+      "topKOs": [
+        {"ko": "Sceptile: Leaf Storm -> Azumarill", "per100": 97.5},
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 43.5},
+        {"ko": "Archaludon: Draco Meteor -> Iron Hands", "per100": 29},
+        {"ko": "Kingdra: Hydro Pump -> Skeledirge", "per100": 13.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "drayton",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.8,
+      "avgItems": 1.66,
+      "avgFaints": 1.64,
+      "topKOs": [
+        {"ko": "Sceptile: Leaf Storm -> Azumarill", "per100": 87.5},
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 47.5},
+        {"ko": "Kingdra: Hydro Pump -> Skeledirge", "per100": 17.5},
+        {"ko": "Archaludon: Electro Shot -> Azumarill", "per100": 5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "drayton",
+      "level": 70,
+      "n": 200,
+      "win": 0.645,
+      "wins": 129,
+      "avgTurns": 8.8,
+      "avgItems": 2.71,
+      "avgFaints": 4.7,
+      "topKOs": [
+        {"ko": "Kingdra: Hydro Pump -> Skeledirge", "per100": 51.5},
+        {"ko": "Dragonite: Thunder Punch -> Azumarill", "per100": 48.5},
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 47.5},
+        {"ko": "Sceptile: Leaf Storm -> Azumarill", "per100": 36}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 80,
+      "n": 200,
+      "win": 0.99,
+      "wins": 198,
+      "avgTurns": 7.7,
+      "avgItems": 2.65,
+      "avgFaints": 2.79,
+      "topKOs": [
+        {"ko": "Sceptile: Leaf Storm -> Azumarill", "per100": 89},
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 80},
+        {"ko": "Kingdra: Hydro Pump -> Skeledirge", "per100": 44.5},
+        {"ko": "Archaludon: Draco Meteor -> Iron Hands", "per100": 33.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.2,
+      "avgItems": 2.09,
+      "avgFaints": 1.68,
+      "topKOs": [
+        {"ko": "Sceptile: Leaf Storm -> Azumarill", "per100": 81},
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 38},
+        {"ko": "Archaludon: Draco Meteor -> Iron Hands", "per100": 16.5},
+        {"ko": "Kingdra: Hydro Pump -> Skeledirge", "per100": 10.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5,
+      "avgItems": 1.51,
+      "avgFaints": 0.98,
+      "topKOs": [
+        {"ko": "Sceptile: Leaf Storm -> Azumarill", "per100": 48},
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 20.5},
+        {"ko": "Archaludon: Electro Shot -> Azumarill", "per100": 18},
+        {"ko": "Kingdra: Hydro Pump -> Skeledirge", "per100": 3.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 70,
+      "n": 200,
+      "win": 0.645,
+      "wins": 129,
+      "avgTurns": 8.8,
+      "avgItems": 2.71,
+      "avgFaints": 4.7,
+      "topKOs": [
+        {"ko": "Kingdra: Hydro Pump -> Skeledirge", "per100": 51.5},
+        {"ko": "Dragonite: Thunder Punch -> Azumarill", "per100": 48.5},
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 47.5},
+        {"ko": "Sceptile: Leaf Storm -> Azumarill", "per100": 36}
+      ],
+      "variant": "sy_az_liq",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 80,
+      "n": 200,
+      "win": 0.99,
+      "wins": 198,
+      "avgTurns": 7.7,
+      "avgItems": 2.65,
+      "avgFaints": 2.79,
+      "topKOs": [
+        {"ko": "Sceptile: Leaf Storm -> Azumarill", "per100": 89},
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 80},
+        {"ko": "Kingdra: Hydro Pump -> Skeledirge", "per100": 44.5},
+        {"ko": "Archaludon: Draco Meteor -> Iron Hands", "per100": 33.5}
+      ],
+      "variant": "sy_az_liq",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.2,
+      "avgItems": 2.09,
+      "avgFaints": 1.68,
+      "topKOs": [
+        {"ko": "Sceptile: Leaf Storm -> Azumarill", "per100": 81},
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 38},
+        {"ko": "Archaludon: Draco Meteor -> Iron Hands", "per100": 16.5},
+        {"ko": "Kingdra: Hydro Pump -> Skeledirge", "per100": 10.5}
+      ],
+      "variant": "sy_az_liq",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5,
+      "avgItems": 1.51,
+      "avgFaints": 0.98,
+      "topKOs": [
+        {"ko": "Sceptile: Leaf Storm -> Azumarill", "per100": 48},
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 20.5},
+        {"ko": "Archaludon: Electro Shot -> Azumarill", "per100": 18},
+        {"ko": "Kingdra: Hydro Pump -> Skeledirge", "per100": 3.5}
+      ],
+      "variant": "sy_az_liq",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 70,
+      "n": 200,
+      "win": 0.315,
+      "wins": 63,
+      "avgTurns": 10.4,
+      "avgItems": 4.63,
+      "avgFaints": 5.24,
+      "topKOs": [
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 65},
+        {"ko": "Archaludon: Electro Shot -> Azumarill", "per100": 62},
+        {"ko": "Kingdra: Hydro Pump -> Skeledirge", "per100": 54},
+        {"ko": "Haxorus: Earthquake -> Gholdengo", "per100": 41}
+      ],
+      "variant": "sy_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 80,
+      "n": 200,
+      "win": 0.98,
+      "wins": 196,
+      "avgTurns": 9.2,
+      "avgItems": 2.93,
+      "avgFaints": 2.6,
+      "topKOs": [
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 81.5},
+        {"ko": "Archaludon: Draco Meteor -> Iron Hands", "per100": 54.5},
+        {"ko": "Kingdra: Hydro Pump -> Skeledirge", "per100": 43.5},
+        {"ko": "Archaludon: Electro Shot -> Azumarill", "per100": 22.5}
+      ],
+      "variant": "sy_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.9,
+      "avgItems": 1.41,
+      "avgFaints": 0.94,
+      "topKOs": [
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 54.5},
+        {"ko": "Archaludon: Flash Cannon -> Sylveon", "per100": 8},
+        {"ko": "Archaludon: Draco Meteor -> Iron Hands", "per100": 7},
+        {"ko": "Kingdra: Hydro Pump -> Iron Hands", "per100": 7}
+      ],
+      "variant": "sy_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3.9,
+      "avgItems": 0.75,
+      "avgFaints": 0.06,
+      "topKOs": [
+        {"ko": "Kingdra: Hydro Pump -> Sylveon", "per100": 2},
+        {"ko": "Archaludon: Flash Cannon -> Sylveon", "per100": 1.5},
+        {"ko": "Kingdra: Hurricane -> Sylveon", "per100": 1},
+        {"ko": "Archaludon: Electro Shot -> Gholdengo", "per100": 0.5}
+      ],
+      "variant": "sy_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 70,
+      "n": 200,
+      "win": 0.31,
+      "wins": 62,
+      "avgTurns": 9.2,
+      "avgItems": 4.68,
+      "avgFaints": 5.31,
+      "topKOs": [
+        {"ko": "Sceptile: Leaf Storm -> Azumarill", "per100": 63},
+        {"ko": "Haxorus: Earthquake -> Gholdengo", "per100": 53},
+        {"ko": "Haxorus: Earthquake -> Iron Hands", "per100": 49},
+        {"ko": "Kingdra: Hydro Pump -> Skeledirge", "per100": 46}
+      ],
+      "variant": "sy_ih",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 80,
+      "n": 200,
+      "win": 0.94,
+      "wins": 188,
+      "avgTurns": 7.5,
+      "avgItems": 3.29,
+      "avgFaints": 2.68,
+      "topKOs": [
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 48.5},
+        {"ko": "Archaludon: Draco Meteor -> Iron Hands", "per100": 38.5},
+        {"ko": "Haxorus: Earthquake -> Azumarill", "per100": 24.5},
+        {"ko": "Archaludon: Electro Shot -> Azumarill", "per100": 24}
+      ],
+      "variant": "sy_ih",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.9,
+      "avgItems": 1.55,
+      "avgFaints": 0.84,
+      "topKOs": [
+        {"ko": "Archaludon: Draco Meteor -> Iron Hands", "per100": 29},
+        {"ko": "Kingdra: Hydro Pump -> Iron Hands", "per100": 26},
+        {"ko": "Archaludon: Electro Shot -> Azumarill", "per100": 8},
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 7.5}
+      ],
+      "variant": "sy_ih",
+      "ai": "mixed"
+    },
+    {
+      "fight": "drayton",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.2,
+      "avgItems": 0.96,
+      "avgFaints": 0.34,
+      "topKOs": [
+        {"ko": "Kingdra: Hydro Pump -> Iron Hands", "per100": 13.5},
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 7.5},
+        {"ko": "Archaludon: Draco Meteor -> Iron Hands", "per100": 5.5},
+        {"ko": "Archaludon: Electro Shot -> Azumarill", "per100": 3.5}
+      ],
+      "variant": "sy_ih",
+      "ai": "mixed"
+    },
+    {
+      "fight": "geeta",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 15.3,
+      "avgItems": 2.92,
+      "avgFaints": 2.61,
+      "topKOs": [
+        {"ko": "Kingambit: Kowtow Cleave -> Gholdengo", "per100": 80},
+        {"ko": "Glimmora: Tera Blast -> Skeledirge", "per100": 80},
+        {"ko": "Espathra: Lumina Crash -> Iron Hands", "per100": 76},
+        {"ko": "Glimmora: Earth Power -> Iron Hands", "per100": 16.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "geeta",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 9.2,
+      "avgItems": 0.59,
+      "avgFaints": 0.17,
+      "topKOs": [
+        {"ko": "Glimmora: Earth Power -> Iron Hands", "per100": 12},
+        {"ko": "Espathra: Lumina Crash -> Iron Hands", "per100": 2.5},
+        {"ko": "Kingambit: Kowtow Cleave -> Gholdengo", "per100": 2}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "geeta",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8,
+      "avgItems": 0.06,
+      "avgFaints": 0.04,
+      "topKOs": [{"ko": "Glimmora: Earth Power -> Iron Hands", "per100": 3.5}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "geeta",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7.4,
+      "avgItems": 0.01,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "geeta",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 15.5,
+      "avgItems": 2.66,
+      "avgFaints": 1.92,
+      "topKOs": [
+        {"ko": "Kingambit: Kowtow Cleave -> Gholdengo", "per100": 56},
+        {"ko": "Espathra: Lumina Crash -> Iron Hands", "per100": 55.5},
+        {"ko": "Glimmora: Tera Blast -> Skeledirge", "per100": 34.5},
+        {"ko": "Glimmora: Earth Power -> Iron Hands", "per100": 26.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "geeta",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 9.4,
+      "avgItems": 0.48,
+      "avgFaints": 0.14,
+      "topKOs": [
+        {"ko": "Glimmora: Earth Power -> Iron Hands", "per100": 7.5},
+        {"ko": "Espathra: Lumina Crash -> Iron Hands", "per100": 3.5},
+        {"ko": "Kingambit: Kowtow Cleave -> Gholdengo", "per100": 2},
+        {"ko": "Glimmora: Sludge Wave -> Iron Hands", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "geeta",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8.4,
+      "avgItems": 0.09,
+      "avgFaints": 0.03,
+      "topKOs": [{"ko": "Glimmora: Earth Power -> Iron Hands", "per100": 2.5}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "geeta",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7.6,
+      "avgItems": 0.01,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "grusha",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "grusha",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "grusha",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "grusha",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "grusha",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "grusha",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "grusha",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "grusha",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "hassel",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 13.1,
+      "avgItems": 3.9,
+      "avgFaints": 1.55,
+      "topKOs": [
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 29.5},
+        {"ko": "Dragalge: Sludge Bomb -> Azumarill", "per100": 29.5},
+        {"ko": "Flapple: Seed Bomb -> Azumarill", "per100": 27},
+        {"ko": "Dragalge: Sludge Bomb -> Sylveon", "per100": 26}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "hassel",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 10.3,
+      "avgItems": 3.12,
+      "avgFaints": 0.41,
+      "topKOs": [
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 13},
+        {"ko": "Flapple: Seed Bomb -> Azumarill", "per100": 9},
+        {"ko": "residual -> Sylveon", "per100": 5},
+        {"ko": "Dragalge: Sludge Bomb -> Azumarill", "per100": 4.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "hassel",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.8,
+      "avgItems": 0.29,
+      "avgFaints": 0.01,
+      "topKOs": [
+        {"ko": "Dragalge: Sludge Bomb -> Sylveon", "per100": 0.5},
+        {"ko": "Flapple: Seed Bomb -> Azumarill", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "hassel",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "hassel",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 11.9,
+      "avgItems": 3.4,
+      "avgFaints": 1.14,
+      "topKOs": [
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 22},
+        {"ko": "Dragalge: Sludge Bomb -> Azumarill", "per100": 19},
+        {"ko": "Flapple: Seed Bomb -> Azumarill", "per100": 18},
+        {"ko": "Baxcalibur: Icicle Crash -> Sylveon", "per100": 17.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "hassel",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8.9,
+      "avgItems": 2.29,
+      "avgFaints": 0.27,
+      "topKOs": [
+        {"ko": "Haxorus: Iron Head -> Sylveon", "per100": 6.5},
+        {"ko": "Dragalge: Sludge Bomb -> Azumarill", "per100": 4},
+        {"ko": "Flapple: Seed Bomb -> Azumarill", "per100": 3.5},
+        {"ko": "Dragalge: Sludge Bomb -> Sylveon", "per100": 3.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "hassel",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.7,
+      "avgItems": 0.3,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "hassel",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.3,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 70,
+      "n": 200,
+      "win": 0.905,
+      "wins": 181,
+      "avgTurns": 7,
+      "avgItems": 1.73,
+      "avgFaints": 3.57,
+      "topKOs": [
+        {"ko": "Porygon-Z: Shadow Ball -> Gholdengo", "per100": 90.5},
+        {"ko": "Politoed: Psychic -> Iron Hands", "per100": 82.5},
+        {"ko": "Porygon-Z: Shadow Ball -> Skeledirge", "per100": 78},
+        {"ko": "Politoed: Psychic -> Skeledirge", "per100": 20.5}
+      ],
+      "variant": "sy_ih_tera",
+      "ai": "best"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 80,
+      "n": 200,
+      "win": 0.99,
+      "wins": 198,
+      "avgTurns": 5.7,
+      "avgItems": 0.34,
+      "avgFaints": 2.59,
+      "topKOs": [
+        {"ko": "Porygon-Z: Shadow Ball -> Skeledirge", "per100": 92},
+        {"ko": "Politoed: Psychic -> Iron Hands", "per100": 78.5},
+        {"ko": "Grimmsnarl: Sucker Punch -> Gholdengo", "per100": 33},
+        {"ko": "Dragonite: Hurricane -> Iron Hands", "per100": 14}
+      ],
+      "variant": "sy_ih_tera",
+      "ai": "best"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.6,
+      "avgItems": 0.59,
+      "avgFaints": 1.12,
+      "topKOs": [
+        {"ko": "Porygon-Z: Hyper Beam -> Iron Hands", "per100": 84.5},
+        {"ko": "Incineroar: Darkest Lariat -> Skeledirge", "per100": 19.5},
+        {"ko": "Politoed: Psychic -> Iron Hands", "per100": 5},
+        {"ko": "Grimmsnarl: Spirit Break -> Iron Hands", "per100": 1.5}
+      ],
+      "variant": "sy_ih_tera",
+      "ai": "best"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.5,
+      "avgItems": 0.39,
+      "avgFaints": 0.88,
+      "topKOs": [
+        {"ko": "Porygon-Z: Hyper Beam -> Iron Hands", "per100": 85.5},
+        {"ko": "Incineroar: Darkest Lariat -> Skeledirge", "per100": 2},
+        {"ko": "Hydrapple: Earth Power -> Iron Hands", "per100": 0.5}
+      ],
+      "variant": "sy_ih_tera",
+      "ai": "best"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 70,
+      "n": 200,
+      "win": 0.78,
+      "wins": 156,
+      "avgTurns": 8.7,
+      "avgItems": 2.72,
+      "avgFaints": 3.96,
+      "topKOs": [
+        {"ko": "Politoed: Psychic -> Iron Hands", "per100": 56},
+        {"ko": "Incineroar: Flare Blitz -> Gholdengo", "per100": 48},
+        {"ko": "Politoed: Psychic -> Skeledirge", "per100": 44},
+        {"ko": "Porygon-Z: Shadow Ball -> Gholdengo", "per100": 31}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7,
+      "avgItems": 1.72,
+      "avgFaints": 2.31,
+      "topKOs": [
+        {"ko": "Politoed: Psychic -> Iron Hands", "per100": 49.5},
+        {"ko": "Incineroar: Darkest Lariat -> Skeledirge", "per100": 35.5},
+        {"ko": "Porygon-Z: Hyper Beam -> Iron Hands", "per100": 32},
+        {"ko": "Porygon-Z: Shadow Ball -> Skeledirge", "per100": 21.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.2,
+      "avgItems": 1.63,
+      "avgFaints": 1.16,
+      "topKOs": [
+        {"ko": "Porygon-Z: Hyper Beam -> Iron Hands", "per100": 47.5},
+        {"ko": "Politoed: Psychic -> Iron Hands", "per100": 23},
+        {"ko": "Incineroar: Darkest Lariat -> Skeledirge", "per100": 15.5},
+        {"ko": "Grimmsnarl: Spirit Break -> Iron Hands", "per100": 10.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.9,
+      "avgItems": 0.94,
+      "avgFaints": 0.46,
+      "topKOs": [
+        {"ko": "Porygon-Z: Hyper Beam -> Iron Hands", "per100": 39},
+        {"ko": "Grimmsnarl: Spirit Break -> Iron Hands", "per100": 3},
+        {"ko": "Hydrapple: Earth Power -> Skeledirge", "per100": 2},
+        {"ko": "Incineroar: Darkest Lariat -> Skeledirge", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 70,
+      "n": 200,
+      "win": 0.79,
+      "wins": 158,
+      "avgTurns": 8.6,
+      "avgItems": 2.38,
+      "avgFaints": 4.3,
+      "topKOs": [
+        {"ko": "Porygon-Z: Hyper Beam -> Iron Hands", "per100": 62.5},
+        {"ko": "Incineroar: Flare Blitz -> Gholdengo", "per100": 61.5},
+        {"ko": "Politoed: Psychic -> Azumarill", "per100": 52},
+        {"ko": "Dragonite: Thunder -> Azumarill", "per100": 35}
+      ],
+      "variant": "sy_az",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 80,
+      "n": 200,
+      "win": 0.995,
+      "wins": 199,
+      "avgTurns": 7.3,
+      "avgItems": 2.48,
+      "avgFaints": 2.13,
+      "topKOs": [
+        {"ko": "Porygon-Z: Hyper Beam -> Azumarill", "per100": 40},
+        {"ko": "Dragonite: Thunder -> Azumarill", "per100": 39.5},
+        {"ko": "Porygon-Z: Hyper Beam -> Iron Hands", "per100": 32.5},
+        {"ko": "Incineroar: Flare Blitz -> Sylveon", "per100": 18.5}
+      ],
+      "variant": "sy_az",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.4,
+      "avgItems": 0.93,
+      "avgFaints": 0.96,
+      "topKOs": [
+        {"ko": "Porygon-Z: Hyper Beam -> Azumarill", "per100": 70},
+        {"ko": "Politoed: Psychic -> Azumarill", "per100": 5.5},
+        {"ko": "Grimmsnarl: Spirit Break -> Iron Hands", "per100": 5},
+        {"ko": "Incineroar: Flare Blitz -> Sylveon", "per100": 4.5}
+      ],
+      "variant": "sy_az",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.9,
+      "avgItems": 0.4,
+      "avgFaints": 0.57,
+      "topKOs": [
+        {"ko": "Porygon-Z: Hyper Beam -> Azumarill", "per100": 53.5},
+        {"ko": "Porygon-Z: Thunderbolt -> Azumarill", "per100": 1.5},
+        {"ko": "Incineroar: Flare Blitz -> Sylveon", "per100": 1.5},
+        {"ko": "Politoed: Psychic -> Sylveon", "per100": 0.5}
+      ],
+      "variant": "sy_az",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 70,
+      "n": 200,
+      "win": 0.785,
+      "wins": 157,
+      "avgTurns": 10.7,
+      "avgItems": 3.41,
+      "avgFaints": 4.3,
+      "topKOs": [
+        {"ko": "Porygon-Z: Hyper Beam -> Iron Hands", "per100": 38},
+        {"ko": "Grimmsnarl: Sucker Punch -> Gholdengo", "per100": 34},
+        {"ko": "Porygon-Z: Hyper Beam -> Sylveon", "per100": 32},
+        {"ko": "Incineroar: Darkest Lariat -> Skeledirge", "per100": 30.5}
+      ],
+      "variant": "sy_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7,
+      "avgItems": 1.95,
+      "avgFaints": 1.6,
+      "topKOs": [
+        {"ko": "Grimmsnarl: Sucker Punch -> Gholdengo", "per100": 49},
+        {"ko": "Incineroar: Flare Blitz -> Sylveon", "per100": 20.5},
+        {"ko": "Incineroar: Flare Blitz -> Gholdengo", "per100": 20},
+        {"ko": "Porygon-Z: Shadow Ball -> Gholdengo", "per100": 11.5}
+      ],
+      "variant": "sy_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.2,
+      "avgItems": 1.14,
+      "avgFaints": 0.33,
+      "topKOs": [
+        {"ko": "Grimmsnarl: Sucker Punch -> Gholdengo", "per100": 7.5},
+        {"ko": "Hydrapple: Earth Power -> Gholdengo", "per100": 6.5},
+        {"ko": "Incineroar: Flare Blitz -> Gholdengo", "per100": 6},
+        {"ko": "Porygon-Z: Shadow Ball -> Gholdengo", "per100": 4.5}
+      ],
+      "variant": "sy_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.1,
+      "avgItems": 0.88,
+      "avgFaints": 0.07,
+      "topKOs": [
+        {"ko": "Hydrapple: Earth Power -> Gholdengo", "per100": 4},
+        {"ko": "Porygon-Z: Shadow Ball -> Gholdengo", "per100": 2},
+        {"ko": "Incineroar: Flare Blitz -> Gholdengo", "per100": 0.5}
+      ],
+      "variant": "sy_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 70,
+      "n": 200,
+      "win": 0.875,
+      "wins": 175,
+      "avgTurns": 7.7,
+      "avgItems": 2.23,
+      "avgFaints": 3.5,
+      "topKOs": [
+        {"ko": "Politoed: Psychic -> Iron Hands", "per100": 54.5},
+        {"ko": "Porygon-Z: Shadow Ball -> Skeledirge", "per100": 44.5},
+        {"ko": "Incineroar: Flare Blitz -> Gholdengo", "per100": 36.5},
+        {"ko": "Porygon-Z: Shadow Ball -> Gholdengo", "per100": 31}
+      ],
+      "variant": "sy_ih_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 80,
+      "n": 200,
+      "win": 0.995,
+      "wins": 199,
+      "avgTurns": 6.4,
+      "avgItems": 1.38,
+      "avgFaints": 2.12,
+      "topKOs": [
+        {"ko": "Politoed: Psychic -> Iron Hands", "per100": 46.5},
+        {"ko": "Porygon-Z: Shadow Ball -> Skeledirge", "per100": 37.5},
+        {"ko": "Porygon-Z: Hyper Beam -> Iron Hands", "per100": 31.5},
+        {"ko": "Incineroar: Darkest Lariat -> Skeledirge", "per100": 23}
+      ],
+      "variant": "sy_ih_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.9,
+      "avgItems": 0.88,
+      "avgFaints": 0.9,
+      "topKOs": [
+        {"ko": "Porygon-Z: Hyper Beam -> Iron Hands", "per100": 59.5},
+        {"ko": "Politoed: Psychic -> Iron Hands", "per100": 8.5},
+        {"ko": "Incineroar: Darkest Lariat -> Skeledirge", "per100": 8},
+        {"ko": "Grimmsnarl: Spirit Break -> Iron Hands", "per100": 5}
+      ],
+      "variant": "sy_ih_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_champion",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.6,
+      "avgItems": 0.71,
+      "avgFaints": 0.51,
+      "topKOs": [
+        {"ko": "Porygon-Z: Hyper Beam -> Iron Hands", "per100": 43},
+        {"ko": "Grimmsnarl: Spirit Break -> Iron Hands", "per100": 5},
+        {"ko": "Hydrapple: Earth Power -> Skeledirge", "per100": 1},
+        {"ko": "Politoed: Psychic -> Iron Hands", "per100": 0.5}
+      ],
+      "variant": "sy_ih_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_den",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 15.8,
+      "avgItems": 4.8,
+      "avgFaints": 2.48,
+      "topKOs": [
+        {"ko": "Probopass: Power Gem -> Skeledirge", "per100": 75.5},
+        {"ko": "Gliscor: Earthquake -> Sylveon", "per100": 48},
+        {"ko": "Gliscor: Earthquake -> Iron Hands", "per100": 46.5},
+        {"ko": "Gliscor: Earthquake -> Gholdengo", "per100": 29.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "kieran_den",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 10.5,
+      "avgItems": 1.85,
+      "avgFaints": 1.16,
+      "topKOs": [
+        {"ko": "Probopass: Power Gem -> Skeledirge", "per100": 92.5},
+        {"ko": "Gliscor: Earthquake -> Iron Hands", "per100": 7},
+        {"ko": "Shiftry: Dark Pulse -> Skeledirge", "per100": 5.5},
+        {"ko": "Probopass: Flash Cannon -> Sylveon", "per100": 3.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "kieran_den",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8.1,
+      "avgItems": 0.06,
+      "avgFaints": 0.03,
+      "topKOs": [
+        {"ko": "Probopass: Power Gem -> Skeledirge", "per100": 2},
+        {"ko": "Gliscor: Earthquake -> Skeledirge", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "kieran_den",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "kieran_den",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 15.2,
+      "avgItems": 4.16,
+      "avgFaints": 1.96,
+      "topKOs": [
+        {"ko": "Probopass: Power Gem -> Skeledirge", "per100": 75.5},
+        {"ko": "Gliscor: Earthquake -> Sylveon", "per100": 34.5},
+        {"ko": "Gliscor: Earthquake -> Iron Hands", "per100": 32},
+        {"ko": "Probopass: Flash Cannon -> Sylveon", "per100": 17}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_den",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 10.3,
+      "avgItems": 1.6,
+      "avgFaints": 0.92,
+      "topKOs": [
+        {"ko": "Probopass: Power Gem -> Skeledirge", "per100": 69.5},
+        {"ko": "Gliscor: Earthquake -> Skeledirge", "per100": 6.5},
+        {"ko": "Gliscor: Earthquake -> Iron Hands", "per100": 4},
+        {"ko": "Shiftry: Dark Pulse -> Skeledirge", "per100": 2.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_den",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8.3,
+      "avgItems": 0.18,
+      "avgFaints": 0.1,
+      "topKOs": [
+        {"ko": "Probopass: Power Gem -> Skeledirge", "per100": 4.5},
+        {"ko": "Gliscor: Earthquake -> Skeledirge", "per100": 2.5},
+        {"ko": "Poliwrath: Liquidation -> Skeledirge", "per100": 2.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_den",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8.1,
+      "avgItems": 0.06,
+      "avgFaints": 0.01,
+      "topKOs": [
+        {"ko": "Poliwrath: Liquidation -> Skeledirge", "per100": 0.5},
+        {"ko": "Gliscor: Earthquake -> Skeledirge", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_plaza",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 13,
+      "avgItems": 2.09,
+      "avgFaints": 1.9,
+      "topKOs": [
+        {"ko": "Cramorant: Surf -> Skeledirge", "per100": 87.5},
+        {"ko": "Cramorant: Dive -> Sylveon", "per100": 85},
+        {"ko": "Gligar: Earthquake -> Skeledirge", "per100": 12.5},
+        {"ko": "Poliwrath: Earth Power -> Iron Hands", "per100": 3}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "kieran_plaza",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 11.6,
+      "avgItems": 4.46,
+      "avgFaints": 1.01,
+      "topKOs": [
+        {"ko": "Cramorant: Surf -> Skeledirge", "per100": 80},
+        {"ko": "residual -> Skeledirge", "per100": 7},
+        {"ko": "Poliwrath: Hydro Pump -> Skeledirge", "per100": 6.5},
+        {"ko": "Cramorant: Dive -> Skeledirge", "per100": 3.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "kieran_plaza",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 9.6,
+      "avgItems": 3.32,
+      "avgFaints": 0.59,
+      "topKOs": [
+        {"ko": "Poliwrath: Hydro Pump -> Skeledirge", "per100": 56.5},
+        {"ko": "residual -> Skeledirge", "per100": 2},
+        {"ko": "Poliwrath: Earth Power -> Skeledirge", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "kieran_plaza",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "kieran_plaza",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 10.9,
+      "avgItems": 2.01,
+      "avgFaints": 1.34,
+      "topKOs": [
+        {"ko": "Cramorant: Surf -> Skeledirge", "per100": 73},
+        {"ko": "Cramorant: Dive -> Sylveon", "per100": 31.5},
+        {"ko": "Cramorant: Dive -> Skeledirge", "per100": 22},
+        {"ko": "Gligar: Earthquake -> Skeledirge", "per100": 3}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_plaza",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 10,
+      "avgItems": 3.16,
+      "avgFaints": 0.88,
+      "topKOs": [
+        {"ko": "Cramorant: Surf -> Skeledirge", "per100": 45.5},
+        {"ko": "Poliwrath: Hydro Pump -> Skeledirge", "per100": 24.5},
+        {"ko": "Cramorant: Dive -> Skeledirge", "per100": 14},
+        {"ko": "residual -> Skeledirge", "per100": 2}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_plaza",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8.5,
+      "avgItems": 1.93,
+      "avgFaints": 0.36,
+      "topKOs": [
+        {"ko": "Poliwrath: Hydro Pump -> Skeledirge", "per100": 34.5},
+        {"ko": "Poliwrath: Earth Power -> Skeledirge", "per100": 1},
+        {"ko": "Cramorant: Surf -> Skeledirge", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "kieran_plaza",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 70,
+      "n": 200,
+      "win": 0.605,
+      "wins": 121,
+      "avgTurns": 8.9,
+      "avgItems": 3.57,
+      "avgFaints": 4.96,
+      "topKOs": [
+        {"ko": "Primarina: Shadow Ball -> Skeledirge", "per100": 76},
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 63},
+        {"ko": "Slowbro: Psychic -> Iron Hands", "per100": 59.5},
+        {"ko": "Excadrill: Iron Head -> Sylveon", "per100": 56.5}
+      ],
+      "variant": "sk_gh",
+      "ai": "best"
+    },
+    {
+      "fight": "lacey",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.8,
+      "avgItems": 1.73,
+      "avgFaints": 2.08,
+      "topKOs": [
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 66.5},
+        {"ko": "Excadrill: High Horsepower -> Skeledirge", "per100": 37.5},
+        {"ko": "Excadrill: Iron Head -> Sylveon", "per100": 28},
+        {"ko": "Slowbro: Flamethrower -> Gholdengo", "per100": 21.5}
+      ],
+      "variant": "sk_gh",
+      "ai": "best"
+    },
+    {
+      "fight": "lacey",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.9,
+      "avgItems": 0.67,
+      "avgFaints": 0.77,
+      "topKOs": [
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 67.5},
+        {"ko": "Excadrill: High Horsepower -> Skeledirge", "per100": 8},
+        {"ko": "Alcremie: Alluring Voice -> Skeledirge", "per100": 1},
+        {"ko": "Slowbro: Flamethrower -> Gholdengo", "per100": 0.5}
+      ],
+      "variant": "sk_gh",
+      "ai": "best"
+    },
+    {
+      "fight": "lacey",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.3,
+      "avgItems": 0.14,
+      "avgFaints": 0.14,
+      "topKOs": [
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 12.5},
+        {"ko": "Excadrill: High Horsepower -> Skeledirge", "per100": 1}
+      ],
+      "variant": "sk_gh",
+      "ai": "best"
+    },
+    {
+      "fight": "lacey",
+      "level": 70,
+      "n": 200,
+      "win": 0.65,
+      "wins": 130,
+      "avgTurns": 8.5,
+      "avgItems": 1.98,
+      "avgFaints": 4.64,
+      "topKOs": [
+        {"ko": "Primarina: Moonblast -> Iron Hands", "per100": 61},
+        {"ko": "Excadrill: Iron Head -> Sylveon", "per100": 50},
+        {"ko": "Slowbro: Flamethrower -> Gholdengo", "per100": 42.5},
+        {"ko": "Primarina: Shadow Ball -> Skeledirge", "per100": 42}
+      ],
+      "variant": "gh_ih",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7,
+      "avgItems": 1.21,
+      "avgFaints": 2.31,
+      "topKOs": [
+        {"ko": "Primarina: Moonblast -> Iron Hands", "per100": 69.5},
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 68},
+        {"ko": "Slowbro: Psychic -> Iron Hands", "per100": 28.5},
+        {"ko": "Excadrill: Iron Head -> Sylveon", "per100": 27.5}
+      ],
+      "variant": "gh_ih",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.4,
+      "avgItems": 0.72,
+      "avgFaints": 1.21,
+      "topKOs": [
+        {"ko": "Slowbro: Psychic -> Iron Hands", "per100": 51},
+        {"ko": "Primarina: Moonblast -> Iron Hands", "per100": 27.5},
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 23},
+        {"ko": "Alcremie: Alluring Voice -> Iron Hands", "per100": 6.5}
+      ],
+      "variant": "gh_ih",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5,
+      "avgItems": 1,
+      "avgFaints": 0.51,
+      "topKOs": [
+        {"ko": "Slowbro: Psychic -> Iron Hands", "per100": 21},
+        {"ko": "Primarina: Moonblast -> Iron Hands", "per100": 10.5},
+        {"ko": "Alcremie: Alluring Voice -> Iron Hands", "per100": 8},
+        {"ko": "Excadrill: High Horsepower -> Iron Hands", "per100": 7}
+      ],
+      "variant": "gh_ih",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 70,
+      "n": 200,
+      "win": 0.53,
+      "wins": 106,
+      "avgTurns": 8.8,
+      "avgItems": 3.05,
+      "avgFaints": 4.64,
+      "topKOs": [
+        {"ko": "Excadrill: Iron Head -> Sylveon", "per100": 60.5},
+        {"ko": "Slowbro: Shell Side Arm -> Azumarill", "per100": 55.5},
+        {"ko": "Primarina: Shadow Ball -> Skeledirge", "per100": 47.5},
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 43}
+      ],
+      "variant": "gh_sb_sk",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.4,
+      "avgItems": 1.5,
+      "avgFaints": 1.4,
+      "topKOs": [
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 66},
+        {"ko": "Excadrill: High Horsepower -> Skeledirge", "per100": 25.5},
+        {"ko": "Slowbro: Psychic -> Skeledirge", "per100": 11},
+        {"ko": "Slowbro: Flamethrower -> Gholdengo", "per100": 9.5}
+      ],
+      "variant": "gh_sb_sk",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5,
+      "avgItems": 0.59,
+      "avgFaints": 0.55,
+      "topKOs": [
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 42},
+        {"ko": "Excadrill: High Horsepower -> Skeledirge", "per100": 10},
+        {"ko": "Slowbro: Psychic -> Skeledirge", "per100": 1},
+        {"ko": "Alcremie: Alluring Voice -> Skeledirge", "per100": 0.5}
+      ],
+      "variant": "gh_sb_sk",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.3,
+      "avgItems": 0.11,
+      "avgFaints": 0.09,
+      "topKOs": [
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 8},
+        {"ko": "Slowbro: Flamethrower -> Gholdengo", "per100": 1}
+      ],
+      "variant": "gh_sb_sk",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 70,
+      "n": 200,
+      "win": 0.53,
+      "wins": 106,
+      "avgTurns": 8.8,
+      "avgItems": 3.05,
+      "avgFaints": 4.64,
+      "topKOs": [
+        {"ko": "Excadrill: Iron Head -> Sylveon", "per100": 60.5},
+        {"ko": "Slowbro: Shell Side Arm -> Azumarill", "per100": 55.5},
+        {"ko": "Primarina: Shadow Ball -> Skeledirge", "per100": 47.5},
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 43}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.4,
+      "avgItems": 1.5,
+      "avgFaints": 1.4,
+      "topKOs": [
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 66},
+        {"ko": "Excadrill: High Horsepower -> Skeledirge", "per100": 25.5},
+        {"ko": "Slowbro: Psychic -> Skeledirge", "per100": 11},
+        {"ko": "Slowbro: Flamethrower -> Gholdengo", "per100": 9.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5,
+      "avgItems": 0.59,
+      "avgFaints": 0.55,
+      "topKOs": [
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 42},
+        {"ko": "Excadrill: High Horsepower -> Skeledirge", "per100": 10},
+        {"ko": "Slowbro: Psychic -> Skeledirge", "per100": 1},
+        {"ko": "Alcremie: Alluring Voice -> Skeledirge", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.3,
+      "avgItems": 0.11,
+      "avgFaints": 0.09,
+      "topKOs": [
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 8},
+        {"ko": "Slowbro: Flamethrower -> Gholdengo", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 70,
+      "n": 200,
+      "win": 0.735,
+      "wins": 147,
+      "avgTurns": 8.7,
+      "avgItems": 2.59,
+      "avgFaints": 4.42,
+      "topKOs": [
+        {"ko": "Excadrill: Iron Head -> Sylveon", "per100": 58},
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 50},
+        {"ko": "Primarina: Shadow Ball -> Skeledirge", "per100": 47},
+        {"ko": "Slowbro: Psychic -> Iron Hands", "per100": 46.5}
+      ],
+      "variant": "sk_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.7,
+      "avgItems": 1.55,
+      "avgFaints": 1.59,
+      "topKOs": [
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 58},
+        {"ko": "Excadrill: High Horsepower -> Skeledirge", "per100": 24.5},
+        {"ko": "Excadrill: Iron Head -> Sylveon", "per100": 14.5},
+        {"ko": "Slowbro: Flamethrower -> Gholdengo", "per100": 12}
+      ],
+      "variant": "sk_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.1,
+      "avgItems": 0.58,
+      "avgFaints": 0.63,
+      "topKOs": [
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 49.5},
+        {"ko": "Excadrill: High Horsepower -> Skeledirge", "per100": 10},
+        {"ko": "Slowbro: Flamethrower -> Gholdengo", "per100": 1},
+        {"ko": "Slowbro: Psychic -> Skeledirge", "per100": 0.5}
+      ],
+      "variant": "sk_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "lacey",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.3,
+      "avgItems": 0.13,
+      "avgFaints": 0.1,
+      "topKOs": [
+        {"ko": "Excadrill: High Horsepower -> Gholdengo", "per100": 8.5},
+        {"ko": "Excadrill: High Horsepower -> Skeledirge", "per100": 1}
+      ],
+      "variant": "sk_gh",
+      "ai": "mixed"
+    },
+    {
+      "fight": "larry",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 11.6,
+      "avgItems": 4.68,
+      "avgFaints": 0.03,
+      "topKOs": [{"ko": "Flamigo: Brave Bird -> Iron Hands", "per100": 2.5}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "larry",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.7,
+      "avgItems": 0.21,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "larry",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "larry",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "larry",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 10.2,
+      "avgItems": 2.83,
+      "avgFaints": 0.04,
+      "topKOs": [{"ko": "Flamigo: Brave Bird -> Iron Hands", "per100": 4}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "larry",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.6,
+      "avgItems": 0.14,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "larry",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.5,
+      "avgItems": 0.07,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "larry",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_champion",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 11,
+      "avgItems": 1.69,
+      "avgFaints": 0.93,
+      "topKOs": [
+        {"ko": "Lycanroc: Stone Edge -> Skeledirge", "per100": 80.5},
+        {"ko": "Goodra: Muddy Water -> Skeledirge", "per100": 7.5},
+        {"ko": "Meowscarada: Shadow Claw -> Skeledirge", "per100": 4},
+        {"ko": "Goodra: Dragon Pulse -> Skeledirge", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "nemona_champion",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 13.5,
+      "avgItems": 5.22,
+      "avgFaints": 0.37,
+      "topKOs": [
+        {"ko": "Lycanroc: Stone Edge -> Skeledirge", "per100": 12.5},
+        {"ko": "Meowscarada: Shadow Claw -> Skeledirge", "per100": 8.5},
+        {"ko": "Goodra: Muddy Water -> Skeledirge", "per100": 8},
+        {"ko": "Goodra: Dragon Pulse -> Skeledirge", "per100": 3}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "nemona_champion",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 11.5,
+      "avgItems": 3.35,
+      "avgFaints": 0.04,
+      "topKOs": [
+        {"ko": "Meowscarada: Shadow Claw -> Skeledirge", "per100": 2.5},
+        {"ko": "Orthworm: Earthquake -> Skeledirge", "per100": 1},
+        {"ko": "Goodra: Muddy Water -> Skeledirge", "per100": 0.5},
+        {"ko": "Lycanroc: Stone Edge -> Skeledirge", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "nemona_champion",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 9,
+      "avgItems": 1.35,
+      "avgFaints": 0.01,
+      "topKOs": [{"ko": "Meowscarada: Shadow Claw -> Skeledirge", "per100": 0.5}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "nemona_champion",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 12.6,
+      "avgItems": 2.9,
+      "avgFaints": 0.95,
+      "topKOs": [
+        {"ko": "Lycanroc: Stone Edge -> Skeledirge", "per100": 57.5},
+        {"ko": "Goodra: Muddy Water -> Skeledirge", "per100": 20.5},
+        {"ko": "Goodra: Dragon Pulse -> Skeledirge", "per100": 4.5},
+        {"ko": "Orthworm: Earthquake -> Skeledirge", "per100": 2.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_champion",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 11.6,
+      "avgItems": 3.54,
+      "avgFaints": 0.17,
+      "topKOs": [
+        {"ko": "Lycanroc: Stone Edge -> Skeledirge", "per100": 7.5},
+        {"ko": "Goodra: Muddy Water -> Skeledirge", "per100": 3},
+        {"ko": "Goodra: Dragon Pulse -> Skeledirge", "per100": 2},
+        {"ko": "Pawmot: Double Shock -> Skeledirge", "per100": 2}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_champion",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 9.4,
+      "avgItems": 1.84,
+      "avgFaints": 0.04,
+      "topKOs": [
+        {"ko": "Goodra: Dragon Pulse -> Skeledirge", "per100": 1.5},
+        {"ko": "Meowscarada: Shadow Claw -> Skeledirge", "per100": 0.5},
+        {"ko": "Lycanroc: Stone Edge -> Skeledirge", "per100": 0.5},
+        {"ko": "Orthworm: Earthquake -> Skeledirge", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_champion",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8.1,
+      "avgItems": 0.65,
+      "avgFaints": 0.01,
+      "topKOs": [
+        {"ko": "Goodra: Muddy Water -> Skeledirge", "per100": 0.5},
+        {"ko": "Goodra: Sludge Bomb -> Skeledirge", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 70,
+      "n": 200,
+      "win": 0.005,
+      "wins": 1,
+      "avgTurns": 26.5,
+      "avgItems": 9.45,
+      "avgFaints": 5.99,
+      "topKOs": [
+        {"ko": "Kommo-o: Earthquake -> Iron Hands", "per100": 100},
+        {"ko": "Kommo-o: Thunder Punch -> Azumarill", "per100": 95},
+        {"ko": "Kommo-o: Earthquake -> Sylveon", "per100": 95},
+        {"ko": "Kommo-o: Earthquake -> Skeledirge", "per100": 80.5}
+      ],
+      "variant": "ih_lead",
+      "ai": "best"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 80,
+      "n": 200,
+      "win": 0.785,
+      "wins": 157,
+      "avgTurns": 21.5,
+      "avgItems": 7.73,
+      "avgFaints": 3.79,
+      "topKOs": [
+        {"ko": "Goodra: Sludge Bomb -> Azumarill", "per100": 96},
+        {"ko": "Goodra: Dragon Pulse -> Iron Hands", "per100": 87.5},
+        {"ko": "Pawmot: Double Shock -> Sylveon", "per100": 65.5},
+        {"ko": "Milotic: Surf -> Sylveon", "per100": 30.5}
+      ],
+      "variant": "ih_lead",
+      "ai": "best"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 18.2,
+      "avgItems": 8.49,
+      "avgFaints": 0.54,
+      "topKOs": [
+        {"ko": "Meowscarada: Flower Trick -> Azumarill", "per100": 16.5},
+        {"ko": "Pawmot: Close Combat -> Iron Hands", "per100": 13},
+        {"ko": "Milotic: Surf -> Iron Hands", "per100": 9.5},
+        {"ko": "Pawmot: Double Shock -> Azumarill", "per100": 6.5}
+      ],
+      "variant": "ih_lead",
+      "ai": "best"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8.8,
+      "avgItems": 0.11,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "ih_lead",
+      "ai": "best"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 70,
+      "n": 200,
+      "win": 0.17,
+      "wins": 34,
+      "avgTurns": 25.1,
+      "avgItems": 8.47,
+      "avgFaints": 5.53,
+      "topKOs": [
+        {"ko": "Kommo-o: Thunder Punch -> Azumarill", "per100": 96.5},
+        {"ko": "Kommo-o: Earthquake -> Iron Hands", "per100": 64},
+        {"ko": "Kommo-o: Earthquake -> Skeledirge", "per100": 60.5},
+        {"ko": "Kommo-o: Earthquake -> Sylveon", "per100": 57}
+      ],
+      "variant": "az_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 80,
+      "n": 200,
+      "win": 0.915,
+      "wins": 183,
+      "avgTurns": 22.7,
+      "avgItems": 8.62,
+      "avgFaints": 2.98,
+      "topKOs": [
+        {"ko": "Kommo-o: Thunder Punch -> Azumarill", "per100": 95.5},
+        {"ko": "Pawmot: Double Shock -> Sylveon", "per100": 48.5},
+        {"ko": "Milotic: Surf -> Iron Hands", "per100": 47},
+        {"ko": "Goodra: Dragon Pulse -> Iron Hands", "per100": 20.5}
+      ],
+      "variant": "az_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 17.9,
+      "avgItems": 6.95,
+      "avgFaints": 1.25,
+      "topKOs": [
+        {"ko": "Kommo-o: Thunder Punch -> Azumarill", "per100": 65},
+        {"ko": "Goodra: Sludge Bomb -> Azumarill", "per100": 33.5},
+        {"ko": "Pawmot: Close Combat -> Iron Hands", "per100": 9.5},
+        {"ko": "Meowscarada: Flower Trick -> Sylveon", "per100": 2.5}
+      ],
+      "variant": "az_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 15.3,
+      "avgItems": 5.25,
+      "avgFaints": 1.04,
+      "topKOs": [
+        {"ko": "Goodra: Sludge Bomb -> Azumarill", "per100": 81.5},
+        {"ko": "Kommo-o: Thunder Punch -> Azumarill", "per100": 10},
+        {"ko": "Pawmot: Double Shock -> Azumarill", "per100": 6},
+        {"ko": "Milotic: Surf -> Iron Hands", "per100": 1.5}
+      ],
+      "variant": "az_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 70,
+      "n": 200,
+      "win": 0.185,
+      "wins": 37,
+      "avgTurns": 24.9,
+      "avgItems": 8.58,
+      "avgFaints": 5.47,
+      "topKOs": [
+        {"ko": "Kommo-o: Thunder Punch -> Azumarill", "per100": 93},
+        {"ko": "Kommo-o: Earthquake -> Iron Hands", "per100": 61},
+        {"ko": "Kommo-o: Earthquake -> Skeledirge", "per100": 59},
+        {"ko": "Kommo-o: Earthquake -> Sylveon", "per100": 54.5}
+      ],
+      "variant": "az_lead_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 80,
+      "n": 200,
+      "win": 0.88,
+      "wins": 176,
+      "avgTurns": 22.3,
+      "avgItems": 8.52,
+      "avgFaints": 2.99,
+      "topKOs": [
+        {"ko": "Kommo-o: Thunder Punch -> Azumarill", "per100": 89.5},
+        {"ko": "Pawmot: Double Shock -> Sylveon", "per100": 38},
+        {"ko": "Milotic: Surf -> Iron Hands", "per100": 37.5},
+        {"ko": "Goodra: Dragon Pulse -> Iron Hands", "per100": 22}
+      ],
+      "variant": "az_lead_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 90,
+      "n": 200,
+      "win": 0.995,
+      "wins": 199,
+      "avgTurns": 18.9,
+      "avgItems": 8.04,
+      "avgFaints": 1.24,
+      "topKOs": [
+        {"ko": "Kommo-o: Thunder Punch -> Azumarill", "per100": 56},
+        {"ko": "Goodra: Dragon Pulse -> Azumarill", "per100": 22},
+        {"ko": "Pawmot: Double Shock -> Azumarill", "per100": 9},
+        {"ko": "Pawmot: Close Combat -> Iron Hands", "per100": 8.5}
+      ],
+      "variant": "az_lead_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 17.3,
+      "avgItems": 7.27,
+      "avgFaints": 1.01,
+      "topKOs": [
+        {"ko": "Pawmot: Double Shock -> Azumarill", "per100": 73.5},
+        {"ko": "Goodra: Dragon Pulse -> Azumarill", "per100": 11.5},
+        {"ko": "Meowscarada: Flower Trick -> Azumarill", "per100": 4},
+        {"ko": "Kommo-o: Thunder Punch -> Azumarill", "per100": 3.5}
+      ],
+      "variant": "az_lead_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 70,
+      "n": 200,
+      "win": 0.205,
+      "wins": 41,
+      "avgTurns": 25.9,
+      "avgItems": 8.51,
+      "avgFaints": 5.39,
+      "topKOs": [
+        {"ko": "Kommo-o: Earthquake -> Iron Hands", "per100": 72.5},
+        {"ko": "Kommo-o: Thunder Punch -> Azumarill", "per100": 47.5},
+        {"ko": "Goodra: Sludge Bomb -> Azumarill", "per100": 46},
+        {"ko": "Kommo-o: Earthquake -> Skeledirge", "per100": 43.5}
+      ],
+      "variant": "ih_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 80,
+      "n": 200,
+      "win": 0.98,
+      "wins": 196,
+      "avgTurns": 21.4,
+      "avgItems": 7.97,
+      "avgFaints": 2.6,
+      "topKOs": [
+        {"ko": "Goodra: Dragon Pulse -> Iron Hands", "per100": 49.5},
+        {"ko": "Goodra: Sludge Bomb -> Azumarill", "per100": 45.5},
+        {"ko": "Pawmot: Double Shock -> Azumarill", "per100": 32},
+        {"ko": "Pawmot: Double Shock -> Sylveon", "per100": 30.5}
+      ],
+      "variant": "ih_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 12.1,
+      "avgItems": 2.71,
+      "avgFaints": 0.18,
+      "topKOs": [
+        {"ko": "Milotic: Surf -> Iron Hands", "per100": 5.5},
+        {"ko": "Pawmot: Double Shock -> Azumarill", "per100": 5},
+        {"ko": "Pawmot: Close Combat -> Iron Hands", "per100": 3.5},
+        {"ko": "Meowscarada: Flower Trick -> Azumarill", "per100": 3}
+      ],
+      "variant": "ih_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 9.4,
+      "avgItems": 0.52,
+      "avgFaints": 0.09,
+      "topKOs": [
+        {"ko": "Pawmot: Close Combat -> Iron Hands", "per100": 2.5},
+        {"ko": "Meowscarada: Play Rough -> Iron Hands", "per100": 1.5},
+        {"ko": "Meowscarada: Flower Trick -> Azumarill", "per100": 1.5},
+        {"ko": "Milotic: Surf -> Iron Hands", "per100": 1}
+      ],
+      "variant": "ih_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 70,
+      "n": 200,
+      "win": 0.01,
+      "wins": 2,
+      "avgTurns": 24.9,
+      "avgItems": 8.33,
+      "avgFaints": 5.99,
+      "topKOs": [
+        {"ko": "Lycanroc: Stone Edge -> Skeledirge", "per100": 89.5},
+        {"ko": "Kommo-o: Earthquake -> Iron Hands", "per100": 82.5},
+        {"ko": "Kommo-o: Earthquake -> Sylveon", "per100": 56.5},
+        {"ko": "Kommo-o: Earthquake -> Gholdengo", "per100": 53}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 80,
+      "n": 200,
+      "win": 0.385,
+      "wins": 77,
+      "avgTurns": 30.3,
+      "avgItems": 9.18,
+      "avgFaints": 5.39,
+      "topKOs": [
+        {"ko": "Kommo-o: Earthquake -> Sylveon", "per100": 92.5},
+        {"ko": "Lycanroc: Stone Edge -> Skeledirge", "per100": 77.5},
+        {"ko": "Kommo-o: Earthquake -> Iron Hands", "per100": 48.5},
+        {"ko": "Milotic: Surf -> Gholdengo", "per100": 46.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 90,
+      "n": 200,
+      "win": 0.97,
+      "wins": 194,
+      "avgTurns": 28,
+      "avgItems": 9.16,
+      "avgFaints": 3.29,
+      "topKOs": [
+        {"ko": "Kommo-o: Earthquake -> Sylveon", "per100": 94},
+        {"ko": "Lycanroc: Stone Edge -> Skeledirge", "per100": 55},
+        {"ko": "Kommo-o: Earthquake -> Skeledirge", "per100": 44.5},
+        {"ko": "Meowscarada: Shadow Claw -> Gholdengo", "per100": 31.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 26.1,
+      "avgItems": 9.06,
+      "avgFaints": 2.41,
+      "topKOs": [
+        {"ko": "Kommo-o: Earthquake -> Sylveon", "per100": 92.5},
+        {"ko": "Kommo-o: Earthquake -> Skeledirge", "per100": 91},
+        {"ko": "Goodra: Dragon Pulse -> Iron Hands", "per100": 10.5},
+        {"ko": "Meowscarada: Shadow Claw -> Gholdengo", "per100": 8.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 70,
+      "n": 200,
+      "win": 0.005,
+      "wins": 1,
+      "avgTurns": 24.6,
+      "avgItems": 8.41,
+      "avgFaints": 6,
+      "topKOs": [
+        {"ko": "Kommo-o: Thunder Punch -> Azumarill", "per100": 96.5},
+        {"ko": "Kommo-o: Earthquake -> Skeledirge", "per100": 58.5},
+        {"ko": "Kommo-o: Earthquake -> Iron Hands", "per100": 58},
+        {"ko": "Lycanroc: Stone Edge -> Sylveon", "per100": 56.5}
+      ],
+      "variant": "sy_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 80,
+      "n": 200,
+      "win": 0.41,
+      "wins": 82,
+      "avgTurns": 28.5,
+      "avgItems": 9.2,
+      "avgFaints": 5.08,
+      "topKOs": [
+        {"ko": "Kommo-o: Thunder Punch -> Azumarill", "per100": 89.5},
+        {"ko": "Kommo-o: Earthquake -> Sylveon", "per100": 59.5},
+        {"ko": "Milotic: Surf -> Skeledirge", "per100": 44},
+        {"ko": "Meowscarada: Play Rough -> Annihilape", "per100": 39}
+      ],
+      "variant": "sy_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 90,
+      "n": 200,
+      "win": 0.985,
+      "wins": 197,
+      "avgTurns": 25.7,
+      "avgItems": 8.82,
+      "avgFaints": 2.79,
+      "topKOs": [
+        {"ko": "Kommo-o: Earthquake -> Sylveon", "per100": 90.5},
+        {"ko": "Kommo-o: Thunder Punch -> Azumarill", "per100": 76.5},
+        {"ko": "Goodra: Sludge Bomb -> Azumarill", "per100": 19},
+        {"ko": "Milotic: Surf -> Skeledirge", "per100": 13.5}
+      ],
+      "variant": "sy_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "nemona_mochi",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 25.7,
+      "avgItems": 8.98,
+      "avgFaints": 2.13,
+      "topKOs": [
+        {"ko": "Kommo-o: Earthquake -> Sylveon", "per100": 87.5},
+        {"ko": "Kommo-o: Thunder Punch -> Azumarill", "per100": 50},
+        {"ko": "Goodra: Sludge Bomb -> Azumarill", "per100": 37.5},
+        {"ko": "Kommo-o: Thunder Punch -> Sylveon", "per100": 8}
+      ],
+      "variant": "sy_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "ogerpon",
+      "level": 70,
+      "n": 200,
+      "win": 0.995,
+      "wins": 199,
+      "avgTurns": 16.2,
+      "avgItems": 4.6,
+      "avgFaints": 3.21,
+      "topKOs": [
+        {"ko": "Ogerpon: Ivy Cudgel -> Iron Hands", "per100": 99},
+        {"ko": "Ogerpon: Ivy Cudgel -> Skeledirge", "per100": 98},
+        {"ko": "Ogerpon: Ivy Cudgel -> Sylveon", "per100": 98},
+        {"ko": "Ogerpon: Ivy Cudgel -> Gholdengo", "per100": 13}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ogerpon",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 12.2,
+      "avgItems": 4.17,
+      "avgFaints": 0.31,
+      "topKOs": [
+        {"ko": "Ogerpon: Ivy Cudgel -> Iron Hands", "per100": 11},
+        {"ko": "Ogerpon: Ivy Cudgel -> Skeledirge", "per100": 10.5},
+        {"ko": "Ogerpon: Ivy Cudgel -> Sylveon", "per100": 9.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ogerpon",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.2,
+      "avgItems": 0.04,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ogerpon",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ogerpon",
+      "level": 70,
+      "n": 200,
+      "win": 0.995,
+      "wins": 199,
+      "avgTurns": 12.6,
+      "avgItems": 2.79,
+      "avgFaints": 1.8,
+      "topKOs": [
+        {"ko": "Ogerpon: Ivy Cudgel -> Skeledirge", "per100": 58},
+        {"ko": "Ogerpon: Ivy Cudgel -> Iron Hands", "per100": 57.5},
+        {"ko": "Ogerpon: Ivy Cudgel -> Sylveon", "per100": 56},
+        {"ko": "Ogerpon: Ivy Cudgel -> Gholdengo", "per100": 3.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "ogerpon",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 9.8,
+      "avgItems": 1.91,
+      "avgFaints": 0.09,
+      "topKOs": [
+        {"ko": "Ogerpon: Ivy Cudgel -> Iron Hands", "per100": 3.5},
+        {"ko": "Ogerpon: Ivy Cudgel -> Skeledirge", "per100": 3},
+        {"ko": "Ogerpon: Ivy Cudgel -> Sylveon", "per100": 2}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "ogerpon",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.2,
+      "avgItems": 0.03,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "ogerpon",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 70,
+      "n": 200,
+      "win": 0.98,
+      "wins": 196,
+      "avgTurns": 5.9,
+      "avgItems": 1.31,
+      "avgFaints": 1.53,
+      "topKOs": [
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 60.5},
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 36.5},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 36.5},
+        {"ko": "Pecharunt: Malignant Chain -> Sylveon", "per100": 11}
+      ],
+      "variant": "gh_tera_steel",
+      "ai": "best"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2.9,
+      "avgItems": 0.1,
+      "avgFaints": 0.14,
+      "topKOs": [{"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 14.5}],
+      "variant": "gh_tera_steel",
+      "ai": "best"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "gh_tera_steel",
+      "ai": "best"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "gh_tera_steel",
+      "ai": "best"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 70,
+      "n": 200,
+      "win": 0.48,
+      "wins": 96,
+      "avgTurns": 9.9,
+      "avgItems": 2.27,
+      "avgFaints": 4.58,
+      "topKOs": [
+        {"ko": "Pecharunt: Shadow Ball -> Annihilape", "per100": 97},
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 96},
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 74},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 69.5}
+      ],
+      "variant": "an_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 80,
+      "n": 200,
+      "win": 0.79,
+      "wins": 158,
+      "avgTurns": 6.7,
+      "avgItems": 0.83,
+      "avgFaints": 2.67,
+      "topKOs": [
+        {"ko": "Pecharunt: Shadow Ball -> Annihilape", "per100": 94},
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 66},
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 31},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 29}
+      ],
+      "variant": "an_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 90,
+      "n": 200,
+      "win": 0.985,
+      "wins": 197,
+      "avgTurns": 4.2,
+      "avgItems": 0.9,
+      "avgFaints": 0.76,
+      "topKOs": [
+        {"ko": "Pecharunt: Shadow Ball -> Annihilape", "per100": 51.5},
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 13.5},
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 3.5},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 3}
+      ],
+      "variant": "an_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 100,
+      "n": 200,
+      "win": 0.995,
+      "wins": 199,
+      "avgTurns": 3.7,
+      "avgItems": 0.32,
+      "avgFaints": 0.33,
+      "topKOs": [
+        {"ko": "Pecharunt: Shadow Ball -> Annihilape", "per100": 26.5},
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 3},
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 1},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 1}
+      ],
+      "variant": "an_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 70,
+      "n": 200,
+      "win": 0.345,
+      "wins": 69,
+      "avgTurns": 10.5,
+      "avgItems": 2.59,
+      "avgFaints": 5.22,
+      "topKOs": [
+        {"ko": "Pecharunt: Malignant Chain -> Azumarill", "per100": 98.5},
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 98.5},
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 88},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 82}
+      ],
+      "variant": "az_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 80,
+      "n": 200,
+      "win": 0.685,
+      "wins": 137,
+      "avgTurns": 9.4,
+      "avgItems": 1.83,
+      "avgFaints": 4.06,
+      "topKOs": [
+        {"ko": "Pecharunt: Malignant Chain -> Azumarill", "per100": 98},
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 98},
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 64.5},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 61}
+      ],
+      "variant": "az_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 90,
+      "n": 200,
+      "win": 0.945,
+      "wins": 189,
+      "avgTurns": 5.8,
+      "avgItems": 0.95,
+      "avgFaints": 1.91,
+      "topKOs": [
+        {"ko": "Pecharunt: Malignant Chain -> Azumarill", "per100": 98.5},
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 55.5},
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 10.5},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 10}
+      ],
+      "variant": "az_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 100,
+      "n": 200,
+      "win": 0.995,
+      "wins": 199,
+      "avgTurns": 4.9,
+      "avgItems": 0.74,
+      "avgFaints": 1.21,
+      "topKOs": [
+        {"ko": "Pecharunt: Malignant Chain -> Azumarill", "per100": 95},
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 19.5},
+        {"ko": "Pecharunt: Shadow Ball -> Azumarill", "per100": 2},
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 1.5}
+      ],
+      "variant": "az_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 70,
+      "n": 200,
+      "win": 0.815,
+      "wins": 163,
+      "avgTurns": 5.6,
+      "avgItems": 0.85,
+      "avgFaints": 1.7,
+      "topKOs": [
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 45.5},
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 31.5},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 29.5},
+        {"ko": "Pecharunt: Malignant Chain -> Sylveon", "per100": 22}
+      ],
+      "variant": "gh_tera_steel",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 80,
+      "n": 200,
+      "win": 0.98,
+      "wins": 196,
+      "avgTurns": 3.2,
+      "avgItems": 0.1,
+      "avgFaints": 0.36,
+      "topKOs": [
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 14},
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 6.5},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 6},
+        {"ko": "Pecharunt: Malignant Chain -> Sylveon", "per100": 4}
+      ],
+      "variant": "gh_tera_steel",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "gh_tera_steel",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "gh_tera_steel",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 70,
+      "n": 200,
+      "win": 0.4,
+      "wins": 80,
+      "avgTurns": 10.4,
+      "avgItems": 2.75,
+      "avgFaints": 4.91,
+      "topKOs": [
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 94},
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 88},
+        {"ko": "Pecharunt: Malignant Chain -> Sylveon", "per100": 81.5},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 78.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 80,
+      "n": 200,
+      "win": 0.765,
+      "wins": 153,
+      "avgTurns": 8.4,
+      "avgItems": 1.18,
+      "avgFaints": 3.33,
+      "topKOs": [
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 86},
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 66.5},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 60.5},
+        {"ko": "Pecharunt: Malignant Chain -> Sylveon", "per100": 54.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2.5,
+      "avgItems": 0.09,
+      "avgFaints": 0.23,
+      "topKOs": [
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 16},
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 2.5},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 2.5},
+        {"ko": "Pecharunt: Malignant Chain -> Sylveon", "per100": 1.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2,
+      "avgItems": 0,
+      "avgFaints": 0.01,
+      "topKOs": [{"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 0.5}],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 70,
+      "n": 200,
+      "win": 0.675,
+      "wins": 135,
+      "avgTurns": 7.9,
+      "avgItems": 1.8,
+      "avgFaints": 3.21,
+      "topKOs": [
+        {"ko": "Pecharunt: Malignant Chain -> Skeledirge", "per100": 93},
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 53},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 47},
+        {"ko": "Pecharunt: Malignant Chain -> Sylveon", "per100": 43.5}
+      ],
+      "variant": "sk_sb_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 80,
+      "n": 200,
+      "win": 0.88,
+      "wins": 176,
+      "avgTurns": 4.9,
+      "avgItems": 0.74,
+      "avgFaints": 1.31,
+      "topKOs": [
+        {"ko": "Pecharunt: Malignant Chain -> Skeledirge", "per100": 40},
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 22},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 20.5},
+        {"ko": "Pecharunt: Malignant Chain -> Sylveon", "per100": 16.5}
+      ],
+      "variant": "sk_sb_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 90,
+      "n": 200,
+      "win": 0.99,
+      "wins": 198,
+      "avgTurns": 2.7,
+      "avgItems": 0.17,
+      "avgFaints": 0.23,
+      "topKOs": [
+        {"ko": "Pecharunt: Malignant Chain -> Skeledirge", "per100": 16},
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 1.5},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 1.5},
+        {"ko": "Pecharunt: Malignant Chain -> Sylveon", "per100": 1.5}
+      ],
+      "variant": "sk_sb_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 100,
+      "n": 200,
+      "win": 0.995,
+      "wins": 199,
+      "avgTurns": 2.4,
+      "avgItems": 0.09,
+      "avgFaints": 0.1,
+      "topKOs": [
+        {"ko": "Pecharunt: Malignant Chain -> Skeledirge", "per100": 7},
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 1},
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 0.5},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 0.5}
+      ],
+      "variant": "sk_sb_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 70,
+      "n": 200,
+      "win": 0.52,
+      "wins": 104,
+      "avgTurns": 9.3,
+      "avgItems": 2.33,
+      "avgFaints": 4.37,
+      "topKOs": [
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 99},
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 77.5},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 69},
+        {"ko": "Pecharunt: Malignant Chain -> Sylveon", "per100": 69}
+      ],
+      "variant": "sk_shadowball",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 80,
+      "n": 200,
+      "win": 0.85,
+      "wins": 170,
+      "avgTurns": 6.6,
+      "avgItems": 0.82,
+      "avgFaints": 2.52,
+      "topKOs": [
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 90},
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 51.5},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 46},
+        {"ko": "Pecharunt: Malignant Chain -> Sylveon", "per100": 23.5}
+      ],
+      "variant": "sk_shadowball",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 90,
+      "n": 200,
+      "win": 0.995,
+      "wins": 199,
+      "avgTurns": 2.8,
+      "avgItems": 0.29,
+      "avgFaints": 0.41,
+      "topKOs": [
+        {"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 37},
+        {"ko": "Pecharunt: Shadow Ball -> Gholdengo", "per100": 1},
+        {"ko": "Pecharunt: Malignant Chain -> Iron Hands", "per100": 1},
+        {"ko": "Pecharunt: Malignant Chain -> Sylveon", "per100": 0.5}
+      ],
+      "variant": "sk_shadowball",
+      "ai": "mixed"
+    },
+    {
+      "fight": "pecharunt",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2.2,
+      "avgItems": 0.04,
+      "avgFaints": 0.07,
+      "topKOs": [{"ko": "Pecharunt: Shadow Ball -> Skeledirge", "per100": 7}],
+      "variant": "sk_shadowball",
+      "ai": "mixed"
+    },
+    {
+      "fight": "penny_final",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 18.5,
+      "avgItems": 3.73,
+      "avgFaints": 1.9,
+      "topKOs": [
+        {"ko": "Sylveon: Moonblast -> Iron Hands", "per100": 93.5},
+        {"ko": "Flareon: Flare Blitz -> Gholdengo", "per100": 89.5},
+        {"ko": "Jolteon: Thunder -> Gholdengo", "per100": 2},
+        {"ko": "Sylveon: Shadow Ball -> Skeledirge", "per100": 2}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "penny_final",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 13.4,
+      "avgItems": 1.42,
+      "avgFaints": 0.83,
+      "topKOs": [
+        {"ko": "Flareon: Flare Blitz -> Gholdengo", "per100": 79},
+        {"ko": "Sylveon: Moonblast -> Iron Hands", "per100": 3},
+        {"ko": "Sylveon: Shadow Ball -> Gholdengo", "per100": 1.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "penny_final",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 10.7,
+      "avgItems": 0.56,
+      "avgFaints": 0.06,
+      "topKOs": [
+        {"ko": "Flareon: Flare Blitz -> Gholdengo", "per100": 3.5},
+        {"ko": "Sylveon: Shadow Ball -> Gholdengo", "per100": 2}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "penny_final",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8.6,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "penny_final",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 17.5,
+      "avgItems": 2.43,
+      "avgFaints": 1.63,
+      "topKOs": [
+        {"ko": "Flareon: Flare Blitz -> Gholdengo", "per100": 79.5},
+        {"ko": "Sylveon: Moonblast -> Iron Hands", "per100": 79.5},
+        {"ko": "Sylveon: Shadow Ball -> Gholdengo", "per100": 2.5},
+        {"ko": "Jolteon: Thunder -> Gholdengo", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "penny_final",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 13,
+      "avgItems": 1.08,
+      "avgFaints": 0.51,
+      "topKOs": [
+        {"ko": "Flareon: Flare Blitz -> Gholdengo", "per100": 45},
+        {"ko": "Sylveon: Moonblast -> Iron Hands", "per100": 4.5},
+        {"ko": "Sylveon: Shadow Ball -> Gholdengo", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "penny_final",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 10.4,
+      "avgItems": 0.28,
+      "avgFaints": 0.04,
+      "topKOs": [
+        {"ko": "Flareon: Flare Blitz -> Gholdengo", "per100": 2.5},
+        {"ko": "Sylveon: Shadow Ball -> Gholdengo", "per100": 1},
+        {"ko": "Sylveon: Moonblast -> Iron Hands", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "penny_final",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8.5,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "poppy",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7.3,
+      "avgItems": 0.9,
+      "avgFaints": 0.01,
+      "topKOs": [{"ko": "Bronzong: Earthquake -> Skeledirge", "per100": 0.5}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "poppy",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.6,
+      "avgItems": 0.23,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "poppy",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.6,
+      "avgItems": 0.16,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "poppy",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.4,
+      "avgItems": 0.03,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "poppy",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.8,
+      "avgItems": 0.52,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "poppy",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.4,
+      "avgItems": 0.12,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "poppy",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.4,
+      "avgItems": 0.06,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "poppy",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.3,
+      "avgItems": 0.01,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "rika",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 17.8,
+      "avgItems": 7.2,
+      "avgFaints": 0.32,
+      "topKOs": [
+        {"ko": "Clodsire: Earthquake -> Azumarill", "per100": 29},
+        {"ko": "Dugtrio: Earthquake -> Azumarill", "per100": 2.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "rika",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 17,
+      "avgItems": 6.11,
+      "avgFaints": 0.3,
+      "topKOs": [
+        {"ko": "Clodsire: Earthquake -> Azumarill", "per100": 29.5},
+        {"ko": "Clodsire: Protect -> Azumarill", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "rika",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 16.1,
+      "avgItems": 4.98,
+      "avgFaints": 0.3,
+      "topKOs": [
+        {"ko": "Clodsire: Earthquake -> Azumarill", "per100": 29.5},
+        {"ko": "Clodsire: Protect -> Azumarill", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "rika",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 15.5,
+      "avgItems": 4.36,
+      "avgFaints": 0.31,
+      "topKOs": [
+        {"ko": "Clodsire: Earthquake -> Azumarill", "per100": 28.5},
+        {"ko": "Clodsire: Protect -> Azumarill", "per100": 2.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "rika",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 15.9,
+      "avgItems": 5.25,
+      "avgFaints": 0.66,
+      "topKOs": [
+        {"ko": "Clodsire: Earthquake -> Azumarill", "per100": 62},
+        {"ko": "Dugtrio: Earthquake -> Azumarill", "per100": 2},
+        {"ko": "Clodsire: Liquidation -> Azumarill", "per100": 1.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "rika",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 15.7,
+      "avgItems": 4.89,
+      "avgFaints": 0.6,
+      "topKOs": [
+        {"ko": "Clodsire: Earthquake -> Azumarill", "per100": 56},
+        {"ko": "Clodsire: Protect -> Azumarill", "per100": 2},
+        {"ko": "Clodsire: Liquidation -> Azumarill", "per100": 2}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "rika",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 15.5,
+      "avgItems": 4.43,
+      "avgFaints": 0.53,
+      "topKOs": [
+        {"ko": "Clodsire: Earthquake -> Azumarill", "per100": 49.5},
+        {"ko": "Clodsire: Liquidation -> Azumarill", "per100": 2},
+        {"ko": "Clodsire: Protect -> Azumarill", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "rika",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 14.9,
+      "avgItems": 3.9,
+      "avgFaints": 0.46,
+      "topKOs": [
+        {"ko": "Clodsire: Earthquake -> Azumarill", "per100": 42},
+        {"ko": "Clodsire: Liquidation -> Azumarill", "per100": 3},
+        {"ko": "Clodsire: Protect -> Azumarill", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "ryme",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ryme",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ryme",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ryme",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "ryme",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "ryme",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "ryme",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "ryme",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "terapagos_kieran",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.5,
+      "avgItems": 1.26,
+      "avgFaints": 0.18,
+      "topKOs": [
+        {"ko": "Terapagos: Zen Headbutt -> Iron Hands", "per100": 8.5},
+        {"ko": "Terapagos: Earth Power -> Skeledirge", "per100": 7},
+        {"ko": "Terapagos: Earth Power -> Iron Hands", "per100": 1.5},
+        {"ko": "Terapagos: Earth Power -> Azumarill", "per100": 1}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "terapagos_kieran",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3.3,
+      "avgItems": 0.05,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "terapagos_kieran",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3.4,
+      "avgItems": 0.01,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "terapagos_kieran",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2.2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "terapagos_kieran",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.2,
+      "avgItems": 0.94,
+      "avgFaints": 0.17,
+      "topKOs": [
+        {"ko": "Terapagos: Earth Power -> Skeledirge", "per100": 6},
+        {"ko": "Terapagos: Zen Headbutt -> Iron Hands", "per100": 5},
+        {"ko": "Terapagos: Earth Power -> Iron Hands", "per100": 3},
+        {"ko": "Terapagos: Earth Power -> Azumarill", "per100": 1.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "terapagos_kieran",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3.5,
+      "avgItems": 0.14,
+      "avgFaints": 0.01,
+      "topKOs": [
+        {"ko": "Terapagos: Zen Headbutt -> Iron Hands", "per100": 0.5},
+        {"ko": "Terapagos: Earth Power -> Skeledirge", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "terapagos_kieran",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3.4,
+      "avgItems": 0.01,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "terapagos_kieran",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2.2,
+      "avgItems": 0.01,
+      "avgFaints": 0,
+      "topKOs": [],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "terapagos_stellar",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 10.5,
+      "avgItems": 4.97,
+      "avgFaints": 2.33,
+      "topKOs": [
+        {"ko": "Terapagos: Tera Starstorm -> Iron Hands", "per100": 100},
+        {"ko": "Terapagos: Earth Power -> Skeledirge", "per100": 100},
+        {"ko": "Terapagos: Tera Starstorm -> Sinistcha", "per100": 100},
+        {"ko": "Terapagos: Tera Starstorm -> Hydrapple", "per100": 58.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "terapagos_stellar",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.9,
+      "avgItems": 0.21,
+      "avgFaints": 1.44,
+      "topKOs": [
+        {"ko": "Terapagos: Tera Starstorm -> Sinistcha", "per100": 100},
+        {"ko": "Terapagos: Tera Starstorm -> Iron Hands", "per100": 86.5},
+        {"ko": "Terapagos: Earth Power -> Skeledirge", "per100": 57},
+        {"ko": "Terapagos: Tera Starstorm -> Hydrapple", "per100": 13.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "terapagos_stellar",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3.7,
+      "avgItems": 0,
+      "avgFaints": 0.01,
+      "topKOs": [
+        {"ko": "Terapagos: Tera Starstorm -> Sinistcha", "per100": 100},
+        {"ko": "Terapagos: Tera Starstorm -> Iron Hands", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "terapagos_stellar",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3.1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [{"ko": "Terapagos: Tera Starstorm -> Sinistcha", "per100": 100}],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "terapagos_stellar",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 9.3,
+      "avgItems": 2.67,
+      "avgFaints": 2.02,
+      "topKOs": [
+        {"ko": "Terapagos: Tera Starstorm -> Iron Hands", "per100": 96.5},
+        {"ko": "Terapagos: Earth Power -> Skeledirge", "per100": 86.5},
+        {"ko": "Terapagos: Tera Starstorm -> Sinistcha", "per100": 75.5},
+        {"ko": "Terapagos: Tera Starstorm -> Hydrapple", "per100": 39.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "terapagos_stellar",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.2,
+      "avgItems": 0.08,
+      "avgFaints": 0.64,
+      "topKOs": [
+        {"ko": "Terapagos: Tera Starstorm -> Sinistcha", "per100": 86.5},
+        {"ko": "Terapagos: Tera Starstorm -> Iron Hands", "per100": 45},
+        {"ko": "Terapagos: Earth Power -> Skeledirge", "per100": 17},
+        {"ko": "Terapagos: Tera Starstorm -> Hydrapple", "per100": 7}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "terapagos_stellar",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3.8,
+      "avgItems": 0,
+      "avgFaints": 0.01,
+      "topKOs": [
+        {"ko": "Terapagos: Tera Starstorm -> Sinistcha", "per100": 74},
+        {"ko": "Terapagos: Zen Headbutt -> Sinistcha", "per100": 2.5},
+        {"ko": "Terapagos: Water Pulse -> Sinistcha", "per100": 2},
+        {"ko": "Terapagos: Earth Power -> Sinistcha", "per100": 1.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "terapagos_stellar",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3.2,
+      "avgItems": 0.01,
+      "avgFaints": 0.01,
+      "topKOs": [
+        {"ko": "Terapagos: Tera Starstorm -> Sinistcha", "per100": 63},
+        {"ko": "Terapagos: Earth Power -> Sinistcha", "per100": 0.5},
+        {"ko": "Terapagos: Tera Starstorm -> Iron Hands", "per100": 0.5},
+        {"ko": "Terapagos: Zen Headbutt -> Sinistcha", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_fezandipiti",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Fezandipiti: Play Rough -> Morpeko", "per100": 100},
+        {"ko": "Fezandipiti: Cross Poison -> Swadloon", "per100": 100},
+        {"ko": "Fezandipiti: Play Rough -> Mightyena", "per100": 94},
+        {"ko": "Fezandipiti: Dazzling Gleam -> Sinistcha", "per100": 36.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "titan_fezandipiti",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Fezandipiti: Play Rough -> Morpeko", "per100": 100},
+        {"ko": "Fezandipiti: Cross Poison -> Swadloon", "per100": 99.5},
+        {"ko": "Fezandipiti: Play Rough -> Mightyena", "per100": 90},
+        {"ko": "Fezandipiti: Dazzling Gleam -> Sinistcha", "per100": 14.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "titan_fezandipiti",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Fezandipiti: Play Rough -> Morpeko", "per100": 100},
+        {"ko": "Fezandipiti: Cross Poison -> Swadloon", "per100": 99},
+        {"ko": "Fezandipiti: Play Rough -> Mightyena", "per100": 82},
+        {"ko": "Fezandipiti: Dazzling Gleam -> Sinistcha", "per100": 5.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "titan_fezandipiti",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Fezandipiti: Play Rough -> Morpeko", "per100": 100},
+        {"ko": "Fezandipiti: Cross Poison -> Swadloon", "per100": 100},
+        {"ko": "Fezandipiti: Play Rough -> Mightyena", "per100": 62},
+        {"ko": "Fezandipiti: Dazzling Gleam -> Mightyena", "per100": 8}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "titan_fezandipiti",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 8.1,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Fezandipiti: Play Rough -> Morpeko", "per100": 88},
+        {"ko": "Fezandipiti: Cross Poison -> Swadloon", "per100": 85.5},
+        {"ko": "Fezandipiti: Play Rough -> Mightyena", "per100": 60},
+        {"ko": "Fezandipiti: Dazzling Gleam -> Mightyena", "per100": 21}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_fezandipiti",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 7.2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Fezandipiti: Cross Poison -> Swadloon", "per100": 84},
+        {"ko": "Fezandipiti: Play Rough -> Morpeko", "per100": 81},
+        {"ko": "Fezandipiti: Play Rough -> Mightyena", "per100": 58},
+        {"ko": "Fezandipiti: Dazzling Gleam -> Mightyena", "per100": 16.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_fezandipiti",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 6.3,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Fezandipiti: Cross Poison -> Swadloon", "per100": 85.5},
+        {"ko": "Fezandipiti: Play Rough -> Morpeko", "per100": 83},
+        {"ko": "Fezandipiti: Play Rough -> Mightyena", "per100": 51.5},
+        {"ko": "Fezandipiti: Dazzling Gleam -> Mightyena", "per100": 13}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_fezandipiti",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.6,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Fezandipiti: Play Rough -> Morpeko", "per100": 83},
+        {"ko": "Fezandipiti: Cross Poison -> Swadloon", "per100": 80.5},
+        {"ko": "Fezandipiti: Play Rough -> Mightyena", "per100": 30},
+        {"ko": "Fezandipiti: Dazzling Gleam -> Mightyena", "per100": 12}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.7,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 100},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 100},
+        {"ko": "Munkidori: Sludge Wave -> Mightyena", "per100": 72.5},
+        {"ko": "Munkidori: Shadow Ball -> Sinistcha", "per100": 13.5}
+      ],
+      "variant": "gh_tera",
+      "ai": "best"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 100},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 100},
+        {"ko": "Munkidori: Sludge Wave -> Mightyena", "per100": 86.5},
+        {"ko": "Munkidori: Shadow Ball -> Sinistcha", "per100": 32.5}
+      ],
+      "variant": "gh_tera",
+      "ai": "best"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.6,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 100},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 100},
+        {"ko": "Munkidori: Sludge Wave -> Mightyena", "per100": 71.5},
+        {"ko": "Munkidori: Shadow Ball -> Sinistcha", "per100": 7}
+      ],
+      "variant": "gh_tera",
+      "ai": "best"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3.9,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 100},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 100},
+        {"ko": "Munkidori: Sludge Wave -> Mightyena", "per100": 18.5},
+        {"ko": "Munkidori: Shadow Ball -> Sinistcha", "per100": 1}
+      ],
+      "variant": "gh_tera",
+      "ai": "best"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 70,
+      "n": 200,
+      "win": 0.975,
+      "wins": 195,
+      "avgTurns": 5.8,
+      "avgItems": 0.69,
+      "avgFaints": 1.92,
+      "topKOs": [
+        {"ko": "Munkidori: Psychic -> Annihilape", "per100": 92},
+        {"ko": "Munkidori: Shadow Ball -> Gholdengo", "per100": 66},
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 33},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 31.5}
+      ],
+      "variant": "an_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.3,
+      "avgItems": 0.76,
+      "avgFaints": 0.84,
+      "topKOs": [
+        {"ko": "Munkidori: Psychic -> Annihilape", "per100": 81},
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 50.5},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 25.5},
+        {"ko": "Munkidori: Sludge Wave -> Mightyena", "per100": 4.5}
+      ],
+      "variant": "an_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3.1,
+      "avgItems": 0.13,
+      "avgFaints": 0.59,
+      "topKOs": [
+        {"ko": "Munkidori: Psychic -> Annihilape", "per100": 59},
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 23.5},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 10},
+        {"ko": "Munkidori: Shadow Ball -> Morpeko", "per100": 2}
+      ],
+      "variant": "an_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 2.7,
+      "avgItems": 0.01,
+      "avgFaints": 0.02,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 54.5},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 9.5},
+        {"ko": "Munkidori: Psychic -> Annihilape", "per100": 2},
+        {"ko": "Munkidori: Shadow Ball -> Morpeko", "per100": 1}
+      ],
+      "variant": "an_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 70,
+      "n": 200,
+      "win": 0.985,
+      "wins": 197,
+      "avgTurns": 5.8,
+      "avgItems": 0.06,
+      "avgFaints": 0.1,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 89},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 80},
+        {"ko": "Munkidori: Sludge Wave -> Mightyena", "per100": 40},
+        {"ko": "Munkidori: Shadow Ball -> Sinistcha", "per100": 11.5}
+      ],
+      "variant": "gh_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.2,
+      "avgItems": 0.01,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 88},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 85.5},
+        {"ko": "Munkidori: Sludge Wave -> Mightyena", "per100": 47.5},
+        {"ko": "Munkidori: Shadow Ball -> Sinistcha", "per100": 19}
+      ],
+      "variant": "gh_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.6,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 90.5},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 85},
+        {"ko": "Munkidori: Sludge Wave -> Mightyena", "per100": 44},
+        {"ko": "Munkidori: Shadow Ball -> Sinistcha", "per100": 7}
+      ],
+      "variant": "gh_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 83},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 75},
+        {"ko": "Munkidori: Sludge Wave -> Mightyena", "per100": 14.5},
+        {"ko": "Munkidori: Shadow Ball -> Sinistcha", "per100": 3.5}
+      ],
+      "variant": "gh_tera",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 70,
+      "n": 200,
+      "win": 0.945,
+      "wins": 189,
+      "avgTurns": 7,
+      "avgItems": 0.83,
+      "avgFaints": 2.02,
+      "topKOs": [
+        {"ko": "Munkidori: Shadow Ball -> Gholdengo", "per100": 96},
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 71},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 69.5},
+        {"ko": "Munkidori: Shadow Ball -> Skeledirge", "per100": 42.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 80,
+      "n": 200,
+      "win": 0.985,
+      "wins": 197,
+      "avgTurns": 5.4,
+      "avgItems": 0.06,
+      "avgFaints": 0.2,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 88},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 85},
+        {"ko": "Munkidori: Sludge Wave -> Mightyena", "per100": 47.5},
+        {"ko": "Munkidori: Shadow Ball -> Sinistcha", "per100": 19.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.6,
+      "avgItems": 0.01,
+      "avgFaints": 0.01,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 90},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 85},
+        {"ko": "Munkidori: Sludge Wave -> Mightyena", "per100": 44},
+        {"ko": "Munkidori: Shadow Ball -> Sinistcha", "per100": 7}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4,
+      "avgItems": 0.03,
+      "avgFaints": 0.01,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 81},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 74},
+        {"ko": "Munkidori: Sludge Wave -> Mightyena", "per100": 14.5},
+        {"ko": "Munkidori: Shadow Ball -> Sinistcha", "per100": 3.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 70,
+      "n": 200,
+      "win": 0.885,
+      "wins": 177,
+      "avgTurns": 7.7,
+      "avgItems": 1.09,
+      "avgFaints": 2.42,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 85},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 84},
+        {"ko": "Munkidori: Shadow Ball -> Skeledirge", "per100": 77.5},
+        {"ko": "Munkidori: Shadow Ball -> Gholdengo", "per100": 54}
+      ],
+      "variant": "sk_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 80,
+      "n": 200,
+      "win": 0.885,
+      "wins": 177,
+      "avgTurns": 8,
+      "avgItems": 1.36,
+      "avgFaints": 1.47,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 96.5},
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 92.5},
+        {"ko": "Munkidori: Sludge Wave -> Mightyena", "per100": 76.5},
+        {"ko": "Munkidori: Shadow Ball -> Sinistcha", "per100": 46.5}
+      ],
+      "variant": "sk_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 90,
+      "n": 200,
+      "win": 0.975,
+      "wins": 195,
+      "avgTurns": 6.3,
+      "avgItems": 1.13,
+      "avgFaints": 0.52,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 93.5},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 91},
+        {"ko": "Munkidori: Sludge Wave -> Mightyena", "per100": 66},
+        {"ko": "Munkidori: Shadow Ball -> Sinistcha", "per100": 35}
+      ],
+      "variant": "sk_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_munkidori",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.2,
+      "avgItems": 0.53,
+      "avgFaints": 0.17,
+      "topKOs": [
+        {"ko": "Munkidori: Sludge Wave -> Morpeko", "per100": 89.5},
+        {"ko": "Munkidori: Sludge Wave -> Swadloon", "per100": 86},
+        {"ko": "Munkidori: Sludge Wave -> Mightyena", "per100": 44},
+        {"ko": "Munkidori: Shadow Ball -> Sinistcha", "per100": 16.5}
+      ],
+      "variant": "sk_lead",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_okidogi",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.7,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Okidogi: Close Combat -> Morpeko", "per100": 100},
+        {"ko": "Okidogi: Poison Jab -> Swadloon", "per100": 100},
+        {"ko": "Okidogi: Close Combat -> Mightyena", "per100": 100},
+        {"ko": "Okidogi: Crunch -> Sinistcha", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "titan_okidogi",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Okidogi: Close Combat -> Morpeko", "per100": 100},
+        {"ko": "Okidogi: Poison Jab -> Swadloon", "per100": 100},
+        {"ko": "Okidogi: Close Combat -> Mightyena", "per100": 98}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "titan_okidogi",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3.9,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Okidogi: Close Combat -> Morpeko", "per100": 100},
+        {"ko": "Okidogi: Poison Jab -> Swadloon", "per100": 93.5},
+        {"ko": "Okidogi: Close Combat -> Mightyena", "per100": 29}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "titan_okidogi",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3.6,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Okidogi: Close Combat -> Morpeko", "per100": 100},
+        {"ko": "Okidogi: Poison Jab -> Swadloon", "per100": 70.5},
+        {"ko": "Okidogi: Close Combat -> Mightyena", "per100": 23}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "titan_okidogi",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 5.2,
+      "avgItems": 0.05,
+      "avgFaints": 0.03,
+      "topKOs": [
+        {"ko": "Okidogi: Poison Jab -> Swadloon", "per100": 96.5},
+        {"ko": "Okidogi: Close Combat -> Morpeko", "per100": 88},
+        {"ko": "Okidogi: Close Combat -> Mightyena", "per100": 77.5},
+        {"ko": "Okidogi: Poison Jab -> Morpeko", "per100": 5.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_okidogi",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.4,
+      "avgItems": 0.01,
+      "avgFaints": 0.02,
+      "topKOs": [
+        {"ko": "Okidogi: Poison Jab -> Swadloon", "per100": 88},
+        {"ko": "Okidogi: Close Combat -> Morpeko", "per100": 87},
+        {"ko": "Okidogi: Close Combat -> Mightyena", "per100": 61.5},
+        {"ko": "Okidogi: Brutal Swing -> Morpeko", "per100": 5.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_okidogi",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 4.2,
+      "avgItems": 0,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Okidogi: Close Combat -> Morpeko", "per100": 84.5},
+        {"ko": "Okidogi: Poison Jab -> Swadloon", "per100": 67.5},
+        {"ko": "Okidogi: Close Combat -> Mightyena", "per100": 22.5},
+        {"ko": "Okidogi: Poison Jab -> Morpeko", "per100": 5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "titan_okidogi",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 3.8,
+      "avgItems": 0.01,
+      "avgFaints": 0,
+      "topKOs": [
+        {"ko": "Okidogi: Close Combat -> Morpeko", "per100": 79.5},
+        {"ko": "Okidogi: Poison Jab -> Swadloon", "per100": 48},
+        {"ko": "Okidogi: Close Combat -> Mightyena", "per100": 15},
+        {"ko": "Okidogi: Poison Jab -> Morpeko", "per100": 7.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "tulip",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 26.7,
+      "avgItems": 9.23,
+      "avgFaints": 0.94,
+      "topKOs": [
+        {"ko": "Farigiraf: Crunch -> Skeledirge", "per100": 83.5},
+        {"ko": "Florges: Psychic -> Iron Hands", "per100": 3.5},
+        {"ko": "Farigiraf: Zen Headbutt -> Skeledirge", "per100": 3.5},
+        {"ko": "Espathra: Psychic -> Iron Hands", "per100": 1.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "tulip",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 26.8,
+      "avgItems": 8.7,
+      "avgFaints": 0.51,
+      "topKOs": [
+        {"ko": "Farigiraf: Crunch -> Skeledirge", "per100": 46.5},
+        {"ko": "Farigiraf: Zen Headbutt -> Skeledirge", "per100": 4.5}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "tulip",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 27,
+      "avgItems": 8.3,
+      "avgFaints": 0.41,
+      "topKOs": [
+        {"ko": "Farigiraf: Crunch -> Skeledirge", "per100": 32.5},
+        {"ko": "Farigiraf: Zen Headbutt -> Skeledirge", "per100": 8}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "tulip",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 25.4,
+      "avgItems": 6.49,
+      "avgFaints": 0.12,
+      "topKOs": [
+        {"ko": "Farigiraf: Crunch -> Skeledirge", "per100": 8},
+        {"ko": "Farigiraf: Zen Headbutt -> Skeledirge", "per100": 4}
+      ],
+      "variant": "report",
+      "ai": "best"
+    },
+    {
+      "fight": "tulip",
+      "level": 70,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 27.6,
+      "avgItems": 8.54,
+      "avgFaints": 0.61,
+      "topKOs": [
+        {"ko": "Farigiraf: Crunch -> Skeledirge", "per100": 56.5},
+        {"ko": "Farigiraf: Zen Headbutt -> Skeledirge", "per100": 3},
+        {"ko": "Florges: Psychic -> Iron Hands", "per100": 1},
+        {"ko": "Florges: Moonblast -> Iron Hands", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "tulip",
+      "level": 80,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 25.9,
+      "avgItems": 6.99,
+      "avgFaints": 0.23,
+      "topKOs": [
+        {"ko": "Farigiraf: Crunch -> Skeledirge", "per100": 20},
+        {"ko": "Farigiraf: Zen Headbutt -> Skeledirge", "per100": 2.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "tulip",
+      "level": 90,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 25.1,
+      "avgItems": 6.12,
+      "avgFaints": 0.11,
+      "topKOs": [
+        {"ko": "Farigiraf: Crunch -> Skeledirge", "per100": 10.5},
+        {"ko": "Farigiraf: Zen Headbutt -> Skeledirge", "per100": 0.5}
+      ],
+      "variant": "report",
+      "ai": "mixed"
+    },
+    {
+      "fight": "tulip",
+      "level": 100,
+      "n": 200,
+      "win": 1,
+      "wins": 200,
+      "avgTurns": 23.3,
+      "avgItems": 4.26,
+      "avgFaints": 0.01,
+      "topKOs": [{"ko": "Farigiraf: Crunch -> Skeledirge", "per100": 1.5}],
+      "variant": "report",
+      "ai": "mixed"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "format": "pokesim-sv-plans/1",
+  "defaults": {
+    "order": ["skeledirge", "ironhands", "sylveon", "gholdengo", "azumarill", "annihilape"],
+    "heal": {"item": "hyperpotion", "below": 0.35, "count": 10},
+    "tera": null,
+    "ppUps": false
+  },
+  "fights": {
+    "ryme": {
+      "order": ["sylveon", "skeledirge"],
+      "moves": {
+        "skeledirge": ["Shadow Ball", "Torch Song", "Earth Power", "Slack Off"],
+        "gholdengo": ["Make It Rain", "Shadow Ball", "Flash Cannon", "Recover"]
+      },
+      "why": "Report: Sylveon Hyper Voice + Skeledirge Shadow Ball"
+    },
+    "tulip": {
+      "order": ["skeledirge"],
+      "moves": {"skeledirge": ["Shadow Ball", "Torch Song", "Earth Power", "Slack Off"]},
+      "why": "Report: Skeledirge with Shadow Ball in slot 1"
+    },
+    "grusha": {"order": ["skeledirge"], "why": "Report: Skeledirge Torch Song"},
+    "rika": {"order": ["azumarill"], "why": "Report: Azumarill Liquidation"},
+    "poppy": {"order": ["skeledirge"], "why": "Report: Skeledirge Torch Song"},
+    "larry": {
+      "order": ["ironhands"],
+      "moves": {"ironhands": ["Thunder Punch", "Drain Punch", "Close Combat", "Belly Drum"]},
+      "why": "Report: Iron Hands with Thunder Punch first"
+    },
+    "hassel": {"order": ["sylveon", "azumarill"], "why": "Report: Sylveon Hyper Voice, Azumarill next"},
+    "geeta": {"order": ["ironhands", "gholdengo"], "why": "Report: Iron Hands Drain Punch, Gholdengo second"},
+    "nemona_champion": {
+      "order": ["skeledirge", "ironhands", "azumarill"],
+      "why": "Report: Skeledirge; Iron Hands or Azumarill second for Lycanroc"
+    },
+    "arven_final": {"order": ["skeledirge"], "why": "Not in the report: default order"},
+    "penny_final": {
+      "order": ["gholdengo", "ironhands"],
+      "why": "Not in the report: Gholdengo into Eeveelutions (Steel vs Sylveon), Iron Hands next"
+    },
+    "ai_sada": {
+      "order": ["skeledirge", "gholdengo", "azumarill", "sylveon"],
+      "why": "Report: Skeledirge, Gholdengo, Azumarill, Sylveon"
+    },
+    "ai_turo": {
+      "order": ["ironhands", "azumarill", "gholdengo", "sylveon"],
+      "why": "Report: Iron Hands, Azumarill, Gholdengo, Sylveon"
+    },
+    "carmine_plaza": {"order": ["skeledirge", "sylveon"], "why": "Report: Skeledirge or Sylveon, slot 1"},
+    "kieran_plaza": {"order": ["skeledirge", "sylveon"], "why": "Report: Skeledirge or Sylveon, slot 1"},
+    "kieran_den": {"order": ["skeledirge", "sylveon"], "why": "Report: Skeledirge or Sylveon, slot 1"},
+    "ogerpon": {
+      "order": ["ironhands", "skeledirge"],
+      "why": "Report: Iron Hands Drain Punch throughout; Skeledirge second"
+    },
+    "titan_okidogi": {"order": ["gholdengo"], "why": "Report: Gholdengo Shadow Ball for the Loyal Three"},
+    "titan_munkidori": {
+      "order": ["gholdengo"],
+      "why": "Report: Gholdengo Shadow Ball for the Loyal Three",
+      "variants": {
+        "sk_lead": {"order": ["skeledirge", "gholdengo"]},
+        "an_lead": {"order": ["annihilape", "gholdengo"]},
+        "gh_tera": {"tera": {"member": "gholdengo", "turn": 1}}
+      },
+      "adopt": "gh_tera"
+    },
+    "titan_fezandipiti": {"order": ["gholdengo"], "why": "Report: Gholdengo Shadow Ball for the Loyal Three"},
+    "crispin": {
+      "order": ["azumarill", "ironhands"],
+      "why": "Report: Azumarill Liquidation + Iron Hands",
+      "variants": {
+        "az_sy": {"order": ["azumarill", "sylveon", "ironhands"]},
+        "az_gh": {
+          "order": ["azumarill", "gholdengo", "ironhands"],
+          "moves": {"gholdengo": ["Make It Rain", "Shadow Ball", "Flash Cannon", "Recover"]}
+        }
+      }
+    },
+    "amarys": {
+      "order": ["skeledirge", "ironhands", "azumarill"],
+      "why": "Report: Skeledirge + Iron Hands, Azumarill third",
+      "variants": {
+        "az_sk": {"order": ["azumarill", "skeledirge", "ironhands"]},
+        "sk_az": {"order": ["skeledirge", "azumarill", "ironhands"]}
+      }
+    },
+    "lacey": {
+      "order": ["gholdengo", "skeledirge", "azumarill"],
+      "moves": {"gholdengo": ["Make It Rain", "Shadow Ball", "Flash Cannon", "Recover"]},
+      "why": "Report: Gholdengo Make It Rain + Skeledirge, Azumarill third",
+      "variants": {
+        "gh_ih": {
+          "order": ["gholdengo", "ironhands", "skeledirge"],
+          "moves": {"gholdengo": ["Make It Rain", "Shadow Ball", "Flash Cannon", "Recover"]}
+        },
+        "sk_gh": {
+          "order": ["skeledirge", "gholdengo", "ironhands"],
+          "moves": {"gholdengo": ["Make It Rain", "Shadow Ball", "Flash Cannon", "Recover"]}
+        },
+        "gh_sb_sk": {"order": ["gholdengo", "skeledirge", "azumarill"]}
+      },
+      "adopt": "sk_gh"
+    },
+    "drayton": {
+      "order": ["sylveon", "azumarill", "ironhands"],
+      "moves": {"azumarill": ["Play Rough", "Liquidation", "Ice Punch", "Belly Drum"]},
+      "why": "Report: Sylveon Hyper Voice + Azumarill Play Rough, Iron Hands third",
+      "variants": {
+        "sy_ih": {"order": ["sylveon", "ironhands", "azumarill"]},
+        "sy_az_liq": {"order": ["sylveon", "azumarill", "ironhands"]},
+        "sy_gh": {
+          "order": ["sylveon", "gholdengo", "ironhands"],
+          "moves": {"gholdengo": ["Make It Rain", "Shadow Ball", "Flash Cannon", "Recover"]}
+        }
+      }
+    },
+    "kieran_champion": {
+      "order": ["sylveon", "ironhands"],
+      "why": "Report: Sylveon Hyper Voice + Iron Hands Drain Punch",
+      "variants": {
+        "sy_az": {"order": ["sylveon", "azumarill", "ironhands"]},
+        "sy_gh": {
+          "order": ["sylveon", "gholdengo", "ironhands"],
+          "moves": {"gholdengo": ["Make It Rain", "Shadow Ball", "Flash Cannon", "Recover"]}
+        },
+        "sy_ih_tera": {"order": ["sylveon", "ironhands"], "tera": {"member": "sylveon", "turn": 1}}
+      },
+      "adopt": "sy_ih_tera"
+    },
+    "terapagos_kieran": {
+      "order": ["ironhands", "skeledirge", "azumarill", "sylveon"],
+      "tera": {"member": "ironhands", "turn": 1},
+      "why": "Report: Iron Hands Drain Punch, Tera Fighting; Annihilape and Gholdengo not in the first three"
+    },
+    "terapagos_stellar": {
+      "order": ["ironhands", "skeledirge", "azumarill", "sylveon"],
+      "tera": {"member": "ironhands", "turn": 1},
+      "why": "Report: as above"
+    },
+    "arven_penny": {"order": ["sylveon", "skeledirge"], "why": "Report (Mochi Mayhem): Sylveon or Skeledirge, slot 1"},
+    "nemona_mochi": {
+      "order": ["skeledirge", "sylveon"],
+      "why": "Report (Mochi Mayhem): Sylveon or Skeledirge, slot 1",
+      "variants": {
+        "az_lead": {"order": ["azumarill", "ironhands", "sylveon", "skeledirge"]},
+        "ih_lead": {"order": ["ironhands", "azumarill", "sylveon", "skeledirge"]},
+        "az_lead_tera": {
+          "order": ["azumarill", "ironhands", "sylveon", "skeledirge"],
+          "tera": {"member": "azumarill", "turn": 1}
+        },
+        "sy_lead": {"order": ["sylveon", "azumarill", "ironhands", "skeledirge"]}
+      },
+      "adopt": "ih_lead"
+    },
+    "pecharunt": {
+      "order": ["gholdengo", "skeledirge"],
+      "why": "Report: Gholdengo Shadow Ball, Skeledirge second",
+      "variants": {
+        "gh_tera_steel": {"tera": {"member": "gholdengo", "turn": 1}},
+        "sk_shadowball": {
+          "order": ["skeledirge", "gholdengo"],
+          "moves": {"skeledirge": ["Shadow Ball", "Torch Song", "Earth Power", "Slack Off"]}
+        },
+        "sk_sb_tera": {
+          "order": ["skeledirge", "gholdengo"],
+          "moves": {"skeledirge": ["Shadow Ball", "Torch Song", "Earth Power", "Slack Off"]},
+          "tera": {"member": "skeledirge", "turn": 1}
+        },
+        "an_lead": {"order": ["annihilape", "skeledirge", "gholdengo"]},
+        "az_lead": {"order": ["azumarill", "skeledirge", "gholdengo"]}
+      },
+      "adopt": "gh_tera_steel"
+    },
+    "az_glimmora": {
+      "order": ["skeledirge", "sylveon"],
+      "why": "Not in the report (\"any lead, slot 1\"): default order"
+    },
+    "az_screamtail": {
+      "order": ["skeledirge", "sylveon"],
+      "why": "Not in the report (\"any lead, slot 1\"): default order"
+    },
+    "az_ironbundle": {
+      "order": ["skeledirge", "sylveon"],
+      "why": "Not in the report (\"any lead, slot 1\"): default order"
+    },
+    "az_greattusk": {
+      "order": ["skeledirge", "sylveon"],
+      "why": "Not in the report (\"any lead, slot 1\"): default order"
+    },
+    "az_irontreads": {
+      "order": ["skeledirge", "sylveon"],
+      "why": "Not in the report (\"any lead, slot 1\"): default order"
+    },
+    "az_lab_greattusk": {
+      "order": ["skeledirge", "sylveon"],
+      "why": "Not in the report (\"any lead, slot 1\"): default order"
+    },
+    "az_lab_irontreads": {
+      "order": ["skeledirge", "sylveon"],
+      "why": "Not in the report (\"any lead, slot 1\"): default order"
+    },
+    "az_lab_brutebonnet": {
+      "order": ["skeledirge", "sylveon"],
+      "why": "Not in the report (\"any lead, slot 1\"): default order"
+    },
+    "az_lab_ironhands": {
+      "order": ["skeledirge", "sylveon"],
+      "why": "Not in the report (\"any lead, slot 1\"): default order"
+    },
+    "az_lab_fluttermane": {
+      "order": ["skeledirge", "sylveon"],
+      "why": "Not in the report (\"any lead, slot 1\"): default order"
+    },
+    "az_lab_ironjugulis": {
+      "order": ["skeledirge", "sylveon"],
+      "why": "Not in the report (\"any lead, slot 1\"): default order"
+    }
+  },
+  "note": "Each fight: the report's plan (order, moves, tera, why), alternates under variants, and adopt naming the variant the battle plan uses."
+}

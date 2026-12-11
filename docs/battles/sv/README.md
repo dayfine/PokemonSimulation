@@ -83,10 +83,17 @@ Lv70. Larry's Staraptor is immune to Rage Fist and Shadow Ball for the same reas
 
 ## Model
 
-The win rates come from a Pokémon Showdown 0.11.11 (`gen9`) simulator of our battle script, the same
-pinned dependency as the FRLG adapter: 200 battles per boss and level, plus a run against a foe AI that
-always picks its best-damage move. The simulator, its inputs (rosters, formats, sources, team and plans)
-and the raw results land in a separate PR, together with a script that rewrites these pages.
+Engine: [`engines/sv-showdown/`](../../../engines/sv-showdown/) on Pokémon Showdown 0.11.11 (`gen9`),
+the same pinned dependency as the FRLG adapter. Inputs: [`bosses.json`](../../../data/games/sv/battles/bosses.json)
+(rosters, formats, sources), [`team.json`](../../../data/games/sv/battles/team.json) and
+[`plans.json`](../../../data/games/sv/battles/plans.json). Results: [`results.json`](results.json).
+
+```sh
+npm ci --omit=optional --prefix engines/sv-showdown
+node engines/sv-showdown/run.cjs --fights pecharunt --levels 70,80,90,100 --n 200   # adopted plan
+node engines/sv-showdown/run.cjs --fights pecharunt --variant report                 # the report's plan
+node engines/sv-showdown/write_docs.cjs                                              # rewrite these pages
+```
 
 Our side follows the script, not optimal play:
 
