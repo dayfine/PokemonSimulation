@@ -1,0 +1,275 @@
+{
+  "format": "pokesim-frlg-moves/1",
+  "source": {
+    "method": "Planned synthetic FireRed Charmander solo route modeled on GamePilot AutoStory with reordered Cerulean (Misty after S.S. Anne) and early Erika."
+  },
+  "initial_moves": [
+    "SCRATCH",
+    "GROWL"
+  ],
+  "scope": "Planned Charmander solo move progression from Lv5 to Champion.",
+  "decisions": [
+    {
+      "id": "learn-ember",
+      "when": {
+        "event": "route1-pidgey-defeated",
+        "at": "after_foe",
+        "foe_index": 0
+      },
+      "video_start": 32,
+      "video_end": 33,
+      "action": "learn",
+      "move": "EMBER",
+      "replaces": null,
+      "method": "level_up",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Charmander learns Ember at Lv7"
+        }
+      ],
+      "level": 7
+    },
+    {
+      "id": "learn-metal-claw",
+      "when": {
+        "event": "pewter-liam",
+        "at": "after_foe",
+        "foe_index": 0
+      },
+      "video_start": 92,
+      "video_end": 93,
+      "action": "learn",
+      "move": "METAL_CLAW",
+      "replaces": null,
+      "method": "level_up",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Charmander learns Metal Claw at Lv13 for Brock"
+        }
+      ],
+      "level": 13
+    },
+    {
+      "id": "teach-mega-kick",
+      "when": {
+        "event": "cerulean-rival",
+        "at": "before"
+      },
+      "video_start": 179,
+      "video_end": 180,
+      "action": "learn",
+      "move": "MEGA_KICK",
+      "replaces": "GROWL",
+      "method": "tutor",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Route 4 Move Tutor Mega Kick over Growl"
+        }
+      ]
+    },
+    {
+      "id": "decline-smokescreen",
+      "when": {
+        "event": "cerulean-rival",
+        "at": "after_foe",
+        "foe_index": 2
+      },
+      "video_start": 182,
+      "video_end": 183,
+      "action": "decline",
+      "move": "SMOKESCREEN",
+      "replaces": null,
+      "method": "level_up",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Decline Smokescreen at Lv20"
+        }
+      ],
+      "level": 20
+    },
+    {
+      "id": "teach-dig",
+      "when": {
+        "event": "route6-jeff",
+        "at": "before"
+      },
+      "video_start": 299,
+      "video_end": 300,
+      "action": "learn",
+      "move": "DIG",
+      "replaces": "SCRATCH",
+      "method": "tm",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "TM28 Dig from Cerulean Grunt over Scratch"
+        }
+      ]
+    },
+    {
+      "id": "teach-brick-break",
+      "when": {
+        "event": "ssanne-rival",
+        "at": "before"
+      },
+      "video_start": 319,
+      "video_end": 320,
+      "action": "learn",
+      "move": "BRICK_BREAK",
+      "replaces": "METAL_CLAW",
+      "method": "tm",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "TM31 Brick Break (S.S. Anne 1F) over Metal Claw"
+        }
+      ]
+    },
+    {
+      "id": "decline-scary-face",
+      "when": {
+        "event": "cerulean-candy1",
+        "at": "after"
+      },
+      "video_start": 332,
+      "video_end": 333,
+      "action": "decline",
+      "move": "SCARY_FACE",
+      "replaces": null,
+      "method": "level_up",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Decline Scary Face at Lv27"
+        }
+      ],
+      "level": 27
+    },
+    {
+      "id": "learn-flamethrower",
+      "when": {
+        "event": "celadon-candy1",
+        "at": "after"
+      },
+      "video_start": 502,
+      "video_end": 503,
+      "action": "learn",
+      "move": "FLAMETHROWER",
+      "replaces": "EMBER",
+      "method": "level_up",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Charmeleon learns Flamethrower at Lv34 over Ember"
+        }
+      ],
+      "level": 34
+    },
+    {
+      "id": "learn-wing-attack",
+      "when": {
+        "event": "evolve-charizard",
+        "at": "after"
+      },
+      "video_start": 542,
+      "video_end": 543,
+      "action": "learn",
+      "move": "WING_ATTACK",
+      "replaces": "MEGA_KICK",
+      "method": "evolution",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Charizard learns Wing Attack on Lv36 evolution over Mega Kick"
+        }
+      ],
+      "level": 36
+    },
+    {
+      "id": "decline-slash",
+      "when": {
+        "event": "silph-rival",
+        "at": "after_foe",
+        "foe_index": 0
+      },
+      "video_start": 732,
+      "video_end": 733,
+      "action": "decline",
+      "move": "SLASH",
+      "replaces": null,
+      "method": "level_up",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Decline Slash at Lv44"
+        }
+      ],
+      "level": 44
+    },
+    {
+      "id": "teach-earthquake",
+      "when": {
+        "event": "route22-rival",
+        "at": "before"
+      },
+      "video_start": 799,
+      "video_end": 800,
+      "action": "learn",
+      "move": "EARTHQUAKE",
+      "replaces": "DIG",
+      "method": "tm",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "TM26 Earthquake from Viridian Gym Giovanni over Dig"
+        }
+      ]
+    },
+    {
+      "id": "teach-dragon-claw",
+      "when": {
+        "event": "lorelei",
+        "at": "before"
+      },
+      "video_start": 809,
+      "video_end": 810,
+      "action": "learn",
+      "move": "DRAGON_CLAW",
+      "replaces": "WING_ATTACK",
+      "method": "tm",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "TM02 Dragon Claw (Victory Road 1F) over Wing Attack"
+        }
+      ]
+    },
+    {
+      "id": "decline-dragon-rage",
+      "when": {
+        "event": "lance",
+        "at": "after_foe",
+        "foe_index": 0
+      },
+      "video_start": 842,
+      "video_end": 843,
+      "action": "decline",
+      "move": "DRAGON_RAGE",
+      "replaces": null,
+      "method": "level_up",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Decline Dragon Rage at Lv54"
+        }
+      ],
+      "level": 54
+    }
+  ],
+  "menu_checks": [],
+  "slot_order_notes": []
+}

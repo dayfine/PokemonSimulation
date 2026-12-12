@@ -1,0 +1,104 @@
+{
+  "format": "pokesim-frlg-player-strategies/1",
+  "default": "recovery",
+  "scope": "Tier C planning goals for hard bosses and the Elite Four + Champion gauntlet on the Charmander route.",
+  "fights": {
+    "tower-rival": {
+      "enable_complex_planning": true,
+      "planning_goals": {
+        "spa": 2,
+        "outspeed": true,
+        "guard_accuracy": true
+      }
+    },
+    "koga": {
+      "enable_complex_planning": true,
+      "planning_goals": {
+        "spa": 2,
+        "outspeed": true,
+        "guard_accuracy": false
+      }
+    },
+    "blaine": {
+      "enable_complex_planning": true,
+      "planning_goals": {
+        "atk": 2,
+        "outspeed": true,
+        "guard_accuracy": false
+      }
+    },
+    "silph-rival": {
+      "enable_complex_planning": true,
+      "planning_goals": {
+        "spa": 2,
+        "atk": 1,
+        "outspeed": true,
+        "guard_accuracy": true
+      }
+    },
+    "silph-giovanni": {
+      "enable_complex_planning": true,
+      "planning_goals": {
+        "spa": 2,
+        "outspeed": true,
+        "guard_accuracy": true
+      }
+    },
+    "sabrina": {
+      "enable_complex_planning": true,
+      "planning_goals": {
+        "spa": 2,
+        "outspeed": true,
+        "guard_accuracy": true
+      }
+    },
+    "route22-rival": {
+      "enable_complex_planning": true,
+      "planning_goals": {
+        "spa": 4,
+        "outspeed": true,
+        "guard_accuracy": true
+      }
+    },
+    "lorelei": {
+      "enable_complex_planning": true,
+      "planning_goals": {
+        "spa": 4,
+        "outspeed": true,
+        "guard_accuracy": false
+      }
+    },
+    "bruno": {
+      "enable_complex_planning": true,
+      "planning_goals": {
+        "spa": 3,
+        "outspeed": true,
+        "guard_accuracy": false
+      }
+    },
+    "agatha": {
+      "enable_complex_planning": true,
+      "planning_goals": {
+        "spa": 3,
+        "outspeed": true,
+        "guard_accuracy": true
+      }
+    },
+    "lance": {
+      "enable_complex_planning": true,
+      "planning_goals": {
+        "spa": 4,
+        "outspeed": true,
+        "guard_accuracy": false
+      }
+    },
+    "champion": {
+      "enable_complex_planning": true,
+      "planning_goals": {
+        "spa": 4,
+        "outspeed": true,
+        "guard_accuracy": true
+      }
+    }
+  }
+}
