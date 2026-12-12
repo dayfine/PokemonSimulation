@@ -58,6 +58,7 @@ def setup_turns(state, goals, planned):
     """Budget several setup actions instead of treating each item in isolation."""
     own, bag = state['own'], state['bag']
     count = min(bag.get('xspecial', 0), max(0, special_goal(own, goals) - own['boosts']['spa']))
+    count += min(bag.get('xattack', 0), max(0, goals.get('atk', 0) - own['boosts']['atk']))
     count += min(bag.get('xaccuracy', 0), max(0, accuracy_goal(state, goals) - own['boosts']['accuracy']))
     if goals.get('outspeed', False) and any(p['hp'] > 0 and p['speed'] >= own['speed'] for p in state['party']):
         count += int(bag.get('xspeed', 0) > 0)
@@ -96,15 +97,16 @@ def setup_item(state, goals):
     own, bag = state['own'], state['bag']
     remaining = [p for p in state['party'] if p['hp'] > 0]
     special = own['boosts']['spa'] < special_goal(own, goals) and bag.get('xspecial', 0)
+    attack = own['boosts']['atk'] < goals.get('atk', 0) and bag.get('xattack', 0)
     speed = (goals.get('outspeed', False) and bag.get('xspeed', 0) and own['boosts']['spe'] < 6
              and any(p['speed'] >= own['speed'] for p in remaining))
     accuracy = own['boosts']['accuracy'] < accuracy_goal(state, goals) and bag.get('xaccuracy', 0)
-    pending = special or speed or accuracy
+    pending = special or attack or speed or accuracy
     if (pending and goals.get('guard_accuracy', True) and bag.get('guardspec', 0)
             and 'mist' not in own['side_conditions']
             and any(m['id'] in ACCURACY_DROPS and m['pp'] for m in state['foe']['moves'])):
         return {'kind': 'item', 'item': 'guardspec'}
-    for needed, item in ((special, 'xspecial'), (speed, 'xspeed'), (accuracy, 'xaccuracy')):
+    for needed, item in ((special, 'xspecial'), (attack, 'xattack'), (speed, 'xspeed'), (accuracy, 'xaccuracy')):
         if needed:
             return {'kind': 'item', 'item': item}
     return None

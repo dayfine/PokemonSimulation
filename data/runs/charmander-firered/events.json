@@ -1,0 +1,2129 @@
+{
+  "format": "pokesim-frlg-route/1",
+  "source": {
+    "method": "Planned synthetic FireRed Charmander solo route modeled on GamePilot AutoStory with reordered Cerulean (Misty after S.S. Anne) and early Erika."
+  },
+  "lead": {
+    "species": "CHARMANDER",
+    "level": 5,
+    "traded": false,
+    "lucky_egg": false,
+    "participants": 1,
+    "exp_share": false
+  },
+  "assumptions": [
+    "Planned synthetic baseline: Hardy (neutral) nature, IV 15 across all six stats, solo EXP (no switching, traded bonus, Lucky Egg, or Exp. Share).",
+    "Reordered Cerulean: Nugget Bridge, Route 25, Dig Rocket, Route 6, and S.S. Anne are cleared before Misty.",
+    "Reordered Celadon: Erika is cleared right upon arriving in Celadon, before Hideout, Tower, Koga, and Blaine.",
+    "Three Viridian Forest Bug Catchers (Rick, Doug, Anthony) are fought before Brock so Charmander reaches Lv13 (Metal Claw).",
+    "Pokemon Center / Cabin full heals are placed between maps and before hard boss fights; long-map trainer series fight sequentially on bag medicine."
+  ],
+  "events": [
+    {
+      "id": "lab-rival",
+      "kind": "trainer_battle",
+      "video_start": 10,
+      "video_end": 15,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: lab-rival (TRAINER_RIVAL_OAKS_LAB_SQUIRTLE)"
+        }
+      ],
+      "trainer": "TRAINER_RIVAL_OAKS_LAB_SQUIRTLE",
+      "observed_party": [
+        {
+          "species": "SQUIRTLE",
+          "level": 5
+        }
+      ]
+    },
+    {
+      "id": "route1-rattata-defeated",
+      "kind": "wild_battle",
+      "video_start": 20,
+      "video_end": 25,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route event: route1-rattata-defeated"
+        }
+      ],
+      "opponent": {
+        "species": "RATTATA",
+        "level": 3
+      },
+      "outcome": "defeated"
+    },
+    {
+      "id": "route1-pidgey-defeated",
+      "kind": "wild_battle",
+      "video_start": 30,
+      "video_end": 35,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route event: route1-pidgey-defeated"
+        }
+      ],
+      "opponent": {
+        "species": "PIDGEY",
+        "level": 3
+      },
+      "outcome": "defeated"
+    },
+    {
+      "id": "forest-rick",
+      "kind": "trainer_battle",
+      "video_start": 40,
+      "video_end": 45,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Viridian Forest trainer 1 (EXP for Brock)"
+        }
+      ],
+      "trainer": "TRAINER_BUG_CATCHER_RICK",
+      "observed_party": [
+        {
+          "species": "WEEDLE",
+          "level": 6
+        },
+        {
+          "species": "CATERPIE",
+          "level": 6
+        }
+      ]
+    },
+    {
+      "id": "forest-doug",
+      "kind": "trainer_battle",
+      "video_start": 50,
+      "video_end": 55,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Viridian Forest trainer 2 (EXP for Brock)"
+        }
+      ],
+      "trainer": "TRAINER_BUG_CATCHER_DOUG",
+      "observed_party": [
+        {
+          "species": "WEEDLE",
+          "level": 7
+        },
+        {
+          "species": "KAKUNA",
+          "level": 7
+        },
+        {
+          "species": "WEEDLE",
+          "level": 7
+        }
+      ]
+    },
+    {
+      "id": "forest-anthony",
+      "kind": "trainer_battle",
+      "video_start": 60,
+      "video_end": 65,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Viridian Forest trainer 3 (EXP for Brock)"
+        }
+      ],
+      "trainer": "TRAINER_BUG_CATCHER_ANTHONY",
+      "observed_party": [
+        {
+          "species": "CATERPIE",
+          "level": 7
+        },
+        {
+          "species": "CATERPIE",
+          "level": 8
+        }
+      ]
+    },
+    {
+      "id": "forest-charlie",
+      "kind": "trainer_battle",
+      "video_start": 70,
+      "video_end": 75,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Viridian Forest trainer 4 (EXP for Brock)"
+        }
+      ],
+      "trainer": "TRAINER_BUG_CATCHER_CHARLIE",
+      "observed_party": [
+        {
+          "species": "METAPOD",
+          "level": 7
+        },
+        {
+          "species": "CATERPIE",
+          "level": 7
+        },
+        {
+          "species": "METAPOD",
+          "level": 7
+        }
+      ]
+    },
+    {
+      "id": "forest-sammy",
+      "kind": "trainer_battle",
+      "video_start": 80,
+      "video_end": 85,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: forest-sammy (TRAINER_BUG_CATCHER_SAMMY)"
+        }
+      ],
+      "trainer": "TRAINER_BUG_CATCHER_SAMMY",
+      "observed_party": [
+        {
+          "species": "WEEDLE",
+          "level": 9
+        }
+      ]
+    },
+    {
+      "id": "pewter-liam",
+      "kind": "trainer_battle",
+      "video_start": 90,
+      "video_end": 95,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: pewter-liam (TRAINER_CAMPER_LIAM)"
+        }
+      ],
+      "trainer": "TRAINER_CAMPER_LIAM",
+      "observed_party": [
+        {
+          "species": "GEODUDE",
+          "level": 10
+        },
+        {
+          "species": "SANDSHREW",
+          "level": 11
+        }
+      ]
+    },
+    {
+      "id": "brock",
+      "kind": "trainer_battle",
+      "video_start": 100,
+      "video_end": 105,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: brock (TRAINER_LEADER_BROCK)"
+        }
+      ],
+      "trainer": "TRAINER_LEADER_BROCK",
+      "observed_party": [
+        {
+          "species": "GEODUDE",
+          "level": 12
+        },
+        {
+          "species": "ONIX",
+          "level": 14
+        }
+      ]
+    },
+    {
+      "id": "route3-colton",
+      "kind": "trainer_battle",
+      "video_start": 110,
+      "video_end": 115,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: route3-colton (TRAINER_BUG_CATCHER_COLTON)"
+        }
+      ],
+      "trainer": "TRAINER_BUG_CATCHER_COLTON",
+      "observed_party": [
+        {
+          "species": "CATERPIE",
+          "level": 10
+        },
+        {
+          "species": "WEEDLE",
+          "level": 10
+        },
+        {
+          "species": "CATERPIE",
+          "level": 10
+        }
+      ]
+    },
+    {
+      "id": "route3-greg",
+      "kind": "trainer_battle",
+      "video_start": 120,
+      "video_end": 125,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: route3-greg (TRAINER_BUG_CATCHER_GREG)"
+        }
+      ],
+      "trainer": "TRAINER_BUG_CATCHER_GREG",
+      "observed_party": [
+        {
+          "species": "WEEDLE",
+          "level": 9
+        },
+        {
+          "species": "KAKUNA",
+          "level": 9
+        },
+        {
+          "species": "CATERPIE",
+          "level": 9
+        },
+        {
+          "species": "METAPOD",
+          "level": 9
+        }
+      ]
+    },
+    {
+      "id": "evolve-charmeleon",
+      "kind": "evolution",
+      "video_start": 130,
+      "video_end": 135,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Charmander evolves into Charmeleon at Lv16"
+        }
+      ],
+      "species": "CHARMELEON",
+      "minimum_level": 16
+    },
+    {
+      "id": "route3-james",
+      "kind": "trainer_battle",
+      "video_start": 140,
+      "video_end": 145,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: route3-james (TRAINER_BUG_CATCHER_JAMES)"
+        }
+      ],
+      "trainer": "TRAINER_BUG_CATCHER_JAMES",
+      "observed_party": [
+        {
+          "species": "CATERPIE",
+          "level": 11
+        },
+        {
+          "species": "METAPOD",
+          "level": 11
+        }
+      ]
+    },
+    {
+      "id": "mtmoon-josh",
+      "kind": "trainer_battle",
+      "video_start": 150,
+      "video_end": 155,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: mtmoon-josh (TRAINER_YOUNGSTER_JOSH)"
+        }
+      ],
+      "trainer": "TRAINER_YOUNGSTER_JOSH",
+      "observed_party": [
+        {
+          "species": "RATTATA",
+          "level": 10
+        },
+        {
+          "species": "RATTATA",
+          "level": 10
+        },
+        {
+          "species": "ZUBAT",
+          "level": 10
+        }
+      ]
+    },
+    {
+      "id": "mtmoon-rocket",
+      "kind": "trainer_battle",
+      "video_start": 160,
+      "video_end": 165,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: mtmoon-rocket (TRAINER_TEAM_ROCKET_GRUNT)"
+        }
+      ],
+      "trainer": "TRAINER_TEAM_ROCKET_GRUNT",
+      "observed_party": [
+        {
+          "species": "RATTATA",
+          "level": 13
+        },
+        {
+          "species": "ZUBAT",
+          "level": 13
+        }
+      ]
+    },
+    {
+      "id": "mtmoon-miguel",
+      "kind": "trainer_battle",
+      "video_start": 170,
+      "video_end": 175,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: mtmoon-miguel (TRAINER_SUPER_NERD_MIGUEL)"
+        }
+      ],
+      "trainer": "TRAINER_SUPER_NERD_MIGUEL",
+      "observed_party": [
+        {
+          "species": "GRIMER",
+          "level": 12
+        },
+        {
+          "species": "VOLTORB",
+          "level": 12
+        },
+        {
+          "species": "KOFFING",
+          "level": 12
+        }
+      ]
+    },
+    {
+      "id": "cerulean-rival",
+      "kind": "trainer_battle",
+      "video_start": 180,
+      "video_end": 185,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: cerulean-rival (TRAINER_RIVAL_CERULEAN_SQUIRTLE)"
+        }
+      ],
+      "trainer": "TRAINER_RIVAL_CERULEAN_SQUIRTLE",
+      "observed_party": [
+        {
+          "species": "PIDGEOTTO",
+          "level": 17
+        },
+        {
+          "species": "ABRA",
+          "level": 16
+        },
+        {
+          "species": "RATTATA",
+          "level": 15
+        },
+        {
+          "species": "SQUIRTLE",
+          "level": 18
+        }
+      ]
+    },
+    {
+      "id": "bridge-cale",
+      "kind": "trainer_battle",
+      "video_start": 190,
+      "video_end": 195,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: bridge-cale (TRAINER_BUG_CATCHER_CALE)"
+        }
+      ],
+      "trainer": "TRAINER_BUG_CATCHER_CALE",
+      "observed_party": [
+        {
+          "species": "CATERPIE",
+          "level": 10
+        },
+        {
+          "species": "WEEDLE",
+          "level": 10
+        },
+        {
+          "species": "METAPOD",
+          "level": 10
+        },
+        {
+          "species": "KAKUNA",
+          "level": 10
+        }
+      ]
+    },
+    {
+      "id": "bridge-ali",
+      "kind": "trainer_battle",
+      "video_start": 200,
+      "video_end": 205,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: bridge-ali (TRAINER_LASS_ALI)"
+        }
+      ],
+      "trainer": "TRAINER_LASS_ALI",
+      "observed_party": [
+        {
+          "species": "PIDGEY",
+          "level": 12
+        },
+        {
+          "species": "ODDISH",
+          "level": 12
+        },
+        {
+          "species": "BELLSPROUT",
+          "level": 12
+        }
+      ]
+    },
+    {
+      "id": "bridge-timmy",
+      "kind": "trainer_battle",
+      "video_start": 210,
+      "video_end": 215,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: bridge-timmy (TRAINER_YOUNGSTER_TIMMY)"
+        }
+      ],
+      "trainer": "TRAINER_YOUNGSTER_TIMMY",
+      "observed_party": [
+        {
+          "species": "SANDSHREW",
+          "level": 14
+        },
+        {
+          "species": "EKANS",
+          "level": 14
+        }
+      ]
+    },
+    {
+      "id": "bridge-reli",
+      "kind": "trainer_battle",
+      "video_start": 220,
+      "video_end": 225,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: bridge-reli (TRAINER_LASS_RELI)"
+        }
+      ],
+      "trainer": "TRAINER_LASS_RELI",
+      "observed_party": [
+        {
+          "species": "NIDORAN_M",
+          "level": 16
+        },
+        {
+          "species": "NIDORAN_F",
+          "level": 16
+        }
+      ]
+    },
+    {
+      "id": "bridge-ethan",
+      "kind": "trainer_battle",
+      "video_start": 230,
+      "video_end": 235,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: bridge-ethan (TRAINER_CAMPER_ETHAN)"
+        }
+      ],
+      "trainer": "TRAINER_CAMPER_ETHAN",
+      "observed_party": [
+        {
+          "species": "MANKEY",
+          "level": 18
+        }
+      ]
+    },
+    {
+      "id": "bridge-rocket",
+      "kind": "trainer_battle",
+      "video_start": 240,
+      "video_end": 245,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: bridge-rocket (TRAINER_TEAM_ROCKET_GRUNT_6)"
+        }
+      ],
+      "trainer": "TRAINER_TEAM_ROCKET_GRUNT_6",
+      "observed_party": [
+        {
+          "species": "EKANS",
+          "level": 15
+        },
+        {
+          "species": "ZUBAT",
+          "level": 15
+        }
+      ]
+    },
+    {
+      "id": "route25-wayne",
+      "kind": "trainer_battle",
+      "video_start": 250,
+      "video_end": 255,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: route25-wayne (TRAINER_HIKER_WAYNE)"
+        }
+      ],
+      "trainer": "TRAINER_HIKER_WAYNE",
+      "observed_party": [
+        {
+          "species": "ONIX",
+          "level": 17
+        }
+      ]
+    },
+    {
+      "id": "route25-kelsey",
+      "kind": "trainer_battle",
+      "video_start": 260,
+      "video_end": 265,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: route25-kelsey (TRAINER_PICNICKER_KELSEY)"
+        }
+      ],
+      "trainer": "TRAINER_PICNICKER_KELSEY",
+      "observed_party": [
+        {
+          "species": "NIDORAN_M",
+          "level": 15
+        },
+        {
+          "species": "NIDORAN_F",
+          "level": 15
+        }
+      ]
+    },
+    {
+      "id": "route25-flint",
+      "kind": "trainer_battle",
+      "video_start": 270,
+      "video_end": 275,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: route25-flint (TRAINER_CAMPER_FLINT)"
+        }
+      ],
+      "trainer": "TRAINER_CAMPER_FLINT",
+      "observed_party": [
+        {
+          "species": "RATTATA",
+          "level": 14
+        },
+        {
+          "species": "EKANS",
+          "level": 14
+        }
+      ]
+    },
+    {
+      "id": "route25-haley",
+      "kind": "trainer_battle",
+      "video_start": 280,
+      "video_end": 285,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: route25-haley (TRAINER_LASS_HALEY)"
+        }
+      ],
+      "trainer": "TRAINER_LASS_HALEY",
+      "observed_party": [
+        {
+          "species": "ODDISH",
+          "level": 13
+        },
+        {
+          "species": "PIDGEY",
+          "level": 13
+        },
+        {
+          "species": "ODDISH",
+          "level": 13
+        }
+      ]
+    },
+    {
+      "id": "cerulean-dig-rocket",
+      "kind": "trainer_battle",
+      "video_start": 290,
+      "video_end": 295,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: cerulean-dig-rocket (TRAINER_TEAM_ROCKET_GRUNT_5)"
+        }
+      ],
+      "trainer": "TRAINER_TEAM_ROCKET_GRUNT_5",
+      "observed_party": [
+        {
+          "species": "MACHOP",
+          "level": 17
+        },
+        {
+          "species": "DROWZEE",
+          "level": 17
+        }
+      ]
+    },
+    {
+      "id": "route6-jeff",
+      "kind": "trainer_battle",
+      "video_start": 300,
+      "video_end": 305,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: route6-jeff (TRAINER_CAMPER_JEFF)"
+        }
+      ],
+      "trainer": "TRAINER_CAMPER_JEFF",
+      "observed_party": [
+        {
+          "species": "SPEAROW",
+          "level": 16
+        },
+        {
+          "species": "RATICATE",
+          "level": 16
+        }
+      ]
+    },
+    {
+      "id": "ssanne-candy",
+      "kind": "rare_candy",
+      "video_start": 310,
+      "video_end": 315,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Rare Candy from S.S. Anne"
+        }
+      ]
+    },
+    {
+      "id": "ssanne-rival",
+      "kind": "trainer_battle",
+      "video_start": 320,
+      "video_end": 325,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: ssanne-rival (TRAINER_RIVAL_SS_ANNE_SQUIRTLE)"
+        }
+      ],
+      "trainer": "TRAINER_RIVAL_SS_ANNE_SQUIRTLE",
+      "observed_party": [
+        {
+          "species": "PIDGEOTTO",
+          "level": 19
+        },
+        {
+          "species": "RATICATE",
+          "level": 16
+        },
+        {
+          "species": "KADABRA",
+          "level": 18
+        },
+        {
+          "species": "WARTORTLE",
+          "level": 20
+        }
+      ]
+    },
+    {
+      "id": "cerulean-candy1",
+      "kind": "rare_candy",
+      "video_start": 330,
+      "video_end": 335,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Rare Candy from Cerulean backyard"
+        }
+      ]
+    },
+    {
+      "id": "cerulean-candy2",
+      "kind": "rare_candy",
+      "video_start": 340,
+      "video_end": 345,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Rare Candy from Mt. Moon"
+        }
+      ]
+    },
+    {
+      "id": "misty",
+      "kind": "trainer_battle",
+      "video_start": 350,
+      "video_end": 355,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: misty (TRAINER_LEADER_MISTY)"
+        }
+      ],
+      "trainer": "TRAINER_LEADER_MISTY",
+      "observed_party": [
+        {
+          "species": "STARYU",
+          "level": 18
+        },
+        {
+          "species": "STARMIE",
+          "level": 21
+        }
+      ]
+    },
+    {
+      "id": "vermilion-tucker",
+      "kind": "trainer_battle",
+      "video_start": 360,
+      "video_end": 365,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: vermilion-tucker (TRAINER_GENTLEMAN_TUCKER)"
+        }
+      ],
+      "trainer": "TRAINER_GENTLEMAN_TUCKER",
+      "observed_party": [
+        {
+          "species": "PIKACHU",
+          "level": 23
+        }
+      ]
+    },
+    {
+      "id": "surge",
+      "kind": "trainer_battle",
+      "video_start": 370,
+      "video_end": 375,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: surge (TRAINER_LEADER_LT_SURGE)"
+        }
+      ],
+      "trainer": "TRAINER_LEADER_LT_SURGE",
+      "observed_party": [
+        {
+          "species": "VOLTORB",
+          "level": 21
+        },
+        {
+          "species": "PIKACHU",
+          "level": 18
+        },
+        {
+          "species": "RAICHU",
+          "level": 24
+        }
+      ]
+    },
+    {
+      "id": "route9-alicia",
+      "kind": "trainer_battle",
+      "video_start": 380,
+      "video_end": 385,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: route9-alicia (TRAINER_PICNICKER_ALICIA)"
+        }
+      ],
+      "trainer": "TRAINER_PICNICKER_ALICIA",
+      "observed_party": [
+        {
+          "species": "ODDISH",
+          "level": 18
+        },
+        {
+          "species": "BELLSPROUT",
+          "level": 18
+        },
+        {
+          "species": "ODDISH",
+          "level": 18
+        },
+        {
+          "species": "BELLSPROUT",
+          "level": 18
+        }
+      ]
+    },
+    {
+      "id": "route9-conner",
+      "kind": "trainer_battle",
+      "video_start": 390,
+      "video_end": 395,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: route9-conner (TRAINER_BUG_CATCHER_CONNER)"
+        }
+      ],
+      "trainer": "TRAINER_BUG_CATCHER_CONNER",
+      "observed_party": [
+        {
+          "species": "CATERPIE",
+          "level": 20
+        },
+        {
+          "species": "WEEDLE",
+          "level": 20
+        },
+        {
+          "species": "VENONAT",
+          "level": 20
+        }
+      ]
+    },
+    {
+      "id": "rocktunnel-ashton",
+      "kind": "trainer_battle",
+      "video_start": 400,
+      "video_end": 405,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: rocktunnel-ashton (TRAINER_POKEMANIAC_ASHTON)"
+        }
+      ],
+      "trainer": "TRAINER_POKEMANIAC_ASHTON",
+      "observed_party": [
+        {
+          "species": "CUBONE",
+          "level": 23
+        },
+        {
+          "species": "SLOWPOKE",
+          "level": 23
+        }
+      ]
+    },
+    {
+      "id": "rocktunnel-winston",
+      "kind": "trainer_battle",
+      "video_start": 410,
+      "video_end": 415,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: rocktunnel-winston (TRAINER_POKEMANIAC_WINSTON)"
+        }
+      ],
+      "trainer": "TRAINER_POKEMANIAC_WINSTON",
+      "observed_party": [
+        {
+          "species": "SLOWPOKE",
+          "level": 25
+        }
+      ]
+    },
+    {
+      "id": "rocktunnel-martha",
+      "kind": "trainer_battle",
+      "video_start": 420,
+      "video_end": 425,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: rocktunnel-martha (TRAINER_PICNICKER_MARTHA)"
+        }
+      ],
+      "trainer": "TRAINER_PICNICKER_MARTHA",
+      "observed_party": [
+        {
+          "species": "ODDISH",
+          "level": 22
+        },
+        {
+          "species": "BULBASAUR",
+          "level": 22
+        }
+      ]
+    },
+    {
+      "id": "rocktunnel-allen",
+      "kind": "trainer_battle",
+      "video_start": 430,
+      "video_end": 435,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: rocktunnel-allen (TRAINER_HIKER_ALLEN)"
+        }
+      ],
+      "trainer": "TRAINER_HIKER_ALLEN",
+      "observed_party": [
+        {
+          "species": "GEODUDE",
+          "level": 25
+        }
+      ]
+    },
+    {
+      "id": "rocktunnel-oliver",
+      "kind": "trainer_battle",
+      "video_start": 440,
+      "video_end": 445,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: rocktunnel-oliver (TRAINER_HIKER_OLIVER)"
+        }
+      ],
+      "trainer": "TRAINER_HIKER_OLIVER",
+      "observed_party": [
+        {
+          "species": "ONIX",
+          "level": 20
+        },
+        {
+          "species": "ONIX",
+          "level": 20
+        },
+        {
+          "species": "GEODUDE",
+          "level": 20
+        }
+      ]
+    },
+    {
+      "id": "rocktunnel-sofia",
+      "kind": "trainer_battle",
+      "video_start": 450,
+      "video_end": 455,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: rocktunnel-sofia (TRAINER_PICNICKER_SOFIA)"
+        }
+      ],
+      "trainer": "TRAINER_PICNICKER_SOFIA",
+      "observed_party": [
+        {
+          "species": "JIGGLYPUFF",
+          "level": 21
+        },
+        {
+          "species": "PIDGEY",
+          "level": 21
+        },
+        {
+          "species": "MEOWTH",
+          "level": 21
+        }
+      ]
+    },
+    {
+      "id": "rocktunnel-dudley",
+      "kind": "trainer_battle",
+      "video_start": 460,
+      "video_end": 465,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: rocktunnel-dudley (TRAINER_HIKER_DUDLEY)"
+        }
+      ],
+      "trainer": "TRAINER_HIKER_DUDLEY",
+      "observed_party": [
+        {
+          "species": "GEODUDE",
+          "level": 21
+        },
+        {
+          "species": "GEODUDE",
+          "level": 21
+        },
+        {
+          "species": "GRAVELER",
+          "level": 21
+        }
+      ]
+    },
+    {
+      "id": "rocktunnel-dana",
+      "kind": "trainer_battle",
+      "video_start": 470,
+      "video_end": 475,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: rocktunnel-dana (TRAINER_PICNICKER_DANA)"
+        }
+      ],
+      "trainer": "TRAINER_PICNICKER_DANA",
+      "observed_party": [
+        {
+          "species": "MEOWTH",
+          "level": 20
+        },
+        {
+          "species": "ODDISH",
+          "level": 20
+        },
+        {
+          "species": "PIDGEY",
+          "level": 20
+        }
+      ]
+    },
+    {
+      "id": "route8-rich",
+      "kind": "trainer_battle",
+      "video_start": 480,
+      "video_end": 485,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: route8-rich (TRAINER_GAMER_RICH)"
+        }
+      ],
+      "trainer": "TRAINER_GAMER_RICH",
+      "observed_party": [
+        {
+          "species": "GROWLITHE",
+          "level": 24
+        },
+        {
+          "species": "VULPIX",
+          "level": 24
+        }
+      ]
+    },
+    {
+      "id": "celadon-tamia",
+      "kind": "trainer_battle",
+      "video_start": 490,
+      "video_end": 495,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: celadon-tamia (TRAINER_BEAUTY_TAMIA)"
+        }
+      ],
+      "trainer": "TRAINER_BEAUTY_TAMIA",
+      "observed_party": [
+        {
+          "species": "BELLSPROUT",
+          "level": 24
+        },
+        {
+          "species": "BELLSPROUT",
+          "level": 24
+        }
+      ]
+    },
+    {
+      "id": "celadon-candy1",
+      "kind": "rare_candy",
+      "video_start": 500,
+      "video_end": 505,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Rare Candy used in Celadon Gym (hits Lv34 Flamethrower)"
+        }
+      ]
+    },
+    {
+      "id": "celadon-candy2",
+      "kind": "rare_candy",
+      "video_start": 510,
+      "video_end": 515,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Rare Candy used in Celadon Gym"
+        }
+      ]
+    },
+    {
+      "id": "celadon-lori",
+      "kind": "trainer_battle",
+      "video_start": 520,
+      "video_end": 525,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: celadon-lori (TRAINER_BEAUTY_LORI)"
+        }
+      ],
+      "trainer": "TRAINER_BEAUTY_LORI",
+      "observed_party": [
+        {
+          "species": "EXEGGCUTE",
+          "level": 24
+        }
+      ]
+    },
+    {
+      "id": "erika",
+      "kind": "trainer_battle",
+      "video_start": 530,
+      "video_end": 535,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: erika (TRAINER_LEADER_ERIKA)"
+        }
+      ],
+      "trainer": "TRAINER_LEADER_ERIKA",
+      "observed_party": [
+        {
+          "species": "VICTREEBEL",
+          "level": 29
+        },
+        {
+          "species": "TANGELA",
+          "level": 24
+        },
+        {
+          "species": "VILEPLUME",
+          "level": 29
+        }
+      ]
+    },
+    {
+      "id": "evolve-charizard",
+      "kind": "evolution",
+      "video_start": 540,
+      "video_end": 545,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Charmeleon evolves into Charizard at Lv36"
+        }
+      ],
+      "species": "CHARIZARD",
+      "minimum_level": 36
+    },
+    {
+      "id": "hideout-poster-guard",
+      "kind": "trainer_battle",
+      "video_start": 550,
+      "video_end": 555,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: hideout-poster-guard (TRAINER_TEAM_ROCKET_GRUNT_7)"
+        }
+      ],
+      "trainer": "TRAINER_TEAM_ROCKET_GRUNT_7",
+      "observed_party": [
+        {
+          "species": "RATICATE",
+          "level": 20
+        },
+        {
+          "species": "ZUBAT",
+          "level": 20
+        }
+      ]
+    },
+    {
+      "id": "hideout-key-grunt",
+      "kind": "trainer_battle",
+      "video_start": 560,
+      "video_end": 565,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: hideout-key-grunt (TRAINER_TEAM_ROCKET_GRUNT_18)"
+        }
+      ],
+      "trainer": "TRAINER_TEAM_ROCKET_GRUNT_18",
+      "observed_party": [
+        {
+          "species": "KOFFING",
+          "level": 21
+        },
+        {
+          "species": "ZUBAT",
+          "level": 21
+        }
+      ]
+    },
+    {
+      "id": "hideout-left-guard",
+      "kind": "trainer_battle",
+      "video_start": 570,
+      "video_end": 575,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: hideout-left-guard (TRAINER_TEAM_ROCKET_GRUNT_16)"
+        }
+      ],
+      "trainer": "TRAINER_TEAM_ROCKET_GRUNT_16",
+      "observed_party": [
+        {
+          "species": "SANDSHREW",
+          "level": 23
+        },
+        {
+          "species": "EKANS",
+          "level": 23
+        },
+        {
+          "species": "SANDSLASH",
+          "level": 23
+        }
+      ]
+    },
+    {
+      "id": "hideout-right-guard",
+      "kind": "trainer_battle",
+      "video_start": 580,
+      "video_end": 585,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: hideout-right-guard (TRAINER_TEAM_ROCKET_GRUNT_17)"
+        }
+      ],
+      "trainer": "TRAINER_TEAM_ROCKET_GRUNT_17",
+      "observed_party": [
+        {
+          "species": "EKANS",
+          "level": 23
+        },
+        {
+          "species": "SANDSHREW",
+          "level": 23
+        },
+        {
+          "species": "ARBOK",
+          "level": 23
+        }
+      ]
+    },
+    {
+      "id": "hideout-candy1",
+      "kind": "rare_candy",
+      "video_start": 590,
+      "video_end": 595,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Rare Candy from Rocket Hideout"
+        }
+      ]
+    },
+    {
+      "id": "hideout-candy2",
+      "kind": "rare_candy",
+      "video_start": 600,
+      "video_end": 605,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Rare Candy from route"
+        }
+      ]
+    },
+    {
+      "id": "hideout-giovanni",
+      "kind": "trainer_battle",
+      "video_start": 610,
+      "video_end": 615,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: hideout-giovanni (TRAINER_BOSS_GIOVANNI)"
+        }
+      ],
+      "trainer": "TRAINER_BOSS_GIOVANNI",
+      "observed_party": [
+        {
+          "species": "ONIX",
+          "level": 25
+        },
+        {
+          "species": "RHYHORN",
+          "level": 24
+        },
+        {
+          "species": "KANGASKHAN",
+          "level": 29
+        }
+      ]
+    },
+    {
+      "id": "tower-rival",
+      "kind": "trainer_battle",
+      "video_start": 620,
+      "video_end": 625,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: tower-rival (TRAINER_RIVAL_POKEMON_TOWER_SQUIRTLE)"
+        }
+      ],
+      "trainer": "TRAINER_RIVAL_POKEMON_TOWER_SQUIRTLE",
+      "observed_party": [
+        {
+          "species": "PIDGEOTTO",
+          "level": 25
+        },
+        {
+          "species": "GROWLITHE",
+          "level": 23
+        },
+        {
+          "species": "EXEGGCUTE",
+          "level": 22
+        },
+        {
+          "species": "KADABRA",
+          "level": 20
+        },
+        {
+          "species": "WARTORTLE",
+          "level": 25
+        }
+      ]
+    },
+    {
+      "id": "tower-tammy",
+      "kind": "trainer_battle",
+      "video_start": 630,
+      "video_end": 635,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: tower-tammy (TRAINER_CHANNELER_TAMMY)"
+        }
+      ],
+      "trainer": "TRAINER_CHANNELER_TAMMY",
+      "observed_party": [
+        {
+          "species": "HAUNTER",
+          "level": 23
+        }
+      ]
+    },
+    {
+      "id": "tower-jennifer",
+      "kind": "trainer_battle",
+      "video_start": 640,
+      "video_end": 645,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: tower-jennifer (TRAINER_CHANNELER_JENNIFER)"
+        }
+      ],
+      "trainer": "TRAINER_CHANNELER_JENNIFER",
+      "observed_party": [
+        {
+          "species": "GASTLY",
+          "level": 24
+        }
+      ]
+    },
+    {
+      "id": "tower-emilia",
+      "kind": "trainer_battle",
+      "video_start": 650,
+      "video_end": 655,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: tower-emilia (TRAINER_CHANNELER_EMILIA)"
+        }
+      ],
+      "trainer": "TRAINER_CHANNELER_EMILIA",
+      "observed_party": [
+        {
+          "species": "GASTLY",
+          "level": 24
+        }
+      ]
+    },
+    {
+      "id": "tower-marowak",
+      "kind": "scripted_battle",
+      "video_start": 660,
+      "video_end": 665,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route event: tower-marowak"
+        }
+      ],
+      "opponent": {
+        "species": "MAROWAK",
+        "level": 30
+      },
+      "outcome": "defeated"
+    },
+    {
+      "id": "tower-rocket1",
+      "kind": "trainer_battle",
+      "video_start": 670,
+      "video_end": 675,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: tower-rocket1 (TRAINER_TEAM_ROCKET_GRUNT_19)"
+        }
+      ],
+      "trainer": "TRAINER_TEAM_ROCKET_GRUNT_19",
+      "observed_party": [
+        {
+          "species": "ZUBAT",
+          "level": 25
+        },
+        {
+          "species": "ZUBAT",
+          "level": 25
+        },
+        {
+          "species": "GOLBAT",
+          "level": 25
+        }
+      ]
+    },
+    {
+      "id": "tower-rocket2",
+      "kind": "trainer_battle",
+      "video_start": 680,
+      "video_end": 685,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: tower-rocket2 (TRAINER_TEAM_ROCKET_GRUNT_20)"
+        }
+      ],
+      "trainer": "TRAINER_TEAM_ROCKET_GRUNT_20",
+      "observed_party": [
+        {
+          "species": "KOFFING",
+          "level": 26
+        },
+        {
+          "species": "DROWZEE",
+          "level": 26
+        }
+      ]
+    },
+    {
+      "id": "tower-rocket3",
+      "kind": "trainer_battle",
+      "video_start": 690,
+      "video_end": 695,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: tower-rocket3 (TRAINER_TEAM_ROCKET_GRUNT_21)"
+        }
+      ],
+      "trainer": "TRAINER_TEAM_ROCKET_GRUNT_21",
+      "observed_party": [
+        {
+          "species": "ZUBAT",
+          "level": 23
+        },
+        {
+          "species": "RATTATA",
+          "level": 23
+        },
+        {
+          "species": "RATICATE",
+          "level": 23
+        },
+        {
+          "species": "ZUBAT",
+          "level": 23
+        }
+      ]
+    },
+    {
+      "id": "fuchsia-kirk",
+      "kind": "trainer_battle",
+      "video_start": 700,
+      "video_end": 705,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: fuchsia-kirk (TRAINER_JUGGLER_KIRK)"
+        }
+      ],
+      "trainer": "TRAINER_JUGGLER_KIRK",
+      "observed_party": [
+        {
+          "species": "DROWZEE",
+          "level": 31
+        },
+        {
+          "species": "DROWZEE",
+          "level": 31
+        },
+        {
+          "species": "KADABRA",
+          "level": 31
+        },
+        {
+          "species": "DROWZEE",
+          "level": 31
+        }
+      ]
+    },
+    {
+      "id": "koga",
+      "kind": "trainer_battle",
+      "video_start": 710,
+      "video_end": 715,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: koga (TRAINER_LEADER_KOGA)"
+        }
+      ],
+      "trainer": "TRAINER_LEADER_KOGA",
+      "observed_party": [
+        {
+          "species": "KOFFING",
+          "level": 37
+        },
+        {
+          "species": "MUK",
+          "level": 39
+        },
+        {
+          "species": "KOFFING",
+          "level": 37
+        },
+        {
+          "species": "WEEZING",
+          "level": 43
+        }
+      ]
+    },
+    {
+      "id": "blaine",
+      "kind": "trainer_battle",
+      "video_start": 720,
+      "video_end": 725,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: blaine (TRAINER_LEADER_BLAINE)"
+        }
+      ],
+      "trainer": "TRAINER_LEADER_BLAINE",
+      "observed_party": [
+        {
+          "species": "GROWLITHE",
+          "level": 42
+        },
+        {
+          "species": "PONYTA",
+          "level": 40
+        },
+        {
+          "species": "RAPIDASH",
+          "level": 42
+        },
+        {
+          "species": "ARCANINE",
+          "level": 47
+        }
+      ]
+    },
+    {
+      "id": "silph-rival",
+      "kind": "trainer_battle",
+      "video_start": 730,
+      "video_end": 735,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: silph-rival (TRAINER_RIVAL_SILPH_SQUIRTLE)"
+        }
+      ],
+      "trainer": "TRAINER_RIVAL_SILPH_SQUIRTLE",
+      "observed_party": [
+        {
+          "species": "PIDGEOT",
+          "level": 37
+        },
+        {
+          "species": "GROWLITHE",
+          "level": 38
+        },
+        {
+          "species": "EXEGGCUTE",
+          "level": 35
+        },
+        {
+          "species": "ALAKAZAM",
+          "level": 35
+        },
+        {
+          "species": "BLASTOISE",
+          "level": 40
+        }
+      ]
+    },
+    {
+      "id": "silph-boardroom-grunt",
+      "kind": "trainer_battle",
+      "video_start": 740,
+      "video_end": 745,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: silph-boardroom-grunt (TRAINER_TEAM_ROCKET_GRUNT_41)"
+        }
+      ],
+      "trainer": "TRAINER_TEAM_ROCKET_GRUNT_41",
+      "observed_party": [
+        {
+          "species": "CUBONE",
+          "level": 32
+        },
+        {
+          "species": "DROWZEE",
+          "level": 32
+        },
+        {
+          "species": "MAROWAK",
+          "level": 32
+        }
+      ]
+    },
+    {
+      "id": "silph-giovanni",
+      "kind": "trainer_battle",
+      "video_start": 750,
+      "video_end": 755,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: silph-giovanni (TRAINER_BOSS_GIOVANNI_2)"
+        }
+      ],
+      "trainer": "TRAINER_BOSS_GIOVANNI_2",
+      "observed_party": [
+        {
+          "species": "NIDORINO",
+          "level": 37
+        },
+        {
+          "species": "KANGASKHAN",
+          "level": 35
+        },
+        {
+          "species": "RHYHORN",
+          "level": 37
+        },
+        {
+          "species": "NIDOQUEEN",
+          "level": 41
+        }
+      ]
+    },
+    {
+      "id": "sabrina",
+      "kind": "trainer_battle",
+      "video_start": 760,
+      "video_end": 765,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: sabrina (TRAINER_LEADER_SABRINA)"
+        }
+      ],
+      "trainer": "TRAINER_LEADER_SABRINA",
+      "observed_party": [
+        {
+          "species": "KADABRA",
+          "level": 38
+        },
+        {
+          "species": "MR_MIME",
+          "level": 37
+        },
+        {
+          "species": "VENOMOTH",
+          "level": 38
+        },
+        {
+          "species": "ALAKAZAM",
+          "level": 43
+        }
+      ]
+    },
+    {
+      "id": "viridian-takashi",
+      "kind": "trainer_battle",
+      "video_start": 770,
+      "video_end": 775,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: viridian-takashi (TRAINER_BLACK_BELT_TAKASHI)"
+        }
+      ],
+      "trainer": "TRAINER_BLACK_BELT_TAKASHI",
+      "observed_party": [
+        {
+          "species": "MACHOKE",
+          "level": 38
+        },
+        {
+          "species": "MACHOP",
+          "level": 38
+        },
+        {
+          "species": "MACHOKE",
+          "level": 38
+        }
+      ]
+    },
+    {
+      "id": "viridian-warren",
+      "kind": "trainer_battle",
+      "video_start": 780,
+      "video_end": 785,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: viridian-warren (TRAINER_COOLTRAINER_WARREN)"
+        }
+      ],
+      "trainer": "TRAINER_COOLTRAINER_WARREN",
+      "observed_party": [
+        {
+          "species": "MAROWAK",
+          "level": 37
+        },
+        {
+          "species": "MAROWAK",
+          "level": 37
+        },
+        {
+          "species": "RHYHORN",
+          "level": 38
+        },
+        {
+          "species": "NIDORINA",
+          "level": 39
+        },
+        {
+          "species": "NIDOQUEEN",
+          "level": 39
+        }
+      ]
+    },
+    {
+      "id": "giovanni-gym",
+      "kind": "trainer_battle",
+      "video_start": 790,
+      "video_end": 795,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: giovanni-gym (TRAINER_LEADER_GIOVANNI)"
+        }
+      ],
+      "trainer": "TRAINER_LEADER_GIOVANNI",
+      "observed_party": [
+        {
+          "species": "RHYHORN",
+          "level": 45
+        },
+        {
+          "species": "DUGTRIO",
+          "level": 42
+        },
+        {
+          "species": "NIDOQUEEN",
+          "level": 44
+        },
+        {
+          "species": "NIDOKING",
+          "level": 45
+        },
+        {
+          "species": "RHYHORN",
+          "level": 50
+        }
+      ]
+    },
+    {
+      "id": "route22-rival",
+      "kind": "trainer_battle",
+      "video_start": 800,
+      "video_end": 805,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: route22-rival (TRAINER_RIVAL_ROUTE22_LATE_SQUIRTLE)"
+        }
+      ],
+      "trainer": "TRAINER_RIVAL_ROUTE22_LATE_SQUIRTLE",
+      "observed_party": [
+        {
+          "species": "PIDGEOT",
+          "level": 47
+        },
+        {
+          "species": "RHYHORN",
+          "level": 45
+        },
+        {
+          "species": "GROWLITHE",
+          "level": 45
+        },
+        {
+          "species": "EXEGGCUTE",
+          "level": 45
+        },
+        {
+          "species": "ALAKAZAM",
+          "level": 47
+        },
+        {
+          "species": "BLASTOISE",
+          "level": 53
+        }
+      ]
+    },
+    {
+      "id": "lorelei",
+      "kind": "trainer_battle",
+      "video_start": 810,
+      "video_end": 815,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: lorelei (TRAINER_ELITE_FOUR_LORELEI)"
+        }
+      ],
+      "trainer": "TRAINER_ELITE_FOUR_LORELEI",
+      "observed_party": [
+        {
+          "species": "DEWGONG",
+          "level": 52
+        },
+        {
+          "species": "CLOYSTER",
+          "level": 51
+        },
+        {
+          "species": "SLOWBRO",
+          "level": 52
+        },
+        {
+          "species": "JYNX",
+          "level": 54
+        },
+        {
+          "species": "LAPRAS",
+          "level": 54
+        }
+      ]
+    },
+    {
+      "id": "bruno",
+      "kind": "trainer_battle",
+      "video_start": 820,
+      "video_end": 825,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: bruno (TRAINER_ELITE_FOUR_BRUNO)"
+        }
+      ],
+      "trainer": "TRAINER_ELITE_FOUR_BRUNO",
+      "observed_party": [
+        {
+          "species": "ONIX",
+          "level": 51
+        },
+        {
+          "species": "HITMONCHAN",
+          "level": 53
+        },
+        {
+          "species": "HITMONLEE",
+          "level": 53
+        },
+        {
+          "species": "ONIX",
+          "level": 54
+        },
+        {
+          "species": "MACHAMP",
+          "level": 56
+        }
+      ]
+    },
+    {
+      "id": "agatha",
+      "kind": "trainer_battle",
+      "video_start": 830,
+      "video_end": 835,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: agatha (TRAINER_ELITE_FOUR_AGATHA)"
+        }
+      ],
+      "trainer": "TRAINER_ELITE_FOUR_AGATHA",
+      "observed_party": [
+        {
+          "species": "GENGAR",
+          "level": 54
+        },
+        {
+          "species": "GOLBAT",
+          "level": 54
+        },
+        {
+          "species": "HAUNTER",
+          "level": 53
+        },
+        {
+          "species": "ARBOK",
+          "level": 56
+        },
+        {
+          "species": "GENGAR",
+          "level": 58
+        }
+      ]
+    },
+    {
+      "id": "lance",
+      "kind": "trainer_battle",
+      "video_start": 840,
+      "video_end": 845,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: lance (TRAINER_ELITE_FOUR_LANCE)"
+        }
+      ],
+      "trainer": "TRAINER_ELITE_FOUR_LANCE",
+      "observed_party": [
+        {
+          "species": "GYARADOS",
+          "level": 56
+        },
+        {
+          "species": "DRAGONAIR",
+          "level": 54
+        },
+        {
+          "species": "DRAGONAIR",
+          "level": 54
+        },
+        {
+          "species": "AERODACTYL",
+          "level": 58
+        },
+        {
+          "species": "DRAGONITE",
+          "level": 60
+        }
+      ]
+    },
+    {
+      "id": "champion",
+      "kind": "trainer_battle",
+      "video_start": 850,
+      "video_end": 855,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Planned Charmander route trainer battle: champion (TRAINER_CHAMPION_FIRST_SQUIRTLE)"
+        }
+      ],
+      "trainer": "TRAINER_CHAMPION_FIRST_SQUIRTLE",
+      "observed_party": [
+        {
+          "species": "PIDGEOT",
+          "level": 59
+        },
+        {
+          "species": "ALAKAZAM",
+          "level": 57
+        },
+        {
+          "species": "RHYDON",
+          "level": 59
+        },
+        {
+          "species": "ARCANINE",
+          "level": 59
+        },
+        {
+          "species": "EXEGGUTOR",
+          "level": 61
+        },
+        {
+          "species": "BLASTOISE",
+          "level": 63
+        }
+      ]
+    },
+    {
+      "id": "hall-of-fame",
+      "kind": "checkpoint",
+      "video_start": 860,
+      "video_end": 865,
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Champion defeated; Hall of Fame"
+        }
+      ]
+    }
+  ]
+}
