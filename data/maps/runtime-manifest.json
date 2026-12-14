@@ -1171,6 +1171,76 @@
           }
         },
         {
+          "name": "FiveIsland_LostCave_Entrance",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_LostCave_Entrance.json",
+          "sha256": "572656d1dab2cb8ac14b7f5440b34eb6c7fd99ef2ff300a7ff6760e45deb19c0",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_LostCave_Entrance/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 11,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_LostCave_Entrance.json",
+            "sha256": "572656d1dab2cb8ac14b7f5440b34eb6c7fd99ef2ff300a7ff6760e45deb19c0"
+          }
+        },
+        {
+          "name": "FiveIsland_LostCave_Room1",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_LostCave_Room1.json",
+          "sha256": "e5e70b027d7b1e14414c755e80496369524661e71f377cc5459c59c15cdf3bc2",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_LostCave_Room1/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 11,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_LostCave_Room1.json",
+            "sha256": "e5e70b027d7b1e14414c755e80496369524661e71f377cc5459c59c15cdf3bc2"
+          }
+        },
+        {
           "name": "FiveIsland_Meadow",
           "file": "data/games/frlg/maps/runtime/FiveIsland_Meadow.json",
           "sha256": "7bf37bb24b0ecbbc73ffcc7c3d70ec0981725a35aba9f0a06d50287205aa4c13",
@@ -7785,6 +7855,109 @@
           }
         },
         {
+          "name": "SevenIsland_TanobyRuins",
+          "file": "data/games/frlg/maps/runtime/SevenIsland_TanobyRuins.json",
+          "sha256": "3004db237a1f808b0ed2e19d2ae1d24e3b9d4e145d3cdfa4e4b42a2ffbe9eb71",
+          "source": {
+            "decomp_file": "data/maps/SevenIsland_TanobyRuins/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 144,
+            "height": 20,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/SevenIsland_TanobyRuins.json",
+            "sha256": "3004db237a1f808b0ed2e19d2ae1d24e3b9d4e145d3cdfa4e4b42a2ffbe9eb71"
+          }
+        },
+        {
+          "name": "SevenIsland_TanobyRuins_MoneanChamber",
+          "file": "data/games/frlg/maps/runtime/SevenIsland_TanobyRuins_MoneanChamber.json",
+          "sha256": "8beb13ebf873eebe9f391c6bf6749622b3e2f1ed8d6014ae03136f2622cb7c7a",
+          "source": {
+            "decomp_file": "data/maps/SevenIsland_TanobyRuins_MoneanChamber/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 23,
+            "height": 17,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/SevenIsland_TanobyRuins_MoneanChamber.json",
+            "sha256": "8beb13ebf873eebe9f391c6bf6749622b3e2f1ed8d6014ae03136f2622cb7c7a"
+          }
+        },
+        {
+          "name": "SevenIsland_TrainerTower",
+          "file": "data/games/frlg/maps/runtime/SevenIsland_TrainerTower.json",
+          "sha256": "145bde8ddcebee56f3c1528efa35a32ec20f4d72b6057b15189e616d90bcb61d",
+          "source": {
+            "decomp_file": "data/maps/SevenIsland_TrainerTower/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 120,
+            "height": 40,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/SevenIsland_TrainerTower.json",
+            "sha256": "145bde8ddcebee56f3c1528efa35a32ec20f4d72b6057b15189e616d90bcb61d"
+          }
+        },
+        {
           "name": "SilphCo_10F",
           "file": "data/games/frlg/maps/runtime/SilphCo_10F.json",
           "sha256": "ff8f54f0a5fe22bd979f28af43087c9bd669cb620d9d8f942572974961dcb483",
@@ -8955,6 +9128,41 @@
           "base": {
             "file": "data/games/frlg/maps/base/ThreeIsland_BondBridge.json",
             "sha256": "c048259207ef9d07c97abad5552bd1ac4953f7cf4a6fce15b0e5e2a1454631f3"
+          }
+        },
+        {
+          "name": "ThreeIsland_DunsparceTunnel",
+          "file": "data/games/frlg/maps/runtime/ThreeIsland_DunsparceTunnel.json",
+          "sha256": "582d33937eca65ba19b03ce0121260bde6a47e3ef3167a6028de2b2fb3a40829",
+          "source": {
+            "decomp_file": "data/maps/ThreeIsland_DunsparceTunnel/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 30,
+            "height": 7,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/ThreeIsland_DunsparceTunnel.json",
+            "sha256": "582d33937eca65ba19b03ce0121260bde6a47e3ef3167a6028de2b2fb3a40829"
           }
         },
         {
