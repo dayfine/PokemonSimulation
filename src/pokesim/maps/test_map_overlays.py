@@ -81,16 +81,18 @@ class ResolveTest(unittest.TestCase):
             op('point', name='sign', coord=[2, 0]),
             op('point', name='warp_0', remove=True),
             op('link', kind='warp', index=0, to_map='Other', to_point='warp_3'),
+            op('link', kind='warp', index=0, enter='walk_south'),
             op('link', kind='connection', action='remove', side='north', to_map='Other', offset=0),
             op('link', kind='connection', action='add', side='south', to_map='Else', offset=2),
             op('object', action='move', name='man', at=[2, 2], to=[2, 1]),
             op('object', action='add', object={'name': 'girl', 'kind': 'npc', 'coord': [0, 2]}),
             op('object', action='remove', name='girl', at=[0, 2])))
         self.assertEqual(data['points'], {'sign': [2, 0]})
-        self.assertEqual((data['warps'][0]['to_map'], data['warps'][0]['to_point']), ('Other', 'warp_3'))
+        self.assertEqual((data['warps'][0]['to_map'], data['warps'][0]['to_point'], data['warps'][0]['enter']),
+                         ('Other', 'warp_3', 'walk_south'))
         self.assertEqual(data['connections'], [{'side': 'south', 'to_map': 'Else', 'offset': 2}])
         self.assertEqual([(o['name'], o['x'], o['y']) for o in data['objects']], [('man', 2, 1)])
-        self.assertEqual(len(applied), 8)
+        self.assertEqual(len(applied), 9)
 
     def test_stale_or_impossible_operations_fail(self):
         for bad in (op('tile', coords=[[0, 0]], glyph='.'),        # changes nothing
@@ -98,6 +100,8 @@ class ResolveTest(unittest.TestCase):
                     op('point', name='warp_0', coord=[0, 0]),
                     op('point', name='nowhere', remove=True),
                     op('link', kind='warp', index=4, to_map='Other', to_point='warp_0'),
+                    op('link', kind='warp', index=0, enter='walk_into'),
+                    op('link', kind='warp', index=0, enter='jump'),
                     op('link', kind='connection', action='add', side='north', to_map='Other', offset=0),
                     op('object', action='remove', name='man', at=[0, 0]),
                     op('trigger', action='add')):
