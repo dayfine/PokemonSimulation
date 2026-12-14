@@ -15,7 +15,8 @@ See [the complete results table](pokeguy-trainers.md).
 For the latest rankings and integration plan, use the [single-file AutoStory handoff](pokeguy-conditions.md):
 both entry variants, full conditions and opponents, strategy rules/openings, and healing/PP requirements.
 Its conditional win rates are separate from the original AutoStory experiments
-below.
+below. For the FireRed **Charmander** route (for a Suicune roaming save), see the
+[Charmander FireRed battle study](charmander-conditions.md).
 
 The original four cases are Misty, the Cerulean rival, the S.S. Anne rival, and Lt.
 Surge. They come from the FRLG AutoStory source fixtures. This milestone

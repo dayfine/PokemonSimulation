@@ -46,7 +46,12 @@ def import_reference(repo, route, move_history=None):
         raise ValueError("Review changed pret Medium Slow growth formula before importing")
     for source in RULE_SOURCES:
         read(source)
-    used_species = {"SQUIRTLE", "WARTORTLE", "BLASTOISE"}
+    families = {
+        "SQUIRTLE": ("SQUIRTLE", "WARTORTLE", "BLASTOISE"),
+        "CHARMANDER": ("CHARMANDER", "CHARMELEON", "CHARIZARD"),
+    }
+    family = families.get(route["lead"]["species"], ("SQUIRTLE", "WARTORTLE", "BLASTOISE"))
+    used_species = set(family)
     selected = {}
     for event in route["events"]:
         if event["kind"] != "trainer_battle":
@@ -75,9 +80,9 @@ def import_reference(repo, route, move_history=None):
                      "ev_yield": {stat: int(field(species[name], "evYield_" + suffix)) for stat, suffix in
                          (("hp", "HP"), ("atk", "Attack"), ("def", "Defense"), ("spe", "Speed"), ("spa", "SpAttack"), ("spd", "SpDefense"))}}
                for name in sorted(used_species)}
-    for name in ("SQUIRTLE", "WARTORTLE", "BLASTOISE"):
+    for name in family:
         if pokemon[name]["growth_rate"] != "GROWTH_MEDIUM_SLOW":
-            raise ValueError("Review changed Squirtle family growth rate")
+            raise ValueError("Review changed starter family growth rate: " + name)
         pokemon[name]["learnset"] = learned[pointers[name]]
         pokemon[name]["base_stats"] = {stat: int(field(species[name], "base" + suffix)) for stat, suffix in
             (("hp", "HP"), ("atk", "Attack"), ("def", "Defense"), ("spe", "Speed"), ("spa", "SpAttack"), ("spd", "SpDefense"))}
@@ -88,7 +93,7 @@ def import_reference(repo, route, move_history=None):
         for name, values in re.findall(r"\[NATURE_(\w+)\]\s*=\s*\{([+\-\d,\s]+)\}", pokemon_source)}
     if len(natures) != 25:
         raise ValueError("Review changed nature table")
-    move_names = {m["move"] for name in ("SQUIRTLE", "WARTORTLE", "BLASTOISE") for m in pokemon[name]["learnset"]}
+    move_names = {m["move"] for name in family for m in pokemon[name]["learnset"]}
     if move_history:
         move_names.update(c["move"] for c in move_history["decisions"])
     move_data = blocks(read("src/data/battle_moves.h"), "MOVE")

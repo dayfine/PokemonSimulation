@@ -16,8 +16,8 @@ def validate(route, data):
     lead = route["lead"]
     if lead.get("exp_share") or lead.get("participants") != 1:
         raise ValueError("This route audit requires solo participation without Exp. Share")
-    if lead["species"] != "SQUIRTLE" or lead["level"] != 5:
-        raise ValueError("This milestone starts with the Lv5 Squirtle gift")
+    if lead["species"] not in ("SQUIRTLE", "CHARMANDER") or lead["level"] != 5:
+        raise ValueError("This milestone starts with a Lv5 Squirtle or Charmander gift")
     seen, previous = set(), -1
     for event in route["events"]:
         if event["id"] in seen:

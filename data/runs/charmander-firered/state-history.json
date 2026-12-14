@@ -1,0 +1,1593 @@
+{
+  "format": "pokesim-frlg-state-history/1",
+  "source": {
+    "method": "Planned synthetic FireRed Charmander solo route modeled on GamePilot AutoStory with reordered Cerulean (Misty after S.S. Anne) and early Erika."
+  },
+  "profile": {
+    "nature": "Hardy",
+    "ivs": {
+      "hp": 15,
+      "atk": 15,
+      "def": 15,
+      "spa": 15,
+      "spd": 15,
+      "spe": 15
+    },
+    "alternate_attack_iv": 15,
+    "initial_evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+    },
+    "gender": "M",
+    "assumptions": [
+      "Planned synthetic baseline: Hardy (neutral) nature, IV 15 in all stats, no vitamins/PokeRus/Macho Brace.",
+      "Bag medicine and X items reflect Viridian Mart, Cerulean Mart, Celadon Dept Store, and Indigo Plateau restocks."
+    ],
+    "evidence": [
+      {
+        "line": 1,
+        "text": "Synthetic neutral/IV15 Charmander baseline"
+      }
+    ]
+  },
+  "scope": "Planned FireRed Charmander solo route state ledger.",
+  "before_events": [
+    {
+      "before_event": "forest-rick",
+      "kind": "acquire",
+      "items": {
+        "POTION": 6,
+        "ANTIDOTE": 3
+      },
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Viridian Mart shopping before Viridian Forest and Brock"
+        }
+      ]
+    },
+    {
+      "before_event": "cerulean-rival",
+      "kind": "acquire",
+      "items": {
+        "SUPER_POTION": 10,
+        "PARLYZ_HEAL": 2,
+        "AWAKENING": 2,
+        "ANTIDOTE": 2
+      },
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Cerulean Mart shopping before Rival / Nugget Bridge / Misty"
+        }
+      ]
+    },
+    {
+      "before_event": "celadon-tamia",
+      "kind": "acquire",
+      "items": {
+        "SUPER_POTION": 10,
+        "HYPER_POTION": 12,
+        "FULL_HEAL": 6,
+        "X_SPECIAL": 15,
+        "X_ATTACK": 15,
+        "X_SPEED": 12,
+        "X_ACCURACY": 6,
+        "GUARD_SPEC": 8
+      },
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Celadon Dept Store shopping upon arrival (early Erika + mid-game X items)"
+        }
+      ]
+    },
+    {
+      "before_event": "lorelei",
+      "kind": "acquire",
+      "items": {
+        "FULL_RESTORE": 15,
+        "HYPER_POTION": 10,
+        "FULL_HEAL": 5,
+        "X_SPECIAL": 15,
+        "X_ATTACK": 15,
+        "X_SPEED": 10,
+        "X_ACCURACY": 4,
+        "GUARD_SPEC": 6,
+        "MAX_ELIXIR": 2
+      },
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Indigo Plateau / Celadon League prep restock"
+        }
+      ]
+    },
+    {
+      "before_event": "ssanne-candy",
+      "kind": "acquire",
+      "items": {
+        "RARE_CANDY": 3
+      },
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Rare Candies picked up in Mt. Moon, Cerulean backyard, and S.S. Anne"
+        }
+      ]
+    },
+    {
+      "before_event": "celadon-candy1",
+      "kind": "acquire",
+      "items": {
+        "RARE_CANDY": 2
+      },
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Rare Candies picked up on route before Celadon Gym"
+        }
+      ]
+    },
+    {
+      "before_event": "hideout-candy1",
+      "kind": "acquire",
+      "items": {
+        "RARE_CANDY": 2
+      },
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Rare Candies picked up in Rocket Hideout / route"
+        }
+      ]
+    },
+    {
+      "before_event": "route1-rattata-defeated",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before route1-rattata-defeated"
+        }
+      ]
+    },
+    {
+      "before_event": "forest-rick",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before forest-rick"
+        }
+      ]
+    },
+    {
+      "before_event": "pewter-liam",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before pewter-liam"
+        }
+      ]
+    },
+    {
+      "before_event": "brock",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before brock"
+        }
+      ]
+    },
+    {
+      "before_event": "route3-colton",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before route3-colton"
+        }
+      ]
+    },
+    {
+      "before_event": "mtmoon-josh",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before mtmoon-josh"
+        }
+      ]
+    },
+    {
+      "before_event": "cerulean-rival",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before cerulean-rival"
+        }
+      ]
+    },
+    {
+      "before_event": "bridge-cale",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before bridge-cale"
+        }
+      ]
+    },
+    {
+      "before_event": "cerulean-dig-rocket",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before cerulean-dig-rocket"
+        }
+      ]
+    },
+    {
+      "before_event": "ssanne-rival",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before ssanne-rival"
+        }
+      ]
+    },
+    {
+      "before_event": "misty",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before misty"
+        }
+      ]
+    },
+    {
+      "before_event": "vermilion-tucker",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before vermilion-tucker"
+        }
+      ]
+    },
+    {
+      "before_event": "surge",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before surge"
+        }
+      ]
+    },
+    {
+      "before_event": "route9-alicia",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before route9-alicia"
+        }
+      ]
+    },
+    {
+      "before_event": "celadon-tamia",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before celadon-tamia"
+        }
+      ]
+    },
+    {
+      "before_event": "erika",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before erika"
+        }
+      ]
+    },
+    {
+      "before_event": "hideout-poster-guard",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before hideout-poster-guard"
+        }
+      ]
+    },
+    {
+      "before_event": "hideout-giovanni",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before hideout-giovanni"
+        }
+      ]
+    },
+    {
+      "before_event": "tower-rival",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before tower-rival"
+        }
+      ]
+    },
+    {
+      "before_event": "tower-tammy",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before tower-tammy"
+        }
+      ]
+    },
+    {
+      "before_event": "fuchsia-kirk",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before fuchsia-kirk"
+        }
+      ]
+    },
+    {
+      "before_event": "koga",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before koga"
+        }
+      ]
+    },
+    {
+      "before_event": "blaine",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before blaine"
+        }
+      ]
+    },
+    {
+      "before_event": "silph-rival",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before silph-rival"
+        }
+      ]
+    },
+    {
+      "before_event": "silph-giovanni",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before silph-giovanni"
+        }
+      ]
+    },
+    {
+      "before_event": "sabrina",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before sabrina"
+        }
+      ]
+    },
+    {
+      "before_event": "viridian-takashi",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before viridian-takashi"
+        }
+      ]
+    },
+    {
+      "before_event": "giovanni-gym",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before giovanni-gym"
+        }
+      ]
+    },
+    {
+      "before_event": "route22-rival",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before route22-rival"
+        }
+      ]
+    },
+    {
+      "before_event": "lorelei",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before lorelei"
+        }
+      ]
+    },
+    {
+      "before_event": "bruno",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before bruno"
+        }
+      ]
+    },
+    {
+      "before_event": "agatha",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before agatha"
+        }
+      ]
+    },
+    {
+      "before_event": "lance",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before lance"
+        }
+      ]
+    },
+    {
+      "before_event": "champion",
+      "kind": "full_heal",
+      "basis": "Planned Pokemon Center / Cabin / between-E4 heal",
+      "evidence": [
+        {
+          "line": 1,
+          "text": "Full heal before champion"
+        }
+      ]
+    }
+  ],
+  "battles": {
+    "lab-rival": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 17,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "lab-rival",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "route1-rattata-defeated": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 17,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "route1-rattata-defeated",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "route1-pidgey-defeated": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 19,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "route1-pidgey-defeated",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "forest-rick": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 21,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "forest-rick",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "forest-doug": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 24,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "forest-doug",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "forest-anthony": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 26,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "forest-anthony",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "forest-charlie": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 28,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "forest-charlie",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "forest-sammy": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 28,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "forest-sammy",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "pewter-liam": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 31,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "pewter-liam",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "brock": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 33,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "brock",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "route3-colton": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 33,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "route3-colton",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "route3-greg": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 34,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "route3-greg",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "route3-james": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 41,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "route3-james",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "mtmoon-josh": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 41,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "mtmoon-josh",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "mtmoon-rocket": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 43,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "mtmoon-rocket",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "mtmoon-miguel": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 45,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "mtmoon-miguel",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "cerulean-rival": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 47,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "cerulean-rival",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "bridge-cale": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 47,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "bridge-cale",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "bridge-ali": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 49,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "bridge-ali",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "bridge-timmy": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 49,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "bridge-timmy",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "bridge-reli": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 51,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "bridge-reli",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "bridge-ethan": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 51,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "bridge-ethan",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "bridge-rocket": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 51,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "bridge-rocket",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "route25-wayne": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 51,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "route25-wayne",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "route25-kelsey": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 53,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "route25-kelsey",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "route25-flint": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 53,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "route25-flint",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "route25-haley": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 53,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "route25-haley",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "cerulean-dig-rocket": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 56,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "cerulean-dig-rocket",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "route6-jeff": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 56,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "route6-jeff",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "ssanne-rival": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 59,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "ssanne-rival",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "misty": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 63,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "misty",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "vermilion-tucker": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 63,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "vermilion-tucker",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "surge": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 65,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "surge",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "route9-alicia": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 65,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "route9-alicia",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "route9-conner": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 68,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "route9-conner",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "rocktunnel-ashton": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 68,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "rocktunnel-ashton",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "rocktunnel-winston": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 68,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "rocktunnel-winston",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "rocktunnel-martha": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 69,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "rocktunnel-martha",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "rocktunnel-allen": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 69,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "rocktunnel-allen",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "rocktunnel-oliver": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 69,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "rocktunnel-oliver",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "rocktunnel-sofia": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 72,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "rocktunnel-sofia",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "rocktunnel-dudley": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 72,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "rocktunnel-dudley",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "rocktunnel-dana": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 72,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "rocktunnel-dana",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "route8-rich": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 73,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "route8-rich",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "celadon-tamia": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 73,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "celadon-tamia",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "celadon-lori": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 78,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "celadon-lori",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "erika": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 79,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "erika",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "hideout-poster-guard": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 92,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "hideout-poster-guard",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "hideout-key-grunt": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 92,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "hideout-key-grunt",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "hideout-left-guard": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 92,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "hideout-left-guard",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "hideout-right-guard": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 94,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "hideout-right-guard",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "hideout-giovanni": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 99,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "hideout-giovanni",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "tower-rival": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 102,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "tower-rival",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "tower-tammy": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 102,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "tower-tammy",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "tower-jennifer": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 102,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "tower-jennifer",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "tower-emilia": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 102,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "tower-emilia",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "tower-marowak": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 102,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "tower-marowak",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "tower-rocket1": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 102,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "tower-rocket1",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "tower-rocket2": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 103,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "tower-rocket2",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "tower-rocket3": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 103,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "tower-rocket3",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "fuchsia-kirk": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 106,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "fuchsia-kirk",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "koga": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 106,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "koga",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "blaine": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 108,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "blaine",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "silph-rival": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 111,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "silph-rival",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "silph-boardroom-grunt": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 113,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "silph-boardroom-grunt",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "silph-giovanni": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 116,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "silph-giovanni",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "sabrina": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 116,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "sabrina",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "viridian-takashi": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 119,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "viridian-takashi",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "viridian-warren": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 121,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "viridian-warren",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "giovanni-gym": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 124,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "giovanni-gym",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "route22-rival": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 126,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "route22-rival",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "lorelei": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 129,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "lorelei",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "bruno": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 131,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "bruno",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "agatha": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 133,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "agatha",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "lance": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 138,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "lance",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    },
+    "champion": {
+      "move_uses": {},
+      "item_uses": {},
+      "end_hp": 141,
+      "end_status": "",
+      "evidence_ref": {
+        "file": "events.json",
+        "event": "champion",
+        "notes_lines": [
+          1
+        ]
+      },
+      "hp_basis": "Planned route baseline; independent case starts healed at listed entry HP."
+    }
+  },
+  "video_reviews": [],
+  "checks": [],
+  "corrections": []
+}

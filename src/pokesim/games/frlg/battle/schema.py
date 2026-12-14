@@ -31,11 +31,11 @@ def validate_cases(cases, pret):
         if type(case.get('enable_complex_planning', False)) is not bool:
             raise ValueError('enable_complex_planning must be a boolean')
         goals = case.get('planning_goals', {})
-        if not isinstance(goals, dict) or set(goals) - {'spa', 'accuracy', 'outspeed', 'guard_accuracy', 'target_torrent', 'torrent_power'}:
+        if not isinstance(goals, dict) or set(goals) - {'spa', 'atk', 'accuracy', 'outspeed', 'guard_accuracy', 'target_torrent', 'torrent_power'}:
             raise ValueError('Unknown planning goal')
         if goals and not case.get('enable_complex_planning', False):
             raise ValueError('Planning goals require explicit complex-planning opt-in')
-        for key in ('spa', 'accuracy'):
+        for key in ('spa', 'atk', 'accuracy'):
             if key in goals:
                 integer(goals[key], 0, 6, key + ' setup goal')
         for key in ('outspeed', 'guard_accuracy', 'target_torrent', 'torrent_power'):
@@ -44,8 +44,9 @@ def validate_cases(cases, pret):
         if case.get("trainer") not in pret["trainers"]:
             raise ValueError("Trainer outside imported snapshot: " + str(case.get("trainer")))
         player = case["player"]
-        if move_id(player["species"]) not in ("squirtle", "wartortle", "blastoise"):
-            raise ValueError("First milestone supports the Squirtle line as the solo lead")
+        if move_id(player["species"]) not in ("squirtle", "wartortle", "blastoise",
+                                              "charmander", "charmeleon", "charizard"):
+            raise ValueError("Unsupported solo lead species: " + str(player["species"]))
         integer(player["level"], 1, 100, "level")
         if set(player["stats"]) != STATS:
             raise ValueError("Player must specify all six summary stats")
