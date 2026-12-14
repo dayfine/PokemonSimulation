@@ -44,7 +44,7 @@ import sys
 from pokesim.formats.contract_format import json_text as contract_json_text
 from .runtime_map_coordinates import compact_map, legacy_map, _convert_pair
 from .runtime_map_format import map_text as readable_map_text
-from .runtime_map_schema import validate
+from .runtime_map_schema import ENTRIES, validate
 from .runtime_symbols import SYMBOLS
 
 
@@ -315,16 +315,26 @@ def _apply(data, op, where, game=None):
         if not 0 <= op['index'] < len(warps):
             raise ValueError(f'{where}: no warp {op["index"]}')
         warp = warps[op['index']]
-        old = (warp.get('to_map'), warp.get('to_point'))
-        new = (op.get('to_map'), op.get('to_point'))
-        if old == new:
-            raise ValueError(f'{where}: warp {op["index"]} already leads to {new}')
-        for key, value in zip(('to_map', 'to_point'), new):
-            if value is None:
-                warp.pop(key, None)
-            else:
-                warp[key] = value
-        effects.append(f'warp {op["index"]} {old} -> {new}')
+        update_dest = 'to_map' in op or 'to_point' in op or 'enter' not in op
+        if update_dest:
+            old = (warp.get('to_map'), warp.get('to_point'))
+            new = (op.get('to_map'), op.get('to_point'))
+            if old == new:
+                raise ValueError(f'{where}: warp {op["index"]} already leads to {new}')
+            for key, value in zip(('to_map', 'to_point'), new):
+                if value is None:
+                    warp.pop(key, None)
+                else:
+                    warp[key] = value
+            effects.append(f'warp {op["index"]} {old} -> {new}')
+        if 'enter' in op:
+            if op['enter'] not in ENTRIES:
+                raise ValueError(f'{where}: invalid warp entry {op["enter"]!r}')
+            old_enter = warp.get('enter', 'walk_into')
+            if old_enter == op['enter']:
+                raise ValueError(f'{where}: warp {op["index"]} enter is already {op["enter"]!r}')
+            warp['enter'] = op['enter']
+            effects.append(f'warp {op["index"]} enter {old_enter!r} -> {op["enter"]!r}')
     elif kind == 'link' and op['kind'] == 'connection':
         connections = data.setdefault('connections', [])
         record = {'side': op['side'], 'to_map': op['to_map'], 'offset': op['offset']}

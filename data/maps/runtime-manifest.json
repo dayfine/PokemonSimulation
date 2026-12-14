@@ -9133,12 +9133,16 @@
         {
           "name": "ThreeIsland_DunsparceTunnel",
           "file": "data/games/frlg/maps/runtime/ThreeIsland_DunsparceTunnel.json",
-          "sha256": "582d33937eca65ba19b03ce0121260bde6a47e3ef3167a6028de2b2fb3a40829",
+          "sha256": "3eeb3caf6dbce7ecdf31a2d64e1464740f159f46d9c57ede2471c54c5e24d5bd",
           "source": {
             "decomp_file": "data/maps/ThreeIsland_DunsparceTunnel/map.json",
             "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
             "date": "2026-10-31",
-            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles",
+            "overlay": {
+              "file": "data/games/frlg/maps/overlays/ThreeIsland_DunsparceTunnel.json",
+              "story_state": "complete"
+            }
           },
           "target_game": "frlg",
           "source_game": "firered",
@@ -9163,6 +9167,10 @@
           "base": {
             "file": "data/games/frlg/maps/base/ThreeIsland_DunsparceTunnel.json",
             "sha256": "582d33937eca65ba19b03ce0121260bde6a47e3ef3167a6028de2b2fb3a40829"
+          },
+          "overlay": {
+            "file": "data/games/frlg/maps/overlays/ThreeIsland_DunsparceTunnel.json",
+            "sha256": "162dd2267f613f2c21ed891a86c623652bb04c49653f263a3a4ddc5a6396d4b9"
           }
         },
         {
