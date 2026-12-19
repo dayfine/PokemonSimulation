@@ -2,7 +2,7 @@
   "format": "pokesim-frlg-map-scope/1",
   "source_revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
   "catalog_count": 425,
-  "purpose": "FRLG map scope: PokeGuy first-Champion route plus Sevii Islands, Mystery Ticket islands (Birth Island, Navel Rock) and legendary bird destinations (Power Plant, Seafoam Islands).",
+  "purpose": "FRLG map scope: PokeGuy first-Champion route plus Sevii Islands, Mystery Ticket islands (Birth Island, Navel Rock), legendary bird destinations (Power Plant, Seafoam Islands) and Diglett's Cave (Diglett and Dugtrio catches).",
   "evidence": {
     "notes_commit": "11cbf77e0271e97b3639f9d5d419d0549ebec0bf",
     "notes_path": "pokemon_sv/FRLG_POKEGUY_15934_VIDEO_NOTES.md",
@@ -17,15 +17,7 @@
     {
       "reason": "optional-mainland",
       "basis": "Optional caves, routes and legendary destinations (such as Cycling Road) not visited in the reviewed first-Champion route.",
-      "maps": [
-        "CeruleanCave_1F",
-        "CeruleanCave_2F",
-        "CeruleanCave_B1F",
-        "DiglettsCave_B1F",
-        "DiglettsCave_NorthEntrance",
-        "DiglettsCave_SouthEntrance",
-        "Route17"
-      ]
+      "maps": ["CeruleanCave_1F", "CeruleanCave_2F", "CeruleanCave_B1F", "Route17"]
     },
     {
       "reason": "unused-interiors",
