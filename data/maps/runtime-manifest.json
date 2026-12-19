@@ -1102,6 +1102,111 @@
           }
         },
         {
+          "name": "DiglettsCave_B1F",
+          "file": "data/games/frlg/maps/runtime/DiglettsCave_B1F.json",
+          "sha256": "bc4b35d512512f49506d2eb35847297964cdc30fcb2b8cac3c04e98c97120c3b",
+          "source": {
+            "decomp_file": "data/maps/DiglettsCave_B1F/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 85,
+            "height": 80,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/DiglettsCave_B1F.json",
+            "sha256": "bc4b35d512512f49506d2eb35847297964cdc30fcb2b8cac3c04e98c97120c3b"
+          }
+        },
+        {
+          "name": "DiglettsCave_NorthEntrance",
+          "file": "data/games/frlg/maps/runtime/DiglettsCave_NorthEntrance.json",
+          "sha256": "7a79e47e574b5eb5e65fb7d08d4b705bb628883a790ebb994d83f461a28a2d55",
+          "source": {
+            "decomp_file": "data/maps/DiglettsCave_NorthEntrance/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 10,
+            "height": 8,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/DiglettsCave_NorthEntrance.json",
+            "sha256": "7a79e47e574b5eb5e65fb7d08d4b705bb628883a790ebb994d83f461a28a2d55"
+          }
+        },
+        {
+          "name": "DiglettsCave_SouthEntrance",
+          "file": "data/games/frlg/maps/runtime/DiglettsCave_SouthEntrance.json",
+          "sha256": "1134cff7eef6591444a30d6fe91a3b0159f6f103015c8647365604aac1b8bf94",
+          "source": {
+            "decomp_file": "data/maps/DiglettsCave_SouthEntrance/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 10,
+            "height": 8,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/DiglettsCave_SouthEntrance.json",
+            "sha256": "1134cff7eef6591444a30d6fe91a3b0159f6f103015c8647365604aac1b8bf94"
+          }
+        },
+        {
           "name": "FiveIsland",
           "file": "data/games/frlg/maps/runtime/FiveIsland.json",
           "sha256": "a9673bbfeedf88a8f653bc5a13dd81b755ca8a959a2659be8341fb3c6d4a126b",

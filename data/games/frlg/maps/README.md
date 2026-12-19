@@ -15,7 +15,7 @@ the runtime file's hash and `base` / `overlay` references (file and sha256):
 | Status | Meaning | Count |
 |---|---|---:|
 | `verified` | Reviewed content. `verified.basis` is `approved-runtime-pack` (in the approved pack before this set existed; no per-map run was recorded) or `console-run` (`run`, `date`, `checkpoint`, optional `consumer_revision`). | 57 |
-| `candidate` | Generated, unreviewed. | 201 |
+| `candidate` | Generated, unreviewed. | 204 |
 
 Every entry also records its `source` (pret file and commit), the same object
 as the runtime file's `source`. The status is kept out of the map bytes, so
@@ -160,15 +160,15 @@ operation, one that no longer changes anything, fails here), then
 
 ## Scope
 
-[`pokeguy-map-scope.json`](pokeguy-map-scope.json) lists the 179 catalog maps
+[`pokeguy-map-scope.json`](pokeguy-map-scope.json) lists the 176 catalog maps
 the generator does **not** publish as candidates (425-map catalog; Sevii Islands
-story/catching maps (Six Island's Dotted Hole, Three Island's Dunsparce Tunnel, Five Island's Lost Cave Entrance and Room 1, Seven Island's Trainer Tower exterior, Tanoby Ruins and Monean Chamber among them), Route 12's Fishing House (the Super Rod), Birth Island, Navel Rock (Ho-Oh on `NavelRock_Summit`, Lugia on `NavelRock_Base`), Power Plant and Seafoam Islands are included
+story/catching maps (Six Island's Dotted Hole, Three Island's Dunsparce Tunnel, Five Island's Lost Cave Entrance and Room 1, Seven Island's Trainer Tower exterior, Tanoby Ruins and Monean Chamber among them), Route 12's Fishing House (the Super Rod), Birth Island, Navel Rock (Ho-Oh on `NavelRock_Summit`, Lugia on `NavelRock_Base`), Power Plant, Seafoam Islands and Diglett's Cave (both entrances and B1F) are included
 as candidates; Navel Rock's compressed route also stays in `data/games/frlg/routes/navel_rock.json`):
 
 | Excluded group | Maps |
 |---|---:|
 | Multiplayer facilities | 5 |
-| Optional mainland caves and routes (Diglett's Cave, Cycling Road, Cerulean Cave) | 7 |
+| Optional mainland caves and routes (Cycling Road, Cerulean Cave) | 4 |
 | Unused interiors, prototypes, remaining Lost Cave rooms, Trainer Tower interior, remaining Tanoby Ruins chambers/Altering Cave and side houses | 123 |
 | Pokemon Centers, Marts and elevators (scripted in AutoStory; `OneIsland_PokemonCenter_1F` and `IndigoPlateau_PokemonCenter_1F` retained) | 44 |
 
