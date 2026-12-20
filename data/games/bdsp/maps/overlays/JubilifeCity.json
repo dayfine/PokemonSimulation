@@ -63,7 +63,6 @@
         "observation": "Hidden by a story flag in the decomp; shown because 00.05 walks the map while they stand there (hidden before and after)",
         "shown_during": "00.05",
         "range": "Diamond's range (1, 0): row 18 only, so 00.05b talks to him from (15, 19) facing north. Nothing was seen of him off row 18 (PR 90)",
-        "capture": "~/BDSPLab/captures/2026-11-11-jubilife-clowns/company-clown-box.png",
         "history": "Was OBJECTS JubilifeCity[26] show + range (1, 0) in bdsp_decomp_map_builder.py (before the overlay migration)"
       },
       "status": "candidate"
