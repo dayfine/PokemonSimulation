@@ -1346,6 +1346,521 @@
           }
         },
         {
+          "name": "FiveIsland_LostCave_Room10",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_LostCave_Room10.json",
+          "sha256": "c62916f2d7958e9b28f98b5ff4d0bbadaea3f0a867e93e6edce81428cc6a7e19",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_LostCave_Room10/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "item_identities": {
+              "repository": "pret/pokefirered",
+              "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+              "scripts": "data/scripts/item_ball_scripts.inc",
+              "scripts_sha256": "0a660b0eddcecc31cec1a815f343c7e5aea54ac2fb7a54597c2ae38fbbd5d65c",
+              "macros": "asm/macros/event.inc",
+              "macros_sha256": "848e5e791adeddbe7ae7fe2717729af666a8d8aa163ab7781c74bfd49ce58671",
+              "source_game": "firered",
+              "target_game": "frlg",
+              "target_game_relation": "native_decomp",
+              "verification": "FRLG source-derived; collection not observed"
+            },
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 11,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_LostCave_Room10.json",
+            "sha256": "c62916f2d7958e9b28f98b5ff4d0bbadaea3f0a867e93e6edce81428cc6a7e19"
+          }
+        },
+        {
+          "name": "FiveIsland_LostCave_Room11",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_LostCave_Room11.json",
+          "sha256": "66c7a1b1fed555faccbd295e7fdd33d324e79c167a883b63fc212adb68348f3a",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_LostCave_Room11/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "item_identities": {
+              "repository": "pret/pokefirered",
+              "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+              "scripts": "data/scripts/item_ball_scripts.inc",
+              "scripts_sha256": "0a660b0eddcecc31cec1a815f343c7e5aea54ac2fb7a54597c2ae38fbbd5d65c",
+              "macros": "asm/macros/event.inc",
+              "macros_sha256": "848e5e791adeddbe7ae7fe2717729af666a8d8aa163ab7781c74bfd49ce58671",
+              "source_game": "firered",
+              "target_game": "frlg",
+              "target_game_relation": "native_decomp",
+              "verification": "FRLG source-derived; collection not observed"
+            },
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 11,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_LostCave_Room11.json",
+            "sha256": "66c7a1b1fed555faccbd295e7fdd33d324e79c167a883b63fc212adb68348f3a"
+          }
+        },
+        {
+          "name": "FiveIsland_LostCave_Room12",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_LostCave_Room12.json",
+          "sha256": "88cdb89fb9549e046517920a34d130444591200d53e5ad84738a9bceb84a3577",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_LostCave_Room12/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "item_identities": {
+              "repository": "pret/pokefirered",
+              "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+              "scripts": "data/scripts/item_ball_scripts.inc",
+              "scripts_sha256": "0a660b0eddcecc31cec1a815f343c7e5aea54ac2fb7a54597c2ae38fbbd5d65c",
+              "macros": "asm/macros/event.inc",
+              "macros_sha256": "848e5e791adeddbe7ae7fe2717729af666a8d8aa163ab7781c74bfd49ce58671",
+              "source_game": "firered",
+              "target_game": "frlg",
+              "target_game_relation": "native_decomp",
+              "verification": "FRLG source-derived; collection not observed"
+            },
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 11,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_LostCave_Room12.json",
+            "sha256": "88cdb89fb9549e046517920a34d130444591200d53e5ad84738a9bceb84a3577"
+          }
+        },
+        {
+          "name": "FiveIsland_LostCave_Room13",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_LostCave_Room13.json",
+          "sha256": "92fea7bb9a3b7eb673fd7fb479816776c21a9d86b3cd4c0968a4bb24df026a6a",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_LostCave_Room13/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "item_identities": {
+              "repository": "pret/pokefirered",
+              "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+              "scripts": "data/scripts/item_ball_scripts.inc",
+              "scripts_sha256": "0a660b0eddcecc31cec1a815f343c7e5aea54ac2fb7a54597c2ae38fbbd5d65c",
+              "macros": "asm/macros/event.inc",
+              "macros_sha256": "848e5e791adeddbe7ae7fe2717729af666a8d8aa163ab7781c74bfd49ce58671",
+              "source_game": "firered",
+              "target_game": "frlg",
+              "target_game_relation": "native_decomp",
+              "verification": "FRLG source-derived; collection not observed"
+            },
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 11,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_LostCave_Room13.json",
+            "sha256": "92fea7bb9a3b7eb673fd7fb479816776c21a9d86b3cd4c0968a4bb24df026a6a"
+          }
+        },
+        {
+          "name": "FiveIsland_LostCave_Room14",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_LostCave_Room14.json",
+          "sha256": "ef629dcb2d4a593cfa62980eca60f202add43ddb5beedac695982fd4f2f13f15",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_LostCave_Room14/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "item_identities": {
+              "repository": "pret/pokefirered",
+              "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+              "scripts": "data/scripts/item_ball_scripts.inc",
+              "scripts_sha256": "0a660b0eddcecc31cec1a815f343c7e5aea54ac2fb7a54597c2ae38fbbd5d65c",
+              "macros": "asm/macros/event.inc",
+              "macros_sha256": "848e5e791adeddbe7ae7fe2717729af666a8d8aa163ab7781c74bfd49ce58671",
+              "source_game": "firered",
+              "target_game": "frlg",
+              "target_game_relation": "native_decomp",
+              "verification": "FRLG source-derived; collection not observed"
+            },
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 11,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_LostCave_Room14.json",
+            "sha256": "ef629dcb2d4a593cfa62980eca60f202add43ddb5beedac695982fd4f2f13f15"
+          }
+        },
+        {
+          "name": "FiveIsland_LostCave_Room2",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_LostCave_Room2.json",
+          "sha256": "5e21d9de82b7349c7982f88b7761b6685983cef434b987b207976fed0d14c8f6",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_LostCave_Room2/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 11,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_LostCave_Room2.json",
+            "sha256": "5e21d9de82b7349c7982f88b7761b6685983cef434b987b207976fed0d14c8f6"
+          }
+        },
+        {
+          "name": "FiveIsland_LostCave_Room3",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_LostCave_Room3.json",
+          "sha256": "07a90d0354c88ec2242731673cc28159595e4fcc46d546941179cc58334ba53f",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_LostCave_Room3/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 11,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_LostCave_Room3.json",
+            "sha256": "07a90d0354c88ec2242731673cc28159595e4fcc46d546941179cc58334ba53f"
+          }
+        },
+        {
+          "name": "FiveIsland_LostCave_Room4",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_LostCave_Room4.json",
+          "sha256": "93c13e73d388a18c9ec03bce210532577e4f6a07055ed206658bc2419f972d54",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_LostCave_Room4/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 11,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_LostCave_Room4.json",
+            "sha256": "93c13e73d388a18c9ec03bce210532577e4f6a07055ed206658bc2419f972d54"
+          }
+        },
+        {
+          "name": "FiveIsland_LostCave_Room5",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_LostCave_Room5.json",
+          "sha256": "424c1cb509e53837d06db494837c59a2f36137e9f3bcfa04cc0ec3c1a3260ffc",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_LostCave_Room5/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 11,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_LostCave_Room5.json",
+            "sha256": "424c1cb509e53837d06db494837c59a2f36137e9f3bcfa04cc0ec3c1a3260ffc"
+          }
+        },
+        {
+          "name": "FiveIsland_LostCave_Room6",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_LostCave_Room6.json",
+          "sha256": "f3ca500cea176a76de4b951e523ba833c2149ebf25a6c8cb2580fce9bcf96ed6",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_LostCave_Room6/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 11,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_LostCave_Room6.json",
+            "sha256": "f3ca500cea176a76de4b951e523ba833c2149ebf25a6c8cb2580fce9bcf96ed6"
+          }
+        },
+        {
+          "name": "FiveIsland_LostCave_Room7",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_LostCave_Room7.json",
+          "sha256": "12e1c4cf42a6956021d60b1537b5d3e6f85a6f66d24c2faa20de9b4d6b051885",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_LostCave_Room7/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 11,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_LostCave_Room7.json",
+            "sha256": "12e1c4cf42a6956021d60b1537b5d3e6f85a6f66d24c2faa20de9b4d6b051885"
+          }
+        },
+        {
+          "name": "FiveIsland_LostCave_Room8",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_LostCave_Room8.json",
+          "sha256": "9a7b837eb712c510dd9fbd1fdb525e1df2e4cd53efa6125176cd27d0bd6459fc",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_LostCave_Room8/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 11,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_LostCave_Room8.json",
+            "sha256": "9a7b837eb712c510dd9fbd1fdb525e1df2e4cd53efa6125176cd27d0bd6459fc"
+          }
+        },
+        {
+          "name": "FiveIsland_LostCave_Room9",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_LostCave_Room9.json",
+          "sha256": "f562ca1e7f0c95cfc31836a34e03b87df102c1c964443d87e76ef078d6890b7c",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_LostCave_Room9/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "elevation_omitted": "all walkable tiles are ground level (3); non-ground levels appear only on unwalkable walls/obstacles"
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 11,
+            "height": 11,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_LostCave_Room9.json",
+            "sha256": "f562ca1e7f0c95cfc31836a34e03b87df102c1c964443d87e76ef078d6890b7c"
+          }
+        },
+        {
           "name": "FiveIsland_Meadow",
           "file": "data/games/frlg/maps/runtime/FiveIsland_Meadow.json",
           "sha256": "7bf37bb24b0ecbbc73ffcc7c3d70ec0981725a35aba9f0a06d50287205aa4c13",
