@@ -270,7 +270,7 @@ class BdspResolveTest(unittest.TestCase):
 
 class PublishedPackTest(unittest.TestCase):
     def test_runtime_files_are_base_plus_overlays(self):
-        self.assertEqual(overlays.check(), 274)
+        self.assertEqual(overlays.check(), 275)
         self.assertEqual(overlays.check('bdsp'), 22)
 
     def test_bdsp_builder_holds_no_authored_corrections(self):

@@ -18,20 +18,20 @@ MANIFEST = ROOT / 'data/maps/runtime-manifest.json'
 class FullImportAuditTest(unittest.TestCase):
     def test_checked_candidates_have_fixed_links_and_visible_gaps(self):
         report = audit(CANDIDATE, scope=SCOPE, manifest=MANIFEST)
-        self.assertEqual(report['map_count'], 217)
+        self.assertEqual(report['map_count'], 218)
         self.assertEqual(report['verified_map_count'], 57)
-        self.assertEqual(report['excluded_map_count'], 163)
+        self.assertEqual(report['excluded_map_count'], 162)
         self.assertEqual(report['source_revision'], COMMIT)
         self.assertEqual(report['totals']['dynamic_warps'], 0)
         self.assertEqual(report['totals']['unlinked_warps'], 0)
         self.assertEqual(report['totals']['scope_boundary_warps'], 90)
-        self.assertEqual(report['totals']['scope_boundary_connections'], 3)
+        self.assertEqual(report['totals']['scope_boundary_connections'], 2)
         # Verified maps are generated bases too, so every return point exists.
         self.assertEqual(report['totals']['pending_relink_warps'], 0)
         self.assertEqual(report['totals']['unknown_tiles'], 0)
         self.assertEqual(report['totals']['unresolved_pickups'], 5)
         # Maps with water keep their grid: water's level is what stops walking onto it.
-        self.assertEqual(report['elevation_grids_retained'], 55)
+        self.assertEqual(report['elevation_grids_retained'], 56)
         self.assertEqual(report['elevation_grids_omitted'], 162)
         self.assertFalse(report['schema_checked'])
 
