@@ -1907,6 +1907,52 @@
           }
         },
         {
+          "name": "FiveIsland_MemorialPillar",
+          "file": "data/games/frlg/maps/runtime/FiveIsland_MemorialPillar.json",
+          "sha256": "e7f44991a031485e4463704c2044a4dadf18dedb5a309d3349bd0818c62ba93c",
+          "source": {
+            "decomp_file": "data/maps/FiveIsland_MemorialPillar/map.json",
+            "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+            "date": "2026-10-31",
+            "item_identities": {
+              "repository": "pret/pokefirered",
+              "revision": "ce6406d8c2eaf46d543c8a2606de0c3cb1951982",
+              "scripts": "data/scripts/item_ball_scripts.inc",
+              "scripts_sha256": "0a660b0eddcecc31cec1a815f343c7e5aea54ac2fb7a54597c2ae38fbbd5d65c",
+              "macros": "asm/macros/event.inc",
+              "macros_sha256": "848e5e791adeddbe7ae7fe2717729af666a8d8aa163ab7781c74bfd49ce58671",
+              "source_game": "firered",
+              "target_game": "frlg",
+              "target_game_relation": "native_decomp",
+              "verification": "FRLG source-derived; collection not observed"
+            }
+          },
+          "target_game": "frlg",
+          "source_game": "firered",
+          "source_revision_resolved": true,
+          "verification": "decomp-only",
+          "coordinate_frame": {
+            "kind": "local tiles",
+            "origin": [
+              0,
+              0
+            ],
+            "width": 24,
+            "height": 60,
+            "origin_space": "map layout"
+          },
+          "terrain_corrections": [],
+          "generation_overrides": {
+            "opened_tiles": []
+          },
+          "preconditions": [],
+          "status": "candidate",
+          "base": {
+            "file": "data/games/frlg/maps/base/FiveIsland_MemorialPillar.json",
+            "sha256": "e7f44991a031485e4463704c2044a4dadf18dedb5a309d3349bd0818c62ba93c"
+          }
+        },
+        {
           "name": "FiveIsland_ResortGorgeous",
           "file": "data/games/frlg/maps/runtime/FiveIsland_ResortGorgeous.json",
           "sha256": "f98128db7eec473c6eddfc1b49503cd72dfefe09dc79abfff8e226fafe43254d",
